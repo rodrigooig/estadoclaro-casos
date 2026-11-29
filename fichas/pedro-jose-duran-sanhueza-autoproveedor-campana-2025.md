@@ -43,3 +43,13 @@ Por ello no verifiqué personalmente la factura 3090, su monto, clasificación d
 Devuelvo para aportar una copia accesible o referencia consultable del reporte y cotejar esos campos antes de decidir.
 
 PR: https://github.com/rodrigooig/estadoclaro-casos/pull/417
+
+## Decisión editorial (2026-11-29): publicado
+
+Verifiqué InfoProbidad 1506210: Pedro José Durán declaró una acción y trabajo remunerado en Esperanza Ltda. (RUT 89.811.600-K), sin control.
+El XLSX definitivo de Servel registra en el Formulario 87/88 la factura 3090 del 10-11-2025: $3.980.000, frases radiales, mismo RUT y reembolso directo; la hoja auxiliar 107 confirma igual monto y etiqueta.
+La auditoría de Servel da “Aprueba con observaciones” a la candidatura, sin imputar esa observación a la factura; SII da UF $39.643,59 ese día (100,39 UF).
+La pregunta de interés público es acotada y el texto distingue registro, pago no acreditado y observación global; no duplica el caso Tuma de la categoría.
+Decisión: publicar.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/421
