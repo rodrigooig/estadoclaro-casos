@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261129T100945Z",
+  "lead_id": "jose-francisco-ricaurte-chiloe-oc-urgencias-2022",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jose-francisco-ricaurte-chiloe-oc-urgencias-2022-1.sql",
+    "fichas/jose-francisco-ricaurte-chiloe-oc-urgencias-2022.md"
+  ],
+  "origen": "cron"
+}
