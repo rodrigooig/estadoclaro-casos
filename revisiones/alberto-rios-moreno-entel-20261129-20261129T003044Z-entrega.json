@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261129T003044Z",
+  "lead_id": "alberto-rios-moreno-entel-20261129",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/alberto-rios-moreno-entel-20261129-1.sql",
+    "fichas/alberto-rios-moreno-entel-20261129.md"
+  ],
+  "origen": "cron"
+}
