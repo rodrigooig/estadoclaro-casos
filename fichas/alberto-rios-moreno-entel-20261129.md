@@ -1,0 +1,22 @@
+# Alberto Ríos Moreno — acciones de Entel y órdenes públicas
+
+## Pregunta
+¿La coincidencia entre acciones declaradas de Empresa Nacional de Telecomunicaciones S.A. (RUT 92.580.000-7) y compras públicas a ese proveedor mientras Alberto Ríos Moreno ejercía como abogado asistente de fiscal constituye un asunto material ligado a su función, o solo una inversión bursátil pasiva y agregados de compras de una compañía abierta?
+
+## Hechos y fuentes
+- **Identidad/rol (oro, corte 2026-11-27T21:06:24+00:00):** la persona es ALBERTO RÍOS MORENO; declaraciones lo sitúan como ABOGADO ASISTENTE DE FISCAL del MINISTERIO PÚBLICO. El oro enlaza por identificador de persona; no se atribuye por nombre solo.
+- **Participación declarada (primaria citada, no reabierta):** el buscador devuelve InfoProbidad, declaración ID 1139781, con 18-03-2024, Ministerio Público, nombre completo, Entel RUT 92.580.000-7, 223 acciones, valor corriente CLP $1.252.776, adquisición 29-07-2013 y sin calidad de controlador. URL: https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1139781 . La consulta directa en navegador falló por DNS; se conserva como pista de búsqueda, no como primaria comprobada en esta corrida.
+- **Historial de fotografías en oro:** 2019-03-04, InfoProbidad ID 290345, 223 acciones, CLP $5.570; 2020-03-13, ID 466050, 865.463 acciones, CLP $3.881; 2021-03-21, ID 648097, 1.054.790 acciones, CLP $1.054.790; 2022-03-01, ID 763769, 1.054.790 acciones, CLP $5.036; 2023-03-21, ID 976678, 1.054.790 acciones, CLP $5.185; 2024-03-18, ID 1139781, 223 acciones, CLP $1.252.776; 2025-03-19, ID 1377246, 223 acciones, CLP $6.167; 2026-03-26, ID 1698056, 223 acciones, CLP $6.122. Cada declaración es una foto; las variaciones no se interpretan como transacciones. El aparente salto de 2021 no se presenta como cambio real: requiere cotejo directo de esas primarias.
+- **Órdenes públicas (oro, no primaria):** por el RUT 92.580.000, el agregado nacional que sugirió la pantalla reporta 4.423 órdenes entre 2019-03-06 y 2026-11-26 y CLP $590.833.666.602, principalmente servicios de telecomunicaciones. Es el universo de compras al proveedor, no compras atribuibles al declarante ni a su unidad. El resultado puntual revisado fue OC 425-1918-SE19, 02-10-2019, Corporación Administrativa del Poder Judicial, Entel Chile S.A., CLP $11.547.328.645, aceptada, licitación pública. URL primaria: http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=425-1918-SE19 . La ficha responde 403 en esta corrida; no se afirma el contenido como verificado en fuente primaria.
+- **Servel:** el oro tiene tres gastos de campaña 2024 a Entel (dos CLP $8.990 y uno CLP $5.000 rechazado), pero corresponden a un campaign_id distinto; no hay enlace de persona a Alberto ni autoproveedor atribuible a él. No se encontró coincidencia de campaña propia en las pantallas consultadas.
+- **Otras primarias de identidad:** la CMF identifica el RUT 92.580.000-7 como Empresa Nacional de Telecomunicaciones S.A., emisor vigente. URL: https://www.cmfchile.cl/institucional/mercados/entidad.php?control=svs&grupo=&mercado=V&pestania=1&row=&rut=92580000&tipoentidad=RVEMI&vig=VI (resultado indexado; extracción directa falló).
+
+## Explicación legítima más fuerte
+Una participación accionaria no controladora en un emisor cotizado y ampliamente contratado por el Estado es compatible con inversión pasiva; el monto declarado en varias fotografías es bajo, sin que los campos discordantes permitan afirmar un valor estable. Las órdenes pertenecen a la sociedad, no al funcionario. La orden puntual verificable en el oro es de otro organismo y provino de licitación pública.
+
+## Límites y decisión
+La primaria InfoProbidad no pudo reabrirse por fallo DNS y la primaria de Mercado Público devolvió 403. El oro no permite probar intervención individual ni beneficio; una gran suma agregada de compras de Entel no es materialidad personal. No aparece gasto de campaña identificable como propio en Servel. **Descartada**: sin primarias reabiertas del hecho, nexo funcional, intervención, beneficio material personal ni señal Servel atribuible, no pasa umbral editorial. Reabrir solo si primarias accesibles acreditan tenencia controladora/material o intervención de Ríos en una compra con nexo funcional, o un gasto Servel propio vinculado que cambie la evaluación.
+
+## Consultas
+- `consultas/alberto-rios-moreno-entel-20261129-1.sql`
+- Selección y exclusiones iniciales: `tmp/runs/20261129T003044Z/alberto-rios-moreno-entel-20261129/triage.md`
