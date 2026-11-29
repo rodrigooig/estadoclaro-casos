@@ -1,49 +1,38 @@
-# Pablo César Opazo Encina — compra municipal de mascarillas a sociedad declarada
+# Reevaluación — Pablo César Opazo Encina / sociedad y orden municipal de mascarillas
 
-- **Pista:** consulta propia del oro sobre órdenes a proveedores de RUT declarado y mismo comprador; reabre la ficha `pablo-opazo-encina-opazo-lopez-maule-20261028` por nueva evidencia legal primaria sobre la vigencia del cargo en abril de 2021.
-- **Identidad:** InfoProbidad identifica a PABLO CÉSAR OPAZO ENCINA, Municipalidad de Maule; el número completo del RUT societario, incluido DV, coincide entre InfoProbidad y Mercado Público. No se atribuye ningún otro registro por similitud nominal.
-- **Pregunta decisiva:** ¿qué participación tuvo Opazo, si alguna, en la contratación o fiscalización municipal de una orden de mascarillas por CLP $5.950.000 al proveedor cuyo mismo RUT figura en su declaración, durante su período como concejal?
-- **Corte del oro:** `meta.build_date=2026-11-27T21:06:24+00:00`; consulta reproducible: `consultas/pablo-opazo-encina-maule-mascarillas-2021-reapertura-20261129-1.sql`.
+- **Pista:** devuelta por el editor en PR #428, «lista para verificacion» desde 2026-11-29; pidió resolver la nueva evidencia de cargo y convertirla en corrección del caso publicado, no duplicarlo.
+- **Identidad:** la declaración InfoProbidad 592981 y el informe de Contraloría nombran a Pablo Opazo Encina en la Municipalidad de Maule; InfoTransparencia identifica a Pablo César Opazo Encina con registro de concejal del mismo municipio. La empresa se enlaza por RUT completo 76.694.754-9, no por similitud nominal.
+- **Pregunta decisiva:** ¿la corrección de evidencia oficial cambia de manera material el caso publicado sobre la declaración de Opazo y la OC 4690-177-SE21, y puede presentarse sin inferir control, participación personal o infracción?
+- **Corte del oro:** `meta.build_date=2026-11-27T21:06:24+00:00`.
 
 ## Hechos comprobados
 
-1. La declaración InfoProbidad 592981, rectificación a requerimiento fiscalizador presentada el 11-02-2021, identifica a Opazo bajo «Otro», Municipalidad de Maule, con asunción declarada el 06-12-2016. En sociedades registra **PASO2INVERSIONES**, RUT **76.694.754-9**, campo «Cantidad / Porcentaje» 100, valor libro CLP $10.000.000 y «Tiene Calidad de Controlador: NO».[1] Se conserva literalmente la unidad ambigua del campo combinado: no se afirma que 100 sea 100% ni que sea participación controladora.
-2. El informe de investigación especial 369/2018 de Contraloría, publicado en 2019, llama a Opazo «actual concejal» de la Municipalidad de Maule.[3] La Ley 21.324 prorrogó hasta el 28-06-2021 los mandatos de alcaldes y concejales que estaban en ejercicio.[4] Por tanto, la orden enviada el 28-04-2021 cae dentro de ese período prorrogado, sin que esto pruebe intervención de Opazo.
-3. Mercado Público identifica la OC **4690-177-SE21** como «COMPRA DE MASCARILLAS KN-95», enviada el 28-04-2021, estado «Aceptada», derivada de licitación pública y responsabilidad de pago de la Ilustre Municipalidad de Maule. La unidad compradora es el Depto. Salud Comunal. La ficha identifica al proveedor como PASO2 INVERSIONES SPA / OPAZO Y LOPEZ SPA, RUT 76.694.754-9; lista 10.000 mascarillas a CLP $500 netos por unidad, IVA $950.000 y total CLP $5.950.000.[2]
-4. El cruce por RUT exacto en el oro enlaza la declaración 592981 con esa OC. El monto equivale a **201,79 UF** según la UF del día en el oro. La orden es la única compra de ese RUT a la Municipalidad de Maule en `purchase_order`; no se suma ninguna otra orden al comprador.
-5. La consulta del grano `campaign` para la persona no devuelve una cuenta Servel enlazada en el artefacto actual. Esto no prueba ausencia de candidaturas o cuentas fuera de las elecciones incorporadas al oro; no es el eje del hecho investigado.
+1. InfoProbidad 592981 (11-02-2021) registra al declarante como «Otro» en la Municipalidad de Maule y una acción de PASO2INVERSIONES, RUT 76.694.754-9. El campo figura literalmente como «Cantidad / Porcentaje: 100», valor libro CLP $10.000.000, «Tiene Calidad de Controlador: NO». No es posible interpretar ese campo como 100%.[1]
+2. La página de InfoTransparencia del Consejo para la Transparencia registra a Pablo César Opazo Encina como concejal de la Municipalidad de Maule, con fechas de inicio 28-08-2015 y término 27-12-2021. Es un registro agregado del portal, no una determinación del Consejo sobre la exactitud del dato; sirve como fuente complementaria para la temporalidad.[5]
+3. Contraloría, Informe de Investigación Especial 369/2018, fechado 05-07-2019, identifica a Pablo Opazo Encina como «actual concejal» de la Municipalidad de Maule.[3] La Ley 21.324, publicada el 07-04-2021, prorrogó los mandatos de alcaldes y concejales en ejercicio a esa fecha hasta el 28-06-2021.[4] La ficha de InfoTransparencia registra el término del cargo en diciembre de 2021, por lo que la OC de abril de 2021 cae dentro del intervalo de servicio que muestra esa fuente; no se infiere que el concejal participara en la compra.
+4. Mercado Público identifica la OC 4690-177-SE21 como compra de 10.000 mascarillas KN-95, enviada el 28-04-2021, aceptada, proveniente de licitación pública y por CLP $5.950.000 (201,79 UF a la fecha de envío, según el oro). Comprador: Ilustre Municipalidad de Maule, unidad Depto. Salud Comunal. Proveedor: PASO2 INVERSIONES SPA / OPAZO Y LOPEZ SPA, RUT 76.694.754-9.[2] El oro enlaza el mismo RUT declarado y una única orden del proveedor a Maule; consulta reproducible en `consultas/pablo-opazo-encina-maule-mascarillas-2021-reapertura-20261129-1.sql`.
+5. Consultada la tabla `campaign` del oro por la persona `82480c1dd3990578f1103374d7ff2482`, no hay cuentas Servel enlazadas en el artefacto actual (consulta `consultas/pablo-opazo-encina-maule-mascarillas-2021-reapertura-20261129-2.sql`). Es un negativo limitado a los registros incorporados al oro, no prueba ausencia de candidaturas o cuentas fuera de su cobertura.
 
 ## Explicación legítima más fuerte y límites
 
-La orden corresponde a 10.000 mascarillas KN-95 para el Departamento de Salud Comunal durante la pandemia y Mercado Público la marca como proveniente de licitación pública. Es una explicación de compra ordinaria, distinta de trato directo, y el documento público no atribuye la oferta, decisión, recepción o supervisión a Opazo. Además, la declaración consigna expresamente que no era controlador y no permite interpretar la cantidad 100 como porcentaje. No se ha comprobado pago efectivo, margen/beneficio personal, competencia societaria concreta, participación en el procedimiento ni intervención en la fiscalización municipal.
+La orden corresponde a mascarillas para salud comunal durante la pandemia y el registro la atribuye a una licitación pública. La declaración marca la acción como no controladora y no despeja la unidad de «100». La documentación revisada no identifica a Opazo como solicitante, evaluador, adjudicador, receptor ni fiscalizador, ni acredita pago a él o beneficio individual. No prueba infracción, influencia o conflicto. La explicación ordinaria de una compra pública de mascarillas es compatible con las primarias; no se verificaron los anexos del expediente ni actas municipales.
 
-La orden muestra «Ver Anexos», pero esta corrida no pudo verificar el expediente de licitación ni actas del concejo. El hecho no prueba infracción, conflicto ni influencia. La única pregunta acotada que queda para auditoría es si Opazo intervino o participó en una decisión municipal relacionada con este contrato, y qué documentación de abstención/gestión de intereses existió, si correspondía.
+## Corrección del caso ya publicado
 
-## Reevaluación respecto de la ficha anterior
+El caso `casos/autocontratacion/opazo-encina-municipalidad-maule.md` afirma que el valor fue «100% declarado» y que no pudo determinarse si Opazo era concejal al momento de la OC. Ambas formulaciones requieren corrección: InfoProbidad usa un campo combinado «Cantidad / Porcentaje» y dice «no controlador»; Contraloría lo identifica como concejal en 2019 y el registro de InfoTransparencia sitúa su desempeño como concejal hasta 27-12-2021, incluyendo la fecha de la OC. La Ley 21.324 corrobora el marco de extensión de mandatos en 2021.
 
-La ficha de 28-10-2026 descartó esta misma OC porque el oro derivaba un cese en 2017. Esta corrida cotejó el contexto temporal con dos primarias que no estaban usadas para esa conclusión: Contraloría aún lo identifica como concejal en 2019 y la Ley 21.324 extendió el mandato de los concejales en ejercicio hasta el 28-06-2021. La nueva evidencia cambia el dato temporal central y permite tratar la OC del 28-04-2021 como contemporánea al cargo; no altera la cautela sobre el interés declarado ni demuestra intervención.
+Se reemplaza el artículo por una versión acotada: conserva la coincidencia de RUT, comprador, fecha y monto, corrige la unidad ambigua, y limita la pregunta de auditoría a posible participación documentada. Se omiten las cifras históricas agregadas del texto viejo porque no son necesarias para la corrección y no se recalcularon en esta corrida.
 
-## Decisión: borrador listo
+## Decisión: correccion lista
 
-Pasa a revisión editorial como hecho acotado: RUT societario idéntico en declaración y orden, comprador la propia Municipalidad, unidad de Salud, cargo municipal vigente en la fecha según el contexto oficial y monto documentado. La explicación legítima más fuerte —compra de mascarillas por licitación pública durante COVID— y los límites sobre control/intervención quedan explícitos. El borrador formula solo una pregunta verificable de auditoría, no una imputación. La afirmación más débil es que la tenencia declarada pudiera traducirse en beneficio personal relevante: el campo no indica unidad y declara que no era controlador; no se infiere porcentaje ni pago individual.
+Pasa como corrección de caso publicado: reabre fuentes primarias para la declaración y la orden, añade la fuente oficial de Contraloría y la evidencia de período de InfoTransparencia junto con la Ley 21.324, y rectifica tanto la atribución de 100% como la incertidumbre temporal. La historia queda más precisa, no más acusatoria. La explicación legítima de compra licitada ordinaria se conserva y se especifica que no hay evidencia de intervención individual. No se propone una pieza nueva duplicada.
 
-## Reabrir si
-
-Mercado Público o la Municipalidad publican anexos, actas o registros de evaluación/recepción que identifiquen intervención, participación, abstención o una explicación específica de la tenencia; o una fuente societaria primaria aclara la proporción/beneficio económico. Si esos documentos confirman que no hubo participación individual y que la orden fue una compra competitiva ordinaria, descartar.
+**Destino:** `casos/autocontratacion/opazo-encina-municipalidad-maule.md`
 
 ## Fuentes
 
-[1] InfoProbidad, declaración 592981, rectificación del 11-02-2021: https://www.infoprobidad.cl/Declaracion/Declaracion?ID=592981
+[1] InfoProbidad, declaración 592981: https://www.infoprobidad.cl/Declaracion/Declaracion?ID=592981
 [2] Mercado Público, OC 4690-177-SE21: https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4690-177-SE21
-[3] Contraloría, Informe de Investigación Especial 369/2018, Municipalidad de Maule: https://www.contraloria.cl/buscadorpdf/auditoria/0c65be127c338367f9916716a2ade356/pdf
-[4] Diario Oficial, Ley 21.324, 07-04-2021: https://www.diariooficial.interior.gob.cl/publicaciones/2021/04/07/42923/01/1923954.pdf
-
-## Decisión editorial (2026-11-29): lista para verificacion
-
-InfoProbidad 592981 confirma acción declarada en PASO2INVERSIONES (RUT 76.694.754-9), pero conserva ambiguo «Cantidad / Porcentaje: 100» y marca “no controlador”.
-Mercado Público confirma la OC 4690-177-SE21 del 28-04-2021, aceptada, por $5.950.000 y el mismo RUT; Contraloría la fuente de 2019 lo identifica como concejal y la Ley 21.324 extiende mandatos hasta el 28-06-2021.
-El hecho central y la relevancia temporal se sostienen, pero ya existe un caso publicado sobre esta misma OC, sociedad y declarante en autocontratación.
-No publicar un caso duplicado: falta convertir esta nueva evidencia en una corrección del caso existente, sustituyendo la incertidumbre previa sobre identidad/cargo con la evidencia oficial y conservando límites sobre intervención.
-Decisión: devolver para presentar corrección del caso publicado, no un caso nuevo.
-
-PR: https://github.com/rodrigooig/estadoclaro-casos/pull/428
+[3] Contraloría, Informe de Investigación Especial 369/2018: https://www.contraloria.cl/buscadorpdf/auditoria/0c65be127c338367f9916716a2ade356/pdf
+[4] Ley Chile, Ley 21.324: https://leychile.cl/navegar?idNorma=1157863
+[5] InfoTransparencia, perfil público de Pablo César Opazo Encina: https://www.infotransparencia.cl/AutoridadFuncionario/82480c1dd3990578f1103374d7ff2482

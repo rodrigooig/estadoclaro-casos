@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "run_id": "20261129T132152Z",
+  "lead_id": "pablo-opazo-encina-maule-mascarillas-2021-reapertura-20261129",
+  "state": "correccion lista",
+  "product": "correccion",
+  "destination": "casos/autocontratacion/opazo-encina-municipalidad-maule.md",
+  "draft_sha256": "be5c3c5df8e6a277e769eb38d8479b95e07208467866b7f7278dbe4bfab82254",
+  "files": [
+    "borradores/pablo-opazo-encina-maule-mascarillas-2021-reapertura-20261129.md"
+  ],
+  "origen": "cron"
+}
