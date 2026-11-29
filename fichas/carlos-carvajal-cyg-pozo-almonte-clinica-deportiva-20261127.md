@@ -36,3 +36,13 @@ La consulta reproducible del oro está en `consultas/carlos-carvajal-cyg-pozo-al
 - Biblioteca del Congreso Nacional, reseña biográfica: https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Carlos_Jos%C3%A9_Carvajal_Gallardo
 
 Corte del oro: `meta.build_date = 2026-11-27T21:06:24+00:00`.
+
+## Decisión editorial (2026-11-29): publicado
+
+Reabrí InfoProbidad 1235014 y cotejé la OC 2591-1011-SE24: mismo RUT 77.167.947-1, enviada 23-09-2024, aceptada y por $13.111.374 para una clínica deportiva.
+La ficha primaria registra la participación directa de 95% y controlador, y separadamente una entrada anidada de 100%; el borrador no las suma ni las confunde.
+La BCN documenta que Carvajal fue jefe de Deportes y Recreación en Pozo Almonte entre 2020 y 2022; la DIP registra actividad remunerada para ese municipio en 2024, sin precisar funciones.
+El nexo temático y monto sostienen una pregunta pública; el texto limita explícitamente lo no demostrado y no duplica los casos comparados de la categoría.
+SII UF 23-09-2024: $37.883,93; $13.111.374 equivale a 346,09 UF. Decisión: publicar.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/423
