@@ -1,26 +1,23 @@
-# Una sociedad declarada por un concejal recibió una orden municipal de mascarillas por $5,95 millones
+# Una sociedad declarada por Pablo Opazo recibió una orden de compra de la Municipalidad de Maule
 
-La declaración de patrimonio de Pablo César Opazo Encina informa una acción en PASO2INVERSIONES, RUT 76.694.754-9, y consigna 100 en el campo combinado «Cantidad / Porcentaje», sin calidad de controlador. La declaración no permite leer ese 100 como porcentaje.[1]
+La declaración de patrimonio de Pablo César Opazo Encina, presentada el 11 de febrero de 2021, lo identifica con la función «Otro» en la Municipalidad de Maule y registra una acción en PASO2INVERSIONES, RUT 76.694.754-9. El campo dice «Cantidad / Porcentaje: 100» y la misma declaración marca «Tiene Calidad de Controlador: NO»; como el nombre del campo combina dos unidades, no permite afirmar que se trate de 100% de participación.[1]
 
-El 28 de abril de 2021, el Departamento de Salud Comunal de Maule envió la orden 4690-177-SE21 a OPAZO Y LOPEZ SPA, con el mismo RUT. La orden, por 10.000 mascarillas KN-95, asciende a CLP $5.950.000 (201,79 UF según el oro a la fecha de envío); Mercado Público la marca como proveniente de licitación pública y con estado «Aceptada».[2]
+La orden 4690-177-SE21 identifica como proveedor a PASO2 INVERSIONES SPA / OPAZO Y LOPEZ SPA, con el mismo RUT 76.694.754-9. La Municipalidad de Maule, por medio de su Departamento de Salud Comunal, envió la orden el 28 de abril de 2021 por 10.000 mascarillas KN-95, con un total de CLP $5.950.000 (201,79 UF al tipo registrado para esa fecha en el oro). Mercado Público la muestra como «Aceptada» y «Proveniente de licitación pública».[2]
 
-Contraloría describió a Opazo como concejal en ejercicio en un informe de 2019; la Ley 21.324 prorrogó hasta el 28 de junio de 2021 los mandatos de alcaldes y concejales que estaban en ejercicio.[3][4] La fecha de la orden cae dentro de ese período. La coincidencia documenta una compra de la municipalidad donde ejercía, no quién la solicitó, evaluó, aprobó o recibió.
-
-## Cronología
-
-- **11-02-2021:** InfoProbidad publica la rectificación 592981 de Opazo; registra PASO2INVERSIONES, RUT 76.694.754-9, cantidad 100, valor libro CLP $10.000.000 y no controlador.[1]
-- **28-04-2021:** Municipalidad de Maule envía la OC 4690-177-SE21 a OPAZO Y LOPEZ SPA, RUT 76.694.754-9, por 10.000 mascarillas KN-95 y CLP $5.950.000 con IVA.[2]
-- **28-06-2021:** fecha hasta la cual la Ley 21.324 prorrogó los mandatos municipales en ejercicio.[4]
+La ficha de InfoTransparencia del Consejo para la Transparencia registra a Opazo como concejal de la Municipalidad de Maule desde el 28 de agosto de 2015 hasta el 27 de diciembre de 2021.[5] Por separado, un informe de Contraloría de julio de 2019 lo describe como «actual concejal» de ese municipio; la Ley 21.324 prorrogó hasta el 28 de junio de 2021 los mandatos de los alcaldes y concejales que ejercían a la fecha de publicación de esa reforma.[3][4] Estos antecedentes corrigen la incertidumbre anterior sobre si la orden coincidía con su período como concejal, pero no dicen quién pidió, evaluó, adjudicó o recibió la compra.
 
 ## Explicación legítima y límites
 
-La compra fue de mascarillas para el Departamento de Salud Comunal durante la pandemia y Mercado Público la atribuye a una licitación pública.[2] La declaración no señala control y no aclara si 100 es un porcentaje o un número de acciones.[1] No se encontró evidencia de intervención personal de Opazo, de su participación en la licitación, de pago efectivo a él ni de beneficio individual. El registro no permite concluir que hubiera infracción, incompatibilidad o conflicto.
+La orden fue para suministros médicos durante la pandemia y figura como proveniente de licitación pública.[2] La declaración no acredita control societario y su campo «Cantidad / Porcentaje» no permite determinar si el número 100 significa acciones o porcentaje.[1] Las fuentes revisadas no acreditan intervención de Opazo en este procedimiento, beneficio personal, pago efectivo a él ni una infracción. La coincidencia documentada es entre el RUT de una sociedad declarada, el proveedor de una compra de la Municipalidad donde ejercía como concejal y la fecha; no es prueba de influencia o conflicto.
 
-La pregunta acotada para auditoría es si Opazo participó en alguna decisión o fiscalización municipal ligada a esta compra y qué documentación sobre intereses o abstención, si correspondía, obra en el expediente. La ficha pública de la OC enlaza anexos, pero estos y las actas municipales no se verificaron en esta revisión.[2]
+La pregunta acotada para una revisión posterior es si el expediente de la licitación, la recepción o la fiscalización municipal registra participación de Opazo, y qué antecedentes de declaración o abstención obran en ese proceso. La página de la orden enlaza anexos, pero esta revisión no pudo comprobar su contenido.[2]
+
+## Fuentes
 
 ## Sources
 
-[1] https://www.infoprobidad.cl/Declaracion/Declaracion?ID=592981
-[2] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4690-177-SE21
-[3] https://www.contraloria.cl/buscadorpdf/auditoria/0c65be127c338367f9916716a2ade356/pdf
-[4] https://www.diariooficial.interior.gob.cl/publicaciones/2021/04/07/42923/01/1923954.pdf
+[1] https://www.infoprobidad.cl/Declaracion/Declaracion?ID=592981 — InfoProbidad, declaración 592981
+[2] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4690-177-SE21 — Mercado Público, OC 4690-177-SE21
+[3] https://www.contraloria.cl/buscadorpdf/auditoria/0c65be127c338367f9916716a2ade356/pdf — Contraloría, Informe 369/2018
+[4] https://leychile.cl/navegar?idNorma=1157863 — BCN Ley Chile, Ley 21.324
+[5] https://www.infotransparencia.cl/AutoridadFuncionario/82480c1dd3990578f1103374d7ff2482 — InfoTransparencia, Pablo César Opazo Encina
