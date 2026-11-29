@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "run_id": "20261129T162745Z",
+  "lead_id": "juan-andres-munoz-saavedra-autoproveedor-2024",
+  "state": "borrador listo",
+  "product": "caso",
+  "destination": "casos/autocontratacion/juan-andres-munoz-saavedra-autoproveedor-2024.md",
+  "draft_sha256": "5fc768de0a99108a724b6b25d2bd05febc703e404f3b267edfa91240f810766c",
+  "files": [
+    "INDICE.md",
+    "borradores/juan-andres-munoz-saavedra-autoproveedor-2024.md",
+    "consultas/juan-andres-munoz-saavedra-autoproveedor-2024-1.sql",
+    "consultas/juan-andres-munoz-saavedra-autoproveedor-2024-2.sql",
+    "fichas/juan-andres-munoz-saavedra-autoproveedor-2024.md"
+  ],
+  "origen": "cron"
+}
