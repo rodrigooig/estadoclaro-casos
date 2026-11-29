@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "run_id": "20261129T225813Z",
+  "lead_id": "constanza-encina-encipharm-compras-20261129",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "fichas/constanza-encina-encipharm-compras-20261129.md"
+  ],
+  "origen": "cron"
+}
