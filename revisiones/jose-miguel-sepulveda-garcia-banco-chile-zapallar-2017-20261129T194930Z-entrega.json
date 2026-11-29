@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261129T194930Z",
+  "lead_id": "jose-miguel-sepulveda-garcia-banco-chile-zapallar-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jose-miguel-sepulveda-garcia-banco-chile-zapallar-2017-1.sql",
+    "fichas/jose-miguel-sepulveda-garcia-banco-chile-zapallar-2017.md"
+  ],
+  "origen": "cron"
+}
