@@ -35,3 +35,4 @@ La orden y la DIP identifican a la sociedad por el mismo RUT; el registro direct
 [1] https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1235014
 [2] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2591-1011-SE24
 [3] https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Carlos_Jos%C3%A9_Carvajal_Gallardo
+[4] https://www.sii.cl/valores_y_fechas/uf/uf2024.htm

@@ -2,7 +2,7 @@
 
 Participaciones societarias declaradas por autoridades en empresas que facturan al Estado, con foco en control y en la participación que enumera el artículo 4 de la Ley 19.886.
 
-22 casos.
+23 casos.
 
 | Caso | Monto de referencia (CLP) |
 |---|---|
@@ -27,4 +27,5 @@ Participaciones societarias declaradas por autoridades en empresas que facturan 
 | [El alcalde de Tiltil firmó contratos estatales por $122,36 millones como representante legal de su empresa y la omitió en InfoProbidad el mismo día en que aceptó la prórroga](cesar-mena-retamal-servicios-profesionales-ktc-tiltil.md) | $122.360.000 |
 | [Vitacura contrató en 2023 a una empresa que Pablo Allard había declarado controlar](pablo-allard-serrano-pasarela-vitacura.md) | $62.758.630 |
 | [Dos sociedades de Jorge Vaccaro Collao, concejal de Chillán hasta 2021, vendieron UF 1.333 al Estado durante su período y UF 8.536 en los dos años siguientes](vaccaro-collao-negocios-estado.md) | $38.906.325 |
+| [Una empresa que un concejal de Huara declaró controlar recibió $13,1 millones de Pozo Almonte por una clínica deportiva](carlos-carvajal-cyg-pozo-almonte-clinica-deportiva-20261127.md) | $13.111.374 |
 | [El conservador de Angol cuyas sociedades sumaron 64.761,22 UF en contratos con la Defensoría Penal Pública](winter-perez-defensoria-penal-publica.md) | n/d |
