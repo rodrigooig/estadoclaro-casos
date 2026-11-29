@@ -37,3 +37,13 @@ Mercado Público o la Municipalidad publican anexos, actas o registros de evalua
 [2] Mercado Público, OC 4690-177-SE21: https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4690-177-SE21
 [3] Contraloría, Informe de Investigación Especial 369/2018, Municipalidad de Maule: https://www.contraloria.cl/buscadorpdf/auditoria/0c65be127c338367f9916716a2ade356/pdf
 [4] Diario Oficial, Ley 21.324, 07-04-2021: https://www.diariooficial.interior.gob.cl/publicaciones/2021/04/07/42923/01/1923954.pdf
+
+## Decisión editorial (2026-11-29): lista para verificacion
+
+InfoProbidad 592981 confirma acción declarada en PASO2INVERSIONES (RUT 76.694.754-9), pero conserva ambiguo «Cantidad / Porcentaje: 100» y marca “no controlador”.
+Mercado Público confirma la OC 4690-177-SE21 del 28-04-2021, aceptada, por $5.950.000 y el mismo RUT; Contraloría la fuente de 2019 lo identifica como concejal y la Ley 21.324 extiende mandatos hasta el 28-06-2021.
+El hecho central y la relevancia temporal se sostienen, pero ya existe un caso publicado sobre esta misma OC, sociedad y declarante en autocontratación.
+No publicar un caso duplicado: falta convertir esta nueva evidencia en una corrección del caso existente, sustituyendo la incertidumbre previa sobre identidad/cargo con la evidencia oficial y conservando límites sobre intervención.
+Decisión: devolver para presentar corrección del caso publicado, no un caso nuevo.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/428
