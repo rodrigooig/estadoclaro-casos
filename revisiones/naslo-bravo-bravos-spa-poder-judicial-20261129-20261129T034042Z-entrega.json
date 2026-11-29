@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "run_id": "20261129T034042Z",
+  "lead_id": "naslo-bravo-bravos-spa-poder-judicial-20261129",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/naslo-bravo-bravos-spa-poder-judicial-20261129-1.sql",
+    "consultas/naslo-bravo-bravos-spa-poder-judicial-20261129-2.sql",
+    "consultas/naslo-bravo-bravos-spa-poder-judicial-20261129-3.sql",
+    "fichas/naslo-bravo-bravos-spa-poder-judicial-20261129.md"
+  ],
+  "origen": "cron"
+}
