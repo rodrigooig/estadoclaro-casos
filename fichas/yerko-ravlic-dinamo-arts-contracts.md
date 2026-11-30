@@ -2,9 +2,9 @@
 
 - **ID:** `yerko-ravlic-dinamo-arts-contracts`
 - **Categoría:** compras/relaciones con el Estado; actividades/cargos/temporalidad.
-- **Estado:** evidencia insuficiente; investigación editorial, no caso ni imputación.
-- **Fecha de revisión:** 2026-10-06 UTC.
-- **Corte del oro:** `meta.build_date=2026-10-02T15:43:07+00:00`; copia local sin cambios según pre-run. Consultas solo lectura con `ec-gold-sql`.
+- **Estado actual:** descartada (cierre cron v6; reevaluación 2026-11-30). La decisión anterior de 2026-10-06 quedó superada por una nueva orden primaria.
+- **Fecha de revisión actual:** 2026-11-30 UTC.
+- **Corte del oro actual:** `meta.build_date=2026-11-27T21:06:24+00:00`; consultas solo lectura con `ec-gold-sql`. La ficha conserva abajo la revisión anterior como historial.
 - **Identidad:** coincidencia de nombre completo corroborada entre la declaración de InfoProbidad, la ficha oficial del Consejo Regional y la razón social/RUT societario de Mercado Público; RUT personal no se usa ni publica.[9][6][10]
 
 ## Mapa de afirmaciones
@@ -39,11 +39,29 @@
 - **Decisión:** `evidencia insuficiente`. Reabrir solo si aparece acta, expediente, resolución o anexo oficial que documente un papel individual de Ravlic en una adquisición pertinente, o una contratación del GORE vinculada a la sociedad. No repetir búsquedas generales ni atribuir una conducta irregular.
 - **Límites/revisión:** no se revisó un segundo analista independiente. La declaración es autodeclarada y no se verificaron saldos, entregables ni recepción material más allá de lo que muestran las fichas consultadas. El anexo completo de evaluación no se descargó; la causal publicada en el acta sí identifica el documento faltante.
 
+## Reevaluación y cierre — 2026-11-30 UTC
+
+**Hecho nuevo y primarias.** InfoProbidad, declaración 1713872 de 28-03-2026, confirma a YERKO NAJIB RAVLIC ELAL como consejero regional desde 06-12-2024 y declara 100% controlador de YERKO RAVLIC ELAL PRODUCCIONES AUDIOVISUALES EIRL, RUT 76.195.295-1, adquisición 27-07-2012, giro de producción cinematográfica.[9] La orden oficial de Mercado Público 4881-106-SE26, aceptada el 30-10-2026, fue emitida por el Consejo Regional de la Cultura y las Artes Atacama a esa misma razón social/RUT por CLP $20.000.000 IVA incluido (484,94 UF en el oro), desde licitación pública 4881-51-LE26; especifica producción integral de 16 sesiones literarias, conversatorio, cápsulas audiovisuales, mural, placa y actividades de cierre.[12] No es compra del GORE: la entidad compradora es la Subsecretaría de las Culturas y las Artes Región de Atacama. La orden está aceptada, no acredita por sí sola pago ni entrega material.[12]
+
+**Cruce completo actualizado.** En `purchase_order`, por RUT 76195295 y desde asunción 06-12-2024, constan 13 órdenes únicas por CLP $49.949.749 (1.237,94 UF en el oro), seis compradores; la agregación de `declared_supply_order` vincula las 13 al cruce durante ventanas de declaraciones, sin órdenes del GORE como comprador. Las nuevas compras públicas no crean evidencia de intervención personal. Consultas reproducibles: [4](../consultas/yerko-ravlic-dinamo-arts-contracts-4.sql) y [5](../consultas/yerko-ravlic-dinamo-arts-contracts-5.sql). La descripción de la orden es coherente con el giro audiovisual y con servicios culturales/eventos contratados previamente; es la explicación legítima más fuerte.[10][11][12]
+
+**Nexo funcional y búsqueda de refutación.** La ficha oficial del CORE identifica a Ravlic como presidente de la Comisión de Artes, Cultura, Turismo y Patrimonio, cuyo ámbito incluye conocer y analizar materias culturales y proyectos que servicios públicos presentan al Gobierno Regional.[6][13] Hay proximidad temática, pero el organismo comprador de la OC 4881-106 es otro (Subsecretaría de las Culturas y las Artes) y el procedimiento provino de licitación pública. Se revisaron el acta pública de la licitación UDA 2859-30-LE26 y las primarias de órdenes anteriores; no hallé en ellas un papel de Ravlic como comprador, evaluador o decisor.[1][10][11][12] Las consultas al oro no muestran compra a su institución. No se atribuye intervención ni irregularidad.
+
+**Servel.** El archivo oficial de resultados definitivos de ingresos/gastos 2024 registra su candidatura a CORE por Atacama con estado de auditoría «Aprueba con Observaciones»; la fila de campaña en el oro consigna CLP $1.242.166 (32,71 UF), cero autocontrataciones/autoabastecimiento (0 líneas; $0), y la hoja `Resultado Auditoria Cuentas` del XLSX oficial repite el estado. La campaña tuvo cinco líneas de gasto en el oro, ninguna a la sociedad declarada.[14][15] No se halló una conexión de gasto electoral con esta contratación posterior.
+
+**Decisión.** `descartada`: la nueva adjudicación comprueba un contrato material a la sociedad controlada y un solapamiento temático con la comisión que integra, pero no documenta nexo decisorio de la comisión con esa licitación, intervención individual, ni compra del GORE. La contratación fue competitiva y el objeto coincide con el giro. Así, la coincidencia por sí sola no pasa el umbral de nexo funcional/material de las cinco preguntas editoriales. Reabrir únicamente con acta, bases, evaluación, comunicación o acuerdo oficial que vincule al consejero con la selección/decisión o con financiamiento/beneficio del CORE relacionado con el contrato; no repetir búsquedas generales.
+
+Consultas nuevas: [4](../consultas/yerko-ravlic-dinamo-arts-contracts-4.sql), [5](../consultas/yerko-ravlic-dinamo-arts-contracts-5.sql), [6](../consultas/yerko-ravlic-dinamo-arts-contracts-6.sql).
+
 ## Sources
 
 [1] http://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=7RWKjMpD62nuByO7TI95+kIH4ivhpDQz6gmVFr0wvsM= — Mercado Público: acta de adjudicación
 [4] https://transparencia.goreatacama.cl/patrimonioeintereses.html — GORE Atacama: índice de declaraciones
-[6] https://goreatacama.gob.cl/consejeros-2 — GORE Atacama: perfil de Yerko Ravlic
-[9] https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1713872 — InfoProbidad: declaración actual de Yerko Ravlic, 28-03-2026
+[6] https://coreatacama.cl/consejeros-regionales/ — CORE Atacama: ficha institucional actual
+[9] https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1713872 — InfoProbidad: DIP 28-03-2026
 [10] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2859-937-AG25 — Mercado Público: OC 2859-937-AG25
 [11] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4881-113-SE25 — Mercado Público: OC 4881-113-SE25
+[12] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4881-106-SE26 — Mercado Público: OC 4881-106-SE26
+[13] https://coreatacama.cl/comisiones/ — CORE Atacama: mandato y miembros de comisiones
+[14] https://www-doc.servel.cl/2025/08/Reporte_Ingresos_Gastos_Definitivas2024.xlsx — SERVEL: reporte oficial definitivo de ingresos, gastos y auditoría 2024; hoja Resultado Auditoria Cuentas revisada por xlsx2csv
+[15] [consultas/yerko-ravlic-dinamo-arts-contracts-6.sql](../consultas/yerko-ravlic-dinamo-arts-contracts-6.sql) — reproducción del cruce con campaign/campaign_expense del oro

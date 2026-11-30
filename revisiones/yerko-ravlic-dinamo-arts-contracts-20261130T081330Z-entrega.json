@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "run_id": "20261130T081330Z",
+  "lead_id": "yerko-ravlic-dinamo-arts-contracts",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/yerko-ravlic-dinamo-arts-contracts-4.sql",
+    "consultas/yerko-ravlic-dinamo-arts-contracts-5.sql",
+    "consultas/yerko-ravlic-dinamo-arts-contracts-6.sql",
+    "fichas/yerko-ravlic-dinamo-arts-contracts.md"
+  ],
+  "origen": "cron"
+}
