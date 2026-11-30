@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261130T020237Z",
+  "lead_id": "alfonso-urzua-gavilan-servicio-salud-occidente-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/alfonso-urzua-gavilan-servicio-salud-occidente-2017-1.sql",
+    "fichas/alfonso-urzua-gavilan-servicio-salud-occidente-2017.md"
+  ],
+  "origen": "cron"
+}
