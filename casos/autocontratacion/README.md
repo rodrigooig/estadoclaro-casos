@@ -2,15 +2,16 @@
 
 Autoridades o funcionarios cuya sociedad declarada le vendió a su propia institución.
 
-14 casos.
+15 casos.
 
 | Caso | Monto de referencia (CLP) |
 |---|---|
 | [Maglio Cicardini pidió reembolsar gastos de campaña a sociedades que su cónyuge declaró controlar](magaly-milla-cicardini-campana-reembolsos-2024.md) | $22.736.021 |
 | [Nancy Marisol Díaz Reyes declaró una empresa que vendió diez órdenes de compra a la Municipalidad de Los Sauces](diaz-reyes-municipalidad-de-los-sauces.md) | $8.000.000 |
+| [Juan Andrés Muñoz registró gastos de campaña con una sociedad en la que declaró «80» en «Cantidad / Porcentaje»](juan-andres-munoz-saavedra-autoproveedor-2024.md) | $6.893.670 |
 | [Jorge Garcés Rojas: Servel registra pagos y gastos rechazados a una sociedad que declaró controlar](jorge-garces-rojas-campana-autoproveedor-2025.md) | $6.441.868 |
 | [Esteban Martínez Rubio declaró una empresa de publicidad a su nombre que recibió 12 órdenes de compra por trato directo de la Municipalidad de Peumo entre 2021 y 2024](martinez-rubio-municipalidad-peumo.md) | $6.062.770 |
-| [La empresa que declaró un funcionario de la Municipalidad de Maule le vendió equipamiento médico a esa misma municipalidad](opazo-encina-municipalidad-maule.md) | $5.950.000 |
+| [Una sociedad declarada por Pablo Opazo recibió una orden de compra de la Municipalidad de Maule](opazo-encina-municipalidad-maule.md) | $5.950.000 |
 | [Pedro Durán: gasto radial de campaña a la sociedad donde declaró trabajar](pedro-jose-duran-sanhueza-autoproveedor-campana-2025.md) | $3.980.000 |
 | [La campaña de Pier Karlezi registró un reembolso por arriendo de una sociedad que declaró controlar](pier-giuseppe-karlezi-inversiones-don-pedro-campana-2025.md) | $2.768.409 |
 | [Juan Carlos Sepúlveda Sepúlveda, jefe de unidad en el Servicio de Salud O'Higgins, declaró una empresa que en junio de 2020 vendió por trato directo al Hospital de San Fernando](sepulveda-sepulveda-servicio-salud-ohiggins.md) | $2.643.840 |
