@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "run_id": "20261130T112431Z",
+  "lead_id": "ortiz-pomerape-serviu-oc",
+  "state": "borrador listo",
+  "product": "caso",
+  "destination": "casos/negocios_estado/ortiz-pomerape-serviu-oc.md",
+  "draft_sha256": "80f4f6ad0e37970c9891e3fbf4f0949492e86699377d1a3d1c1a9fb94b12811b",
+  "files": [
+    "INDICE.md",
+    "borradores/ortiz-pomerape-serviu-oc.md",
+    "consultas/ortiz-pomerape-serviu-oc-3.sql",
+    "consultas/ortiz-pomerape-serviu-oc-4.sql",
+    "consultas/ortiz-pomerape-serviu-oc-5.sql",
+    "fichas/ortiz-pomerape-serviu-oc.md"
+  ],
+  "origen": "cron"
+}
