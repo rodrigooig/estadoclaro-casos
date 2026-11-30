@@ -7,9 +7,7 @@
   "destination": "",
   "draft_sha256": "",
   "files": [
-    "INDICE.md",
-    "consultas/pamela-saldivia-transportes-pinar-20261130-1.sql",
-    "fichas/pamela-saldivia-transportes-pinar-20261130.md"
+    "consultas/pamela-saldivia-transportes-pinar-20261130-1.sql"
   ],
   "origen": "cron"
 }
