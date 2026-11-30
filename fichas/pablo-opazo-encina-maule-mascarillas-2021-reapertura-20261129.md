@@ -36,3 +36,12 @@ Pasa como corrección de caso publicado: reabre fuentes primarias para la declar
 [3] Contraloría, Informe de Investigación Especial 369/2018: https://www.contraloria.cl/buscadorpdf/auditoria/0c65be127c338367f9916716a2ade356/pdf
 [4] Ley Chile, Ley 21.324: https://leychile.cl/navegar?idNorma=1157863
 [5] InfoTransparencia, perfil público de Pablo César Opazo Encina: https://www.infotransparencia.cl/AutoridadFuncionario/82480c1dd3990578f1103374d7ff2482
+
+## Decisión editorial (2026-11-30): publicado
+
+InfoProbidad 592981 registra la acción en PASO2INVERSIONES, RUT 76.694.754-9, con «Cantidad / Porcentaje: 100» y «Controlador: NO»; no permite afirmar 100% de participación.
+Mercado Público confirma que la OC 4690-177-SE21 fue enviada el 28-04-2021 por la Municipalidad de Maule a proveedor del mismo RUT, por $5.950.000, mediante licitación pública y en estado «Aceptada».
+InfoTransparencia registra a Pablo César Opazo Encina como concejal de Maule entre 2015 y 2021, incluyendo la fecha de la orden; no hay evidencia revisada de intervención individual.
+La versión corrige esas dos imprecisiones del caso publicado y conserva límites y explicación de compra licitada; publicar como corrección.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/435
