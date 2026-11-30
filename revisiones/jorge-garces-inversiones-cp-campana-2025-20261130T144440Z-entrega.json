@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261130T144440Z",
+  "lead_id": "jorge-garces-inversiones-cp-campana-2025",
+  "state": "borrador listo",
+  "product": "caso",
+  "destination": "casos/autocontratacion/jorge-garces-inversiones-cp-campana-2025.md",
+  "draft_sha256": "7da3fc4577c6001797d23a3c341f0e610e732984caa59896ab5b85f466a8c46f",
+  "files": [
+    "INDICE.md",
+    "borradores/jorge-garces-inversiones-cp-campana-2025.md",
+    "consultas/jorge-garces-inversiones-cp-campana-2025-1.sql",
+    "fichas/jorge-garces-inversiones-cp-campana-2025.md"
+  ],
+  "origen": "cron"
+}
