@@ -2,7 +2,7 @@
 
 Participaciones societarias declaradas por autoridades en empresas que facturan al Estado, con foco en control y en la participación que enumera el artículo 4 de la Ley 19.886.
 
-23 casos.
+24 casos.
 
 | Caso | Monto de referencia (CLP) |
 |---|---|
@@ -15,6 +15,7 @@ Participaciones societarias declaradas por autoridades en empresas que facturan 
 | [Javier Etcheberry Celhay declaró acciones en Multicaja e ISwitch mientras esas empresas facturaban a Fonasa y a la Armada](etcheberry-celhay-multicaja-iswitch-fonasa-armada.md) | $2.580.677.387 |
 | [Notaria de Coquimbo declaró una participación en la empresa que vendió maquinaria al municipio de La Serena por UF 64.040](rojas-morales-notaria-coquimbo-maquinarias-olmue.md) | $2.313.943.023 |
 | [Danisa Astudillo Peiretti declaró un 5% en dos sociedades de salud que recibieron sobre 70 mil UF en compras de Fonasa y de la red de salud pública](astudillo-peiretti-fonasa-salud.md) | $2.231.764.380 |
+| [La sociedad que Patricia Ortiz declaró controlar recibió cinco órdenes públicas por $1.605 millones, cuatro de SERVIU Arica](ortiz-pomerape-serviu-oc.md) | $1.604.850.377 |
 | [Un concejal de Queilén declara un derecho en la empresa de buses que más facturó al Estado en la zona durante su período](godoy-velasquez-queilen-bus-chilecompra.md) | $1.100.616.755 |
 | [Un concejal de Copiapó declaró una acción en la clínica que facturó UF 21.661 a organismos de salud del Estado durante su período](luz-hidalgo-clinica-atacama-fonasa.md) | $626.272.534 |
 | [Un notario del Poder Judicial declara un derecho en una inmobiliaria que le vendió asesorías a SERVIU Metropolitano por 542 millones de pesos entre 2020 y 2024](rojas-arriagada-notario-pronto-casa-serviu.md) | $542.048.018 |
