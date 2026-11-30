@@ -51,3 +51,12 @@ Las cinco órdenes observadas se tramitaron por licitación pública. El comprad
 ## Límite de revisor
 
 La evaluación anterior halló una OC licitada por CLP $712.415.891 y no documentó nexo funcional individual. La nueva evidencia demuestra cinco órdenes únicas —incluidas otras tres al SERVIU además de la ya conocida—, pero no cambia el hecho de que todas constan como licitaciones públicas ni acredita intervención. La relevancia es la magnitud/reiteración y el cargo; el editor debe decidir si alcanza la vara.
+
+## Decisión editorial (2026-11-30): publicado
+
+InfoProbidad 14-07-2020 identifica a Patricia Andrea Ortiz von Nordenflycht como jueza y registra control de Pomerape S.A., RUT 96.505.020-5; el valor 42.727 se deja como cantidad, no porcentaje.
+Reabrí las cinco fichas de Mercado Público: el mismo RUT aparece en cuatro órdenes de SERVIU Arica y una de JUNJI, todas de licitación pública entre 2017 y 2020; cada estado y monto consignado coincide con las fichas.
+La suma deduplicada de las cinco órdenes es $1.604.850.377; tres constan «Enviada a proveedor», por lo que no se afirma pago ni ejecución completa.
+No hay evidencia revisada de intervención personal, beneficio individual ni competencia judicial sobre los compradores. El patrón y monto son materiales; el texto acota la pregunta y la explicación legítima. Publicar en negocios_estado.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/444
