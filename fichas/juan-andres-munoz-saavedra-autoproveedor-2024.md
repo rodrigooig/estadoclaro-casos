@@ -39,3 +39,12 @@ La explicación ordinaria más fuerte es que la candidatura contrató materiales
 1. InfoProbidad, declaración 1253060 (23-07-2024): https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1253060
 2. Servel, reporte definitivo 2024: https://www-doc.servel.cl/2025/08/Reporte_Ingresos_Gastos_Definitivas2024.xlsx
 3. Tribunal Electoral Regional del Maule, proclamación 11-12-2024: https://www.tribunalelectoraldelmaule.cl/wp-content/uploads/2025/07/Cauquenes-174-2024-PROCLAMACION-CORES.pdf
+
+## Decisión editorial (2026-11-30): publicado
+
+InfoProbidad 1253060 identifica a Juan Andrés Muñoz Saavedra y la sociedad INVERSIONES MUNOZ Y SAAVEDRA LTDA por RUT 76.028.531-5; el dato «80» está en «Cantidad / Porcentaje» y no se presenta como porcentaje.
+El reporte definitivo de Servel registra tres facturas a la candidatura el 24-10-2024 por $416.500, $5.525.170 y $952.000; el total es $6.893.670.
+El auxiliar 107 y el reporte principal confirman solicitudes de reembolso directo para las dos últimas facturas ($6.477.170 en total); no prueban desembolso. La auditoría global figura «Aprueba» y no se atribuye observación individual.
+El caso separa esos hechos, la aprobación global y los límites; la pregunta de auditoría sobre gastos de campaña a una sociedad declarada es concreta. Publicar en autocontratación con titular neutral.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/437
