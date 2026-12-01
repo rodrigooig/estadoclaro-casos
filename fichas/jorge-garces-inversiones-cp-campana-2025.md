@@ -18,3 +18,12 @@ Caso nuevo para auditoría de rendición electoral: documento primario de declar
 
 ## Decisión
 `borrador listo`: pasar al editor para decidir si la revisión de gasto de campaña y la auditoría adversa hacen material la pregunta para el público. Reabrir la ficha si una primaria posterior explica la causal, el pago/restitución o cambia la identificación societaria.
+
+## Decisión editorial (2026-12-01): descartada
+
+Descartar por duplicado. En `origin/main` ya está publicado «Jorge Garcés Rojas: Servel registra pagos y gastos rechazados a una sociedad que declaró controlar», con la misma declaración InfoProbidad ID 1505491, el mismo RUT societario 76.214.007-1 y los mismos seis documentos 267–272 por $6.441.868.
+Reabrí InfoProbidad y el reporte definitivo de Servel: confirman el control declarado y los seis gastos rechazados; la cifra de 90 corresponde al campo «Cantidad / Porcentaje», no la presento como participación porcentual.
+El caso existente añade el pago registrado de $5.413.334 y las órdenes previas de Mercado Público, y explicita que pago y gastos rechazados son registros distintos cuyo posible solapamiento no está establecido.
+El PR no aporta un hecho central distinto; publicarlo duplicaría el caso ya disponible. La URL del caso en main es https://github.com/rodrigooig/estadoclaro-casos/blob/main/casos/autocontratacion/jorge-garces-rojas-campana-autoproveedor-2025.md.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/446
