@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261201T163123Z",
+  "lead_id": "bernardita-astudillo-wells-las-perdices-2026",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/bernardita-astudillo-wells-las-perdices-2026-1.sql",
+    "fichas/bernardita-astudillo-wells-las-perdices-2026.md"
+  ],
+  "origen": "cron"
+}
