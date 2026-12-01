@@ -1,0 +1,31 @@
+# Essio Guidotti Vallejos y ventas de Guidotti Leonelli a Traiguén
+
+**ID:** `essio-guidotti-vallejos-traiguen-oc-20261201`  
+**Estado:** descartada  
+**Pregunta decisiva:** ¿Las ventas de SOCIEDAD COMERCIAL GUIDOTTI LEONELLI E HIJOS LIMITADA a la Municipalidad de Traiguén durante la función pública de Essio Guidotti Vallejos acreditan un nexo con una decisión o beneficio ligado a sus competencias como consejero regional?
+
+## Hechos comprobados
+
+- La declaración InfoProbidad 804395, presentada el 23-03-2022 por Essio Guidotti Vallejos al Gobierno Regional de La Araucanía, declara un DERECHO en SOCIEDAD COMERCIAL GUIDOTTI LEONELLI E HIJOS LIMITADA (RUT 77.021.353-3), cantidad «45», valor CLP $50.000.000, adquisición 06-05-2019 y «Tiene Calidad de Controlador: NO». No interpreto «45» como porcentaje. La misma declaración indica cargo o función «Otro»; la autoridad regional lo identifica como consejero regional de Malleco en el protocolo oficial de junio de 2022. Fuentes: [InfoProbidad 804395](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=804395); [Protocolo oficial DPR Araucanía, 03-06-2022](https://dprlaaraucania.dpr.gob.cl/media/2022/06/Protocolo-Regional-Actualizado-03-de-junio-de-2022.pdf).
+- El oro cruza por RUT 77.021.353-3 nueve órdenes únicas de la Municipalidad de Traiguén entre 26-07-2022 y 06-06-2024, clasificadas dentro de la ventana «during»: CLP $525.841.620 y 14.547,92 UF (UF correspondiente a cada orden en el oro). Ocho constan como provenientes de licitación pública y una, la 3517-40-SE23, como emergencia/urgencia/imprevisto. El acumulado deduplica por código de OC; la consulta y detalle de órdenes están en `consultas/essio-guidotti-vallejos-traiguen-oc-20261201-1.sql`.
+- Reabrí tres primarias de Mercado Público. La OC 3502-416-SE22, aceptada por recepción conforme, identifica al proveedor, su RUT y una construcción de bloques de nichos por CLP $49.500.000, proveniente de licitación pública: [detalle](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3502-416-SE22). La OC 3517-40-SE23 identifica el mismo RUT, fecha 14-03-2023 y compra de cierre perimetral de posta bajo causal «Emergencia, urgencia o imprevisto», por CLP $6.407.375, estado «Aceptada»: [detalle](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3517-40-SE23). La OC 3502-300-SE24 identifica el RUT y el mejoramiento de espacios públicos, desde licitación 3502-25-LP24, CLP $105.957.356, estado «Recepción Conforme»: [detalle](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3502-300-SE24).
+- El protocolo oficial de junio de 2022 y la página vigente del GORE sitúan a Guidotti en el Consejo Regional; esta última describe al CORE como órgano normativo, resolutivo y fiscalizador y el período actual 2025–2029: [Consejeros regionales GORE Araucanía](https://gorearaucania.cl/consejeros-regionales). El comprador de las OCs es la Municipalidad de Traiguén, no el GORE. En las primarias reabiertas no aparece una decisión, evaluación o intervención personal de Guidotti en las compras. Tampoco he encontrado evidencia primaria de que estos proyectos municipales fueran financiados por una asignación del GORE aprobada por él.
+- Servel publica para la candidatura CORE 2024 de «ESSIO EDGARDO GUIDOTTI VALLEJOS» resultado de auditoría «Rechaza» en el libro de auditoría del reporte definitivo. Convertí las hojas del XLSX con `xlsx2csv -a` y busqué el nombre: no hallé líneas suyas en el libro de ingresos y gastos ni en las hojas auxiliares. El reporte no da aquí una causal individual y el dato no enlaza las OCs ni prueba irregularidad: [reporte oficial Servel, XLSX](https://www-doc.servel.cl/2025/08/Reporte_Ingresos_Gastos_Definitivas2024.xlsx). La consulta gold reproducible es `consultas/essio-guidotti-vallejos-traiguen-oc-20261201-2.sql`.
+
+## Explicación legítima más fuerte y límites
+
+La empresa opera en construcción y las primarias examinadas muestran contrataciones municipales; ocho órdenes se originan en licitación pública, mientras que la única compra por emergencia/urgencia fue una obra de cierre perimetral de una posta y figura aceptada. La participación declarada es un derecho de cantidad «45» y no controlador. Ser consejero regional de Malleco no demuestra competencia sobre decisiones de compra de la Municipalidad de Traiguén ni intervención en ellas. El registro de Servel solo acredita un resultado de auditoría rechazado, sin gastos localizados ni causal individual comprobada.
+
+Un medio local informa de una acción ante el Tribunal de Contratación Pública promovida por una UTP integrada por la sociedad y Essio Guidotti Leonelli; no encontré el fallo ni el expediente primario en esta revisión, por lo que no uso ese relato como hecho probado ni como base de la decisión.
+
+## Decisión
+
+**Descartada.** El interés económico y las ventas públicas durante su período como consejero regional son hechos materiales que justifican revisar la relación. Sin embargo, no se acredita el nexo funcional exigido: las compras son de una municipalidad, no del GORE; no se ha probado financiamiento regional ni actuación de Guidotti en la selección, adjudicación, ejecución o fiscalización. La excepción por emergencia tampoco basta por sí sola. No pasa la pregunta 2 de Decisión editorial sin el vínculo con sus atribuciones.
+
+**Qué la reabriría:** (1) convenio, resolución, ficha de proyecto o expediente oficial que acredite que una o más obras fueron financiadas con fondos regionales y el acta que documente participación, voto o intervención de Guidotti en esa asignación; o (2) expediente municipal/acta/registro de compra que pruebe intervención individual o beneficio ligado a su función. También podría reabrirse la pista Servel si aparece la causal oficial concreta del rechazo y un documento que conecte el gasto observado con estas contrataciones.
+
+## Consultas
+
+- Consulta reproducible de declaración, órdenes únicas y total en `consultas/essio-guidotti-vallejos-traiguen-oc-20261201-1.sql`.
+- Consulta reproducible de candidatura y gasto electoral en `consultas/essio-guidotti-vallejos-traiguen-oc-20261201-2.sql`.
+- Oro consultado exclusivamente con `ec-gold-sql`; corte `meta.build_date`: `2026-11-27T21:06:24+00:00`.
