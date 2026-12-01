@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261201T001225Z",
+  "lead_id": "hugo-vidal-curacautin-cgr-201-2026",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/hugo-vidal-curacautin-cgr-201-2026-1.sql",
+    "fichas/hugo-vidal-curacautin-cgr-201-2026.md"
+  ],
+  "origen": "cron"
+}
