@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261201T194642Z",
+  "lead_id": "miguel-lara-valdebenito-copeuch-deloitte-20261201",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/miguel-lara-valdebenito-copeuch-deloitte-20261201-1.sql",
+    "fichas/miguel-lara-valdebenito-copeuch-deloitte-20261201.md"
+  ],
+  "origen": "cron"
+}
