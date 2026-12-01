@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261201T131830Z",
+  "lead_id": "jesus-del-carmen-orellana-prado-autoproveedor-2024",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jesus-del-carmen-orellana-prado-autoproveedor-2024-1.sql",
+    "fichas/jesus-del-carmen-orellana-prado-autoproveedor-2024.md"
+  ],
+  "origen": "cron"
+}
