@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261202T122936Z",
+  "lead_id": "jorge-gabriel-gonzalez-salazar-conadi-20261202",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jorge-gabriel-gonzalez-salazar-conadi-20261202-1.sql",
+    "fichas/jorge-gabriel-gonzalez-salazar-conadi-20261202.md"
+  ],
+  "origen": "cron"
+}
