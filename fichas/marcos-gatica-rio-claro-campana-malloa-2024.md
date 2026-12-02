@@ -2,7 +2,7 @@
 
 - ID: `marcos-gatica-rio-claro-campana-malloa-2024`
 - Estado: descartada
-- Pregunta decisiva: ¿el gasto de campaña a RÍO CLARO Y COMPAÑÍA LIMITADA, donde Gatica declaró 22,5% de acciones, junto con compras públicas de esa radio, documenta un nexo funcional con su posterior cargo de concejal de Rengo?
+- Pregunta decisiva: ¿el gasto de campaña a RÍO CLARO Y COMPAÑÍA LIMITADA, donde Gatica declaró «22,5» en «Cantidad / Porcentaje» (sin unidad expresada), junto con compras públicas de esa radio, documenta un nexo funcional con su posterior cargo de concejal de Rengo?
 
 ## Hechos comprobados
 
