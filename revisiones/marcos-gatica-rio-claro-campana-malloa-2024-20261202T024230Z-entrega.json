@@ -7,8 +7,6 @@
   "destination": "",
   "draft_sha256": "",
   "files": [
-    "INDICE.md",
-    "consultas/marcos-gatica-rio-claro-campana-malloa-2024-1.sql",
     "fichas/marcos-gatica-rio-claro-campana-malloa-2024.md"
   ],
   "origen": "cron"
