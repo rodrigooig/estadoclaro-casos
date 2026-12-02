@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "run_id": "20261202T184034Z",
+  "lead_id": "juan-andres-munoz-saavedra-inversiones-campana-2024",
+  "state": "borrador listo",
+  "product": "caso",
+  "destination": "casos/autocontratacion/juan-andres-munoz-saavedra-inversiones-campana-2024.md",
+  "draft_sha256": "ec558b8c9c1e0e961f753769091b0f061d5c1b3f580ee8560856c5b4a00c8ec6",
+  "files": [
+    "INDICE.md",
+    "borradores/juan-andres-munoz-saavedra-inversiones-campana-2024.md",
+    "consultas/juan-andres-munoz-saavedra-inversiones-campana-2024-1.sql",
+    "consultas/juan-andres-munoz-saavedra-inversiones-campana-2024-2.sql",
+    "fichas/juan-andres-munoz-saavedra-inversiones-campana-2024.md"
+  ],
+  "origen": "cron"
+}
