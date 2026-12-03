@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261203T042210Z",
+  "lead_id": "leonardo-maturana-mavalnet-campana-2025",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/leonardo-maturana-mavalnet-campana-2025-1.sql",
+    "fichas/leonardo-maturana-mavalnet-campana-2025.md"
+  ],
+  "origen": "cron"
+}
