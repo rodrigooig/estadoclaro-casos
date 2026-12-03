@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261203T224645Z",
+  "lead_id": "angel-pastenes-servicios-medicos-iquique-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/angel-pastenes-servicios-medicos-iquique-2017-1.sql",
+    "fichas/angel-pastenes-servicios-medicos-iquique-2017.md"
+  ],
+  "origen": "cron"
+}
