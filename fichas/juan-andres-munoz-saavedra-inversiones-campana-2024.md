@@ -27,3 +27,13 @@ Las líneas son gastos de campaña reportados por factura a una sociedad declara
 ## Qué reabriría
 
 No corresponde otra investigación para decidir la entrega; para corregir el borrador, serviría un documento de Servel que vincule o excluya expresamente estas facturas del reembolso pagado, o documentación primaria que precise la prestación/valor de los servicios.
+
+## Decisión editorial (2026-12-03): descartada
+
+Decisión: descartar por duplicación de un caso ya publicado.
+La declaración 1253060 registra a Juan Andrés Muñoz Saavedra y la sociedad RUT 76.028.531-5, con «80» en «Cantidad / Porcentaje».
+El reporte definitivo de Servel registra las mismas tres facturas del 24-10-2024, por $6.893.670 en total, que el caso publicado ya documenta.
+El documento existente contiene también las dos marcas de reembolso y la aprobación global: https://github.com/rodrigooig/estadoclaro-casos/blob/main/casos/autocontratacion/juan-andres-munoz-saavedra-autoproveedor-2024.md
+No corresponde publicar un segundo caso sobre los mismos hechos; una corrección concreta del existente sería una entrega distinta.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/466
