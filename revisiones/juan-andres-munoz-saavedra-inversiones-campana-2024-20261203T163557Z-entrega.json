@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "run_id": "20261203T163557Z",
+  "lead_id": "juan-andres-munoz-saavedra-inversiones-campana-2024",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md"
+  ],
+  "origen": "cron"
+}
