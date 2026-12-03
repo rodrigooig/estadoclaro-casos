@@ -35,3 +35,13 @@ Pasa las cinco preguntas editoriales como documento de pista: hechos centrales e
 
 ## Reabrir si
 Se acredita participación de Rosati en los cursos o contratos; se identifica en las licitaciones una intervención de ella o de su unidad; o se comprueba que alguno de los compradores era parte del Poder Judicial (lo que las órdenes consultadas no muestran).
+
+## Decisión editorial (2026-12-03): lista para verificacion
+
+Decisión: devolver para precisar la atribución y hacer reproducible el total antes de publicar.
+InfoProbidad registra para Nora Angela Rosati Jerez la sociedad RUT 76.701.383-3 y «50» en el campo «Cantidad / Porcentaje» en 2024 y 2025; Mercado Público confirma, entre otras, las órdenes 1477-509-SE24 por $35.260.000 y 318-194-SE24 por $11.352.000.
+Las fichas 318-194-SE24 y 1252675-118-CC24 describen al proveedor como apoderado de una UTP: verificar el expediente y distinguir el monto de las órdenes del monto atribuible a la sociedad, sin presumir que recibió el total.
+Identificar y enlazar las 11 órdenes que integran $105.852.000 y 2.760,40 UF, con cálculo reproducible; aclarar que las declaraciones son fotos fechadas y comprobar o acotar la participación y el cargo para la orden de octubre de 2026.
+Precisar la unidad del campo «Cantidad / Porcentaje» y aportar evidencia de un nexo funcional o de participación en los contratos, o limitar expresamente la pregunta a la coincidencia temática y patrimonial sin insinuar intervención.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/468
