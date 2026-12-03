@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261203T193840Z",
+  "lead_id": "nora-rosati-justicia-infancia-2024-2026",
+  "state": "borrador listo",
+  "product": "caso",
+  "destination": "casos/negocios_estado/nora-rosati-justicia-infancia-2024-2026.md",
+  "draft_sha256": "789422bf88f5e472c6d570cecfa5c153ede3d2962e50ac9f0fcee154e41ecdd8",
+  "files": [
+    "INDICE.md",
+    "borradores/nora-rosati-justicia-infancia-2024-2026.md",
+    "fichas/nora-rosati-justicia-infancia-2024-2026.md"
+  ],
+  "origen": "cron"
+}
