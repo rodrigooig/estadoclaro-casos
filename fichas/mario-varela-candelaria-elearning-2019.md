@@ -1,0 +1,17 @@
+# Mario Varela Herrera: RUT coincidente y razón social divergente
+
+## Pregunta decisiva
+¿Acreditan las declaraciones y las órdenes que la sociedad La Candelaria SpA declarada por Mario Varela Herrera sea el proveedor de las compras municipales registradas con el mismo RUT?
+
+## Hechos y contraste
+- [InfoProbidad, declaración 318124 de 18-03-2019](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=318124): Mario Varela Herrera declaró ser miembro del órgano ejecutivo de la UDI y declaró acciones de LA CANDELARIA SPA, RUT 76.052.534-0, campo «Cantidad / Porcentaje» 50 y calidad de controlador. El campo no permite convertir automáticamente 50 a porcentaje. La [declaración de 2018](https://www.infoprobidad.cl/Declaracion/declaracion?ID=244705) presenta el mismo nombre y RUT.
+- El oro, corte 2026-12-03T02:20:48+00:00, encuentra 14 órdenes en ventanas acreditadas por declaraciones de 2019–2020 y agrupa CLP $182.079.033 (6.526,82 UF sumadas por orden). Es una semilla derivada, no prueba de titularidad sobre la proveedora ni de gasto pagado. Consulta reproducible: `consultas/mario-varela-candelaria-elearning-2019-1.sql`. El resultado incluye montos convertidos a pesos por la fuente; no confundirlos con moneda original.
+- La [OC 1658-411-SE19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1658-411-SE19), aceptada, enviada el 28-05-2019 por Municipalidad de Temuco, proviene de licitación pública 1658-1045-LQ18 y registra proveedor FUNDACIÓN ELEARNINGAMERICA, RUT 76.052.534-0, por CLP $107.775.000 (3.883,15 UF según el oro). El mismo RUT aparece en InfoProbidad, pero el nombre societario y la forma jurídica no coinciden. No se puede adjudicar la orden a La Candelaria SpA sobre esa base.
+- La [OC 4034-356-CM19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4034-356-CM19), de Cañete, registra también a Fundación Elearningamerica con ese RUT y está expresada en dólares estadounidenses, no en pesos. El oro la convierte para su agregado, no es correcto tratar el monto de origen como CLP.
+- La [BCN](https://www.bcn.cl/historiapolitica/resenas_parlamentarias/wiki/Mario_Varela_Herrera) identifica al exdiputado y prosecretario UDI, y registra su fallecimiento en 2025; el nombre del cónyuge coincide con el de la DIP. Esto apoya identidad personal, no la identidad de los proveedores.
+
+## Explicación legítima y límites
+El RUT puede haberse consignado erróneamente en la declaración o existir otra explicación documental para la discrepancia; no se acreditó cuál. La orden mayor es una contratación pública para servicios educacionales, por licitación; las compras son de municipios, no de la UDI. No se halló evidencia de intervención de Varela en adjudicaciones ni documento que establezca relación entre La Candelaria SpA y Fundación Elearningamerica. Misma secuencia de RUT y DV no resuelve una contradicción de nombre y tipo de entidad. No se revisó una copia registral societaria.
+
+## Decisión
+**Descartada.** La identidad de la sociedad proveedora frente a la declarada es el eslabón central y no se pudo verificar; tampoco hay nexo funcional probado. Reabrir con declaración rectificada o documento registral primario que identifique inequívocamente a La Candelaria y explique la relación con el RUT/proveedor, junto con expediente de intervención o nexo funcional material. No se afirma irregularidad, ni que el RUT sea necesariamente un error.

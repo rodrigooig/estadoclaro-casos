@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261204T171548Z",
+  "lead_id": "mario-varela-candelaria-elearning-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/mario-varela-candelaria-elearning-2019-1.sql",
+    "fichas/mario-varela-candelaria-elearning-2019.md"
+  ],
+  "origen": "cron"
+}
