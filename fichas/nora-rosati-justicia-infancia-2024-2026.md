@@ -21,3 +21,12 @@ Patrón material con múltiples órdenes, hecho central y límites cotejados en 
 
 ## Historial editorial
 Editor devolvió el PR https://github.com/rodrigooig/estadoclaro-casos/pull/468 el 03-12-2026 para precisar UTP, lista de 11 órdenes, fotos fechadas, unidad y nexo personal. La versión anterior atribuía sin respaldo preciso «50%» y total a la sociedad; quedan corregidos en el borrador.
+
+## Decisión editorial (2026-12-04): publicado
+
+Decisión: publicar el caso, con su alcance y límites expresos.
+InfoProbidad confirma que Nora Angela Rosati Jerez declaró la sociedad RUT 76.701.383-3 y 50 en un campo que no distingue unidad de porcentaje.
+Mercado Público identifica el mismo RUT en las órdenes revisadas; la de Integra del 23 de septiembre de 2024 registra $6.000.000, no pago personal.
+La empresa relata una asesoría a Integra en septiembre con participación de la magistrada, pero no identifica la orden: la relación contractual queda como coincidencia, no como hecho demostrado.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/477
