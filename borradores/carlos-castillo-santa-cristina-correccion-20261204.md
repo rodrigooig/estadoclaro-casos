@@ -1,12 +1,16 @@
 # Una sociedad declarada por el exconcejal Carlos Castillo recibió órdenes para transportar agua en Limarí
 
-Carlos Alejandro Castillo Cortes declaró como concejal de Monte Patria una participación en Transportes Santa Cristina, RUT 76.881.081-8: en sus declaraciones de marzo de 2023 y 2024 consignó 40 en el campo «Cantidad / Porcentaje», con adquisición indicada el 18 de junio de 2018.[1][2] El campo no distingue por sí solo cantidad de porcentaje. La publicación anterior trataba 34 órdenes hasta junio de 2026 como concurrentes con su ejercicio: esa atribución temporal no está sustentada y se corrige aquí.
+Carlos Alejandro Castillo Cortes declaró como concejal de Monte Patria una participación en Transportes Santa Cristina, RUT 76.881.081-8: en sus declaraciones de marzo de 2023 y 2024 consignó 40 en el campo «Cantidad / Porcentaje», con adquisición indicada el 18 de junio de 2018.[1][2] El campo no distingue por sí solo cantidad de porcentaje. La versión publicada ya distinguía diez órdenes enviadas durante el cargo de otras 24 posteriores; esta corrección precisa el alcance de la orden de 2021 y evita presentar órdenes como facturación o pagos.
 
 El Tribunal Electoral de Coquimbo calificó la elección de concejales de Monte Patria de octubre de 2024 y proclamó a otras personas para el período siguiente.[4] La declaración presentada por Castillo el 1 de julio de 2025 es una **rectificación**, repite la asunción del 13 de julio de 2021 y no acredita por sí sola que siguiera en el cargo durante 2025 o 2026.[3] Una orden de noviembre de 2025 por $341.481.805 (8.613,80 UF) existe, pero no debe sumarse como orden durante su ejercicio solo por esa rectificación.[14]
 
 ## Órdenes durante el período documentado
 
-Para la ventana acreditada por el cruce de declaraciones del exconcejal, el registro de órdenes identifica nueve órdenes únicas, enviadas entre abril de 2023 y noviembre de 2024, por $189.966.635 en pesos de sus respectivas fechas (5.186,44 UF sumadas a la fecha de cada orden). Las nueve muestran recepción conforme; son montos de órdenes, no pagos efectivamente comprobados ni ingresos personales. Ocho son de la Delegación Provincial de Limarí y una de la Delegación Regional de Coquimbo.[5][6][7][8][9][10][11][12][13]
+El cruce vigente del oro identifica nueve órdenes únicas entre abril de 2023 y noviembre de 2024, por $189.966.635 en pesos de sus respectivas fechas (5.186,44 UF sumadas a la fecha de cada orden). Son ocho de la Delegación Provincial de Limarí y una de la Delegación Regional de Coquimbo. No son necesariamente todas las órdenes del período: el cruce actual no incluye la de 2021 descrita a continuación. Las nueve muestran recepción conforme; son montos de órdenes, no pagos efectivamente comprobados ni ingresos personales.[5][6][7][8][9][10][11][12][13]
+
+La orden 953-383-SE21, incluida en la publicación anterior y comprobada en Mercado Público, fue enviada el 28 de julio de 2021 por la Delegación Regional de Coquimbo a la misma sociedad, por $13.500.000 (453,71 UF al valor de la fecha). Aunque el envío es posterior al inicio del cargo declarado el 13 de julio de 2021, la descripción indica que el servicio de distribución de agua en sectores rurales de Monte Patria correspondía a marzo-mayo de 2021, antes de esa asunción. La declaración como candidato de enero de 2021 ya registraba la sociedad y la participación. No debe confundirse fecha de envío con fecha de prestación o decisión de contratar.[1][15][16][17]
+
+Estas diez órdenes individualizadas suman $203.466.635 (5.640,15 UF sumadas a la fecha de cada envío); esta cifra combina las nueve del cruce actual con la orden de 2021 verificada por separado. No demuestra que las diez prestaciones ocurrieran durante el cargo ni que el listado sea exhaustivo.[5][6][7][8][9][10][11][12][13][15]
 
 - 24 de abril de 2023: orden 1343-26-SE23, $39.900.000 (1.115,76 UF), emergencia, traslado y entrega de agua en Combarbalá.[5]
 - 26 de junio de 2023: orden 1343-130-SE23, $32.700.000 (906,20 UF), licitación pública 1343-5-LR23, agua en Punitaqui.[6]
@@ -22,7 +26,7 @@ La orden regional explica que la resolución exenta 616 del 28 de junio de 2024 
 
 ## Alcance y explicación alternativa
 
-El comprador de las nueve órdenes es una delegación presidencial, no la Municipalidad de Monte Patria; las órdenes de agua identificadas especifican rutas de otras comunas o no identifican una comuna. La empresa y su participación ya estaban declaradas antes de estas órdenes.[1][2] Las compras respondían a necesidades de abastecimiento de agua, y dos de las nueve órdenes provienen de licitaciones públicas.[6][10] La coincidencia no acredita que Castillo interviniera en las compras, ni prueba infracción o beneficio personal. La categoría de emergencia no resuelve por sí sola la legalidad de cada procedimiento.
+El comprador de las diez órdenes es una delegación presidencial, no la Municipalidad de Monte Patria. La orden de 2021 sí identifica servicios en Monte Patria anteriores a la asunción; las otras nueve especifican otras comunas o no identifican comuna.[15] La sociedad estaba declarada antes de esas órdenes.[16] Las compras respondían a necesidades de abastecimiento de agua, y dos de las nueve órdenes de 2023-2024 provienen de licitaciones públicas.[6][10] La coincidencia no acredita que Castillo interviniera en las compras, ni prueba infracción o beneficio personal. La categoría de emergencia no resuelve por sí sola la legalidad de cada procedimiento.
 
 ## Qué falta verificar
 
@@ -46,3 +50,6 @@ El comprador de las nueve órdenes es una delegación presidencial, no la Munici
 [12] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1343-128-SE24
 [13] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=953-453-SE24
 [14] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1612-208-SE25
+[15] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=953-383-SE21
+[16] https://www.infoprobidad.cl/Declaracion/Declaracion?ID=588735
+[17] https://www.sii.cl/valores_y_fechas/uf/uf2021.htm
