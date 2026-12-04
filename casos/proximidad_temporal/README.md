@@ -8,5 +8,5 @@ Negocios de sociedades declaradas cuya primera o última orden de compra al Esta
 |---|---|
 | [La empresa familiar de Carolina Martínez Ebner y sus ventas al Estado, antes y después de sus dos candidaturas](martinez-ebner-peumayen-ordenes-compra.md) | $1.978.028.286 |
 | [Sociedad de combustibles del alcalde de Peralillo mantiene ventas a la Municipalidad de Pumanque hasta julio de 2026](cumsille-peralillo-sociedad-combustibles-pumanque.md) | $142.653.007 |
-| [Marcos Contreras Enos: la sociedad que declaró en el Comité Técnico de Admisibilidad vendió al Estado entre abril de 2023 y febrero de 2024](contreras-enos-comite-admisibilidad-compras-publicas.md) | $140.659.359 |
 | [Jefe de unidad de la Corporación Administrativa del Poder Judicial en Tomé controla la agencia de viajes que vendió $70,8 millones a la Municipalidad](rodriguez-rossel-agencia-viajes-tome.md) | $70.827.472 |
+| [Marcos Contreras Enos: dos órdenes a una sociedad declarada durante el Comité de Admisibilidad](contreras-enos-comite-admisibilidad-compras-publicas.md) | n/d |
