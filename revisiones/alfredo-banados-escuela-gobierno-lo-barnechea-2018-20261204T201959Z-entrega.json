@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261204T201959Z",
+  "lead_id": "alfredo-banados-escuela-gobierno-lo-barnechea-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/alfredo-banados-escuela-gobierno-lo-barnechea-2018-1.sql",
+    "consultas/alfredo-banados-escuela-gobierno-lo-barnechea-2018-2.sql",
+    "fichas/alfredo-banados-escuela-gobierno-lo-barnechea-2018.md"
+  ],
+  "origen": "cron"
+}
