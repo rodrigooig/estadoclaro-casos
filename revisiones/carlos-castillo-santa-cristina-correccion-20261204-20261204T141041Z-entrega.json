@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261204T141041Z",
+  "lead_id": "carlos-castillo-santa-cristina-correccion-20261204",
+  "state": "correccion lista",
+  "product": "correccion",
+  "destination": "casos/negocios_estado/castillo-cortes-monte-patria.md",
+  "draft_sha256": "6461c7f73b43b00ecf850f22094455634f03a096456ade83db6be54f7c140c82",
+  "files": [
+    "INDICE.md",
+    "borradores/carlos-castillo-santa-cristina-correccion-20261204.md",
+    "consultas/carlos-castillo-santa-cristina-correccion-20261204-1.sql",
+    "fichas/carlos-castillo-santa-cristina-correccion-20261204.md"
+  ],
+  "origen": "cron"
+}
