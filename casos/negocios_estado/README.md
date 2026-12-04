@@ -2,7 +2,7 @@
 
 Participaciones societarias declaradas por autoridades en empresas que facturan al Estado, con foco en control y en la participación que enumera el artículo 4 de la Ley 19.886.
 
-24 casos.
+25 casos.
 
 | Caso | Monto de referencia (CLP) |
 |---|---|
@@ -26,6 +26,7 @@ Participaciones societarias declaradas por autoridades en empresas que facturan 
 | [Una fiscal adjunta del Ministerio Público declara una participación en la empresa que vendió 3.827 UF al SAG y la Universidad de Chile entre 2020 y 2026](encina-calquin-encipharm-sag.md) | $144.263.972 |
 | [Camila Cárdenas Oyarzún declaró el control de una empresa que vendió 3.869 UF al Estado entre 2023 y 2025](cardenas-oyarzun-metalpro-conservadora-aysen.md) | $144.052.033 |
 | [El alcalde de Tiltil firmó contratos estatales por $122,36 millones como representante legal de su empresa y la omitió en InfoProbidad el mismo día en que aceptó la prórroga](cesar-mena-retamal-servicios-profesionales-ktc-tiltil.md) | $122.360.000 |
+| [Jueza declaró una sociedad vinculada a órdenes de capacitación en niñez](nora-rosati-justicia-infancia-2024-2026.md) | $105.852.000 |
 | [Vitacura contrató en 2023 a una empresa que Pablo Allard había declarado controlar](pablo-allard-serrano-pasarela-vitacura.md) | $62.758.630 |
 | [Dos sociedades de Jorge Vaccaro Collao, concejal de Chillán hasta 2021, vendieron UF 1.333 al Estado durante su período y UF 8.536 en los dos años siguientes](vaccaro-collao-negocios-estado.md) | $38.906.325 |
 | [Una empresa que un concejal de Huara declaró controlar recibió $13,1 millones de Pozo Almonte por una clínica deportiva](carlos-carvajal-cyg-pozo-almonte-clinica-deportiva-20261127.md) | $13.111.374 |
