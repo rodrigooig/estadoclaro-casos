@@ -24,3 +24,12 @@ Las órdenes atendían abastecimiento de agua y dos derivan de licitación públ
 ## Decisión
 
 Corrección lista: sustituir el texto entero porque título y varios párrafos reiteran el agregado temporal equivocado y presentan órdenes como facturación. El núcleo comprobado permanece: nueve órdenes materiales a una empresa declarada durante el período documentado. Afirmación más débil: la ventana 2024-12 no se acredita con acta de cese; se usa el corte conservador del modelo y fallo electoral, sin afirmar fecha exacta de cese. El editor debe comprobar fuentes y decidir publicación.
+
+## Decisión editorial (2026-12-04): lista para verificacion
+
+Decisión: devolver la corrección para ajustar dos afirmaciones comprobables.
+La versión actualmente publicada distingue expresamente 10 órdenes durante el cargo y 24 posteriores; el borrador dice erróneamente que atribuía las 34 al ejercicio.
+InfoProbidad confirma las declaraciones de 2023 y 2024 y su sociedad; el fallo electoral proclama a otras personas y la declaración de 2025 es rectificación.
+Mercado Público confirma las órdenes 1343-26-SE23 y 953-453-SE24. Revisar también la orden de 2021 incluida en el caso vigente antes de reducir la serie a nueve y explicar el alcance de la cifra.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/482
