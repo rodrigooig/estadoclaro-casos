@@ -17,3 +17,12 @@ La sociedad prestaba asesoría jurídica especializada a un organismo municipal 
 **correccion lista**: la fecha oficial modifica materialmente el marco temporal de [caso publicado](https://github.com/rodrigooig/estadoclaro-casos/blob/main/casos/proximidad_temporal/contreras-enos-comite-admisibilidad-compras-publicas.md), que dejaba abierta esa fecha y exhibía cinco órdenes sin aclarar que tres eran posteriores a la disolución. Se conserva lo sostenido y separa el hecho posterior; sin atribuir porcentaje ni sumar órdenes en UF. Cifra más débil: equivalencias CLP calculadas por el oro para órdenes expresadas en UF, mostradas como referencia, no monto contractual en pesos. Fuente central reabierta: InfoProbidad, órdenes y término institucional. Reabrir materialmente ante expediente/facturas o evidencia de intervención personal.
 
 Consulta reproducible: `consultas/marcos-contreras-enos-comite-cese-correccion-20261204-1.sql`; oro `meta.build_date` 2026-12-03T02:20:48+00:00.
+
+## Decisión editorial (2026-12-04): publicado
+
+Decisión: publicar la corrección temporal y conservar los límites de atribución.
+InfoProbidad identifica a Marcos Contreras Enos, el comité y la sociedad por RUT 76.155.653-3; registra 20 en «Cantidad / Porcentaje».
+El Proceso Constitucional informa la disolución del comité el 7 de noviembre de 2023; la orden de Pensiones por $60.000.000 es posterior.
+Mercado Público registra las dos órdenes de CODEDUC de abril en 60 y 720 UF; podrían superponerse y no prueban intervención ni pago personal.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/484
