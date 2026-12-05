@@ -1,0 +1,18 @@
+# Álvaro Lavín Aliaga — Conéctate Global y compras municipales de 2020
+
+## Pregunta decisiva
+¿Las compras municipales a Conéctate Global durante la ventana de la declaración de Álvaro Lavín Aliaga tienen un nexo documentado con sus funciones públicas o su intervención en las decisiones de compra?
+
+## Hechos y fuentes
+- [InfoProbidad, declaración del 26-04-2020](https://www.infoprobidad.cl/Declaracion/Declaracion/543229): Lavín figura como miembro del órgano ejecutivo de la UDI y declara acciones en CONECTATE GLOBAL SA, RUT 76.113.351-9, calidad de controlador «SI» y 50 en el campo ambiguo «Cantidad / Porcentaje», sin asumir que sean porcentaje. La misma foto consigna actividades remuneradas como abogado en Municipalidad de Providencia y político en Gobierno Metropolitano de Santiago. La declaración no prueba permanencia hasta las órdenes ni intervención en ellas.
+- [OC 4301-429-SE20](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4301-429-SE20): Zapallar envió el 01-12-2020 una orden aceptada por $79.968.000 (2.754,01 UF según oro) a ese mismo RUT para diez sistemas de control COVID; proviene de la licitación pública 4301-18-LP20. Aceptación no prueba pago ni recepción efectiva.
+- [OC 3485-738-SE20](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3485-738-SE20): Nueva Imperial envió el 16-10-2020 una orden aceptada por $20.825.000 (724,21 UF) al mismo RUT, proveniente de licitación pública.
+- [OC 2799-665-SE20](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2799-665-SE20): Los Andes envió el 04-08-2020 una orden con recepción conforme por $7.367.290 (257,02 UF) al mismo RUT para elementos de protección personal, bajo la causal emergencia, urgencia o imprevisto. No se consultó la resolución justificativa: la etiqueta por sí sola no demuestra cumplimiento o incumplimiento.
+- El oro, corte 2026-12-04T19:31:03+00:00, lista seis órdenes únicas, de cuatro compradores, $123.222.834 nominales (4.260,19 UF a valor de cada fecha), entre agosto y diciembre de 2020 dentro de la ventana de la foto declarada. Tres fichas anteriores se cotejaron en primarias, no las otras tres. La consulta `consultas/alvaro-lavin-conectate-compras-2020-2.sql` separa el grano por orden: la misma OC aparece en distintas ventanas de declaración y no debe sumarse dos veces. La ventana no demuestra vigencia real del cargo o tenencia.
+- [CIPER, 05-07-2018](https://www.ciperchile.cl/2018/07/05/fraude-en-corporacion-municipal-de-rancagua-involucra-a-alcalde-soto-en-trama-de-acoso-sexual/) ya había publicado antecedentes sobre Lavín y Conéctate Global en Rancagua: no se usan sus alegaciones para atribuir irregularidad a las órdenes de 2020.
+
+## Explicación legítima y límites
+Los compradores de las órdenes revisadas no son Providencia, el Gobierno Metropolitano ni el partido; dos proceden de licitación pública y una se emitió por emergencia para insumos de protección. Pueden ser ventas ordinarias. No se identificó acto que vincule a Lavín con la selección o recepción, ni resolución que concrete una anomalía en la causal, ni facultad suya sobre los municipios compradores. La prensa revisada refiere a otros hechos y fechas; no acredita intervención en estas compras. Falta el expediente de la orden de emergencia. No se infiere infracción de la propiedad o monto.
+
+## Decisión: descartada
+Aunque existe recurrencia y monto material, no se documentó el nexo funcional concreto ni intervención en estas compras; la explicación legítima no se ha refutado. Reabrir ante un expediente primario que acredite intervención individual, atribución funcional pertinente o anomalía concreta en selección o causal.
