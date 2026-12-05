@@ -21,7 +21,7 @@ Participaciones societarias declaradas por autoridades en empresas que facturan 
 | [Un notario del Poder Judicial declara un derecho en una inmobiliaria que le vendió asesorías a SERVIU Metropolitano por 542 millones de pesos entre 2020 y 2024](rojas-arriagada-notario-pronto-casa-serviu.md) | $542.048.018 |
 | [Una empresa con participación del alcalde de Lonquimay facturó UF 13.295 al Sernameg entre 2023 y 2024](yanez-rivas-eyd-consultores-lonquimay.md) | $495.000.000 |
 | [Alejandro Riquelme Ducci y la red Magallania: fondos F.N.D.R., compras públicas, patrimonio, campaña y vínculo con la Fiscalía de Punta Arenas](alejandro-riquelme-ducci-magallania-punta-arenas.md) | $245.640.000 |
-| [Carlos Alejandro Castillo Cortés, concejal de Monte Patria entre 2021 y 2024, declaró una participación en una empresa de transporte que facturó $203 millones al Estado durante su período y $2.567 millones después](castillo-cortes-monte-patria.md) | $203.466.635 |
+| [Una sociedad declarada por el exconcejal Carlos Castillo recibió órdenes para transportar agua en Limarí](castillo-cortes-monte-patria.md) | $203.466.635 |
 | [Una sociedad donde el diplomático Devia Aldunate declara acciones vendió al Estado en 2020 y 2022](devia-aldunate-piddo-montiglio.md) | $168.323.577 |
 | [Una fiscal adjunta del Ministerio Público declara una participación en la empresa que vendió 3.827 UF al SAG y la Universidad de Chile entre 2020 y 2026](encina-calquin-encipharm-sag.md) | $144.263.972 |
 | [Camila Cárdenas Oyarzún declaró el control de una empresa que vendió 3.869 UF al Estado entre 2023 y 2025](cardenas-oyarzun-metalpro-conservadora-aysen.md) | $144.052.033 |
