@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261205T022856Z",
+  "lead_id": "sergio-jorquera-ccbolsa-pwc-20261205",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/sergio-jorquera-ccbolsa-pwc-20261205-1.sql",
+    "fichas/sergio-jorquera-ccbolsa-pwc-20261205.md"
+  ],
+  "origen": "cron"
+}
