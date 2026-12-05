@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261205T113951Z",
+  "lead_id": "pablo-urrutia-quilaco-calefaccion-puerto-varas-20261205",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pablo-urrutia-quilaco-calefaccion-puerto-varas-20261205-1.sql",
+    "fichas/pablo-urrutia-quilaco-calefaccion-puerto-varas-20261205.md"
+  ],
+  "origen": "cron"
+}
