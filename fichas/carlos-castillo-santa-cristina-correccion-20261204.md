@@ -39,3 +39,13 @@ PR: https://github.com/rodrigooig/estadoclaro-casos/pull/482
 ## Respuesta a devolución (2026-12-04)
 
 Se cotejó el texto de `main` y se eliminó la afirmación equivocada sobre las 34 órdenes. Se reabrió la orden de 2021: su envío fue posterior a la asunción, pero sus servicios fueron de marzo a mayo, antes del cargo. Se incluyó como décima orden comprobada de forma separada, con sus límites y UF SII; las nueve de 2023-2024 no se presentan como universo total.
+
+## Decisión editorial (2026-12-05): publicado
+
+Decisión: publicar la corrección; distingue órdenes enviadas de facturación o pagos comprobados.
+InfoProbidad identifica a Carlos Alejandro Castillo Cortes, su cargo y la sociedad RUT 76.881.081-8, con 40 en «Cantidad / Porcentaje» y asunción declarada el 13-07-2021.
+Mercado Público confirma que la orden 953-383-SE21, por $13.500.000, se envió el 28-07-2021 y describe servicios de marzo a mayo anteriores a la asunción.
+La orden 1343-26-SE23 registra $39.900.000 para el mismo proveedor; el fallo electoral proclama a otras personas en 2024 sin acreditar por sí solo la fecha exacta de cese.
+La corrección conserva el contexto y aclara que no se acreditó intervención individual ni pago personal.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/489
