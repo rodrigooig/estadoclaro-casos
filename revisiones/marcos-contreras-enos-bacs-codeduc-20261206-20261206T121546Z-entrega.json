@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261206T121546Z",
+  "lead_id": "marcos-contreras-enos-bacs-codeduc-20261206",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/marcos-contreras-enos-bacs-codeduc-20261206-1.sql",
+    "fichas/marcos-contreras-enos-bacs-codeduc-20261206.md"
+  ],
+  "origen": "cron"
+}
