@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261206T212752Z",
+  "lead_id": "andrea-sepulveda-dachelet-tahos-20261206",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/andrea-sepulveda-dachelet-tahos-20261206-1.sql",
+    "fichas/andrea-sepulveda-dachelet-tahos-20261206.md"
+  ],
+  "origen": "cron"
+}
