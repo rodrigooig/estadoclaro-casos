@@ -1,0 +1,20 @@
+# Mario Enrique Riera Navarro y Misterticket: orden de Linares y licitaciones de entradas
+
+**Estado: descartada — 2026-12-06.**
+
+## Pregunta decisiva
+¿Una facultad del secretario judicial o su intervención personal vincula su función con las compras municipales hechas a su empresa, o existe una anomalía documentada en la contratación?
+
+## Hechos y fuentes
+- [InfoProbidad, declaración 5074994 del 21-03-2023](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5074994): Mario Enrique Riera Navarro declaró cargo de secretario del Poder Judicial, Curicó, asunción 01-01-2023; declaró un derecho en Mario Enrique Riera Navarro EIRL, RUT 76.537.569-K, con 100 en Cantidad / Porcentaje y calidad de controlador «SI». Es una foto autodeclarada. Actividad laboral: secretario subrogante de reemplazo.
+- [OC 2333-582-SE23 de Mercado Público](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2333-582-SE23): Municipalidad de Linares, proveedor Producciones Mario Enrique Riera Navarro EIRL, RUT 76.537.569-K, envío 11-05-2023 y recepción conforme, $26.800.000 (745,20 UF según oro a fecha de envío), presentación artística de Los Vásquez. La causal registrada es «Si solo existe un proveedor del bien o servicio»; la orden por sí sola no acredita exclusividad ni pago efectivo. No se comprobó el expediente que sustenta la causal.
+- [OC 1216077-170-SE25](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1216077-170-SE25): corporación de deportes de Curicó, mismo RUT, aceptada 10-12-2025, originada en licitación 1216077-13-L125, para sistema de entradas, total simbólico $1 (0,00 UF según redondeo del oro). La especificación del proveedor menciona un porcentaje como cargo por servicio: $1 no representa necesariamente remuneración total.
+- [OC 1230744-230-SE26](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1230744-230-SE26): corporación municipal de cultura de Molina, mismo RUT, aceptada 04-11-2026, licitación 1230744-12-L126; la especificación indica cargo por servicio agregado al precio de la entrada. El precio de referencia no permite cuantificar ingresos efectivos.
+- La consulta reproducible `consultas/mario-riera-navarro-misterticket-linares-2023-1.sql`, sobre oro con corte 2026-12-04T19:31:03+00:00, identifica cuatro códigos en ventanas declaradas, incluida una orden de 2023 enviada al proveedor por $1 (0,00 UF al redondeo del oro), además de los tres anteriores. Son tres compradores distintos al Poder Judicial; no se verificó individualmente esa cuarta orden. El oro no prueba pagos y una suma de $1 para servicios de ticketera no refleja necesariamente su valor económico.
+- El [Diario Oficial de 15-05-2026](https://www.diariooficial.interior.gob.cl/publicaciones/2026/05/15/44450/03/2806011.pdf) identifica a una persona de igual nombre completo como secretario subrogante del Segundo Juzgado Civil de Curicó; la declaración ya identifica persona, cargo y comuna. Este aviso de 2026 no acredita por sí solo el cargo exacto en 2023.
+
+## Explicación legítima más fuerte y límites
+La sociedad prestó un espectáculo al municipio y ofreció plataformas de venta de entradas a corporaciones distintas del Poder Judicial. La orden de Linares declara proveedor único; sin revisar sus anexos no se puede confirmar ni refutar la justificación. La licitación pública explica la vía de las otras dos órdenes cotejadas. No se halló en las fuentes revisadas un acto que conecte las facultades del secretario con estas compras ni intervención individual; eso no prueba que no exista. La contratación con entidades distintas y la coincidencia societaria no prueban una infracción.
+
+## Decisión y reapertura
+Descartada: una orden material y dos contratos de plataforma no constituyen por sí solos nexo funcional, intervención ni anomalía concreta demostrada; además el documento justificativo del trato directo no se verificó. Reabrir ante expediente primario de intervención o competencia judicial pertinente, compra del Poder Judicial, o antecedentes oficiales que contradigan fundadamente la exclusividad invocada.
