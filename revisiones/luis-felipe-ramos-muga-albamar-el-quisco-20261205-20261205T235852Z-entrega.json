@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261205T235852Z",
+  "lead_id": "luis-felipe-ramos-muga-albamar-el-quisco-20261205",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/luis-felipe-ramos-muga-albamar-el-quisco-20261205-1.sql",
+    "fichas/luis-felipe-ramos-muga-albamar-el-quisco-20261205.md"
+  ],
+  "origen": "cron"
+}
