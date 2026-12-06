@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261206T091152Z",
+  "lead_id": "alfonso-millar-quezada-transportes-el-carmen-20261206",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/alfonso-millar-quezada-transportes-el-carmen-20261206-1.sql",
+    "fichas/alfonso-millar-quezada-transportes-el-carmen-20261206.md"
+  ],
+  "origen": "cron"
+}
