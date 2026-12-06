@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261206T060701Z",
+  "lead_id": "luis-felipe-ramos-muga-albamar-20261206",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/luis-felipe-ramos-muga-albamar-20261206-1.sql",
+    "fichas/luis-felipe-ramos-muga-albamar-20261206.md"
+  ],
+  "origen": "cron"
+}
