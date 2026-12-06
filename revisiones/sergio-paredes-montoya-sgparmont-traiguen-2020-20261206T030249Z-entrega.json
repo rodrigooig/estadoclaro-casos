@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261206T030249Z",
+  "lead_id": "sergio-paredes-montoya-sgparmont-traiguen-2020",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/sergio-paredes-montoya-sgparmont-traiguen-2020-1.sql",
+    "fichas/sergio-paredes-montoya-sgparmont-traiguen-2020.md"
+  ],
+  "origen": "cron"
+}
