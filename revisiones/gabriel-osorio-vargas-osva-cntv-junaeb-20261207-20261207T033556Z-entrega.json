@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261207T033556Z",
+  "lead_id": "gabriel-osorio-vargas-osva-cntv-junaeb-20261207",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/gabriel-osorio-vargas-osva-cntv-junaeb-20261207-1.sql",
+    "fichas/gabriel-osorio-vargas-osva-cntv-junaeb-20261207.md"
+  ],
+  "origen": "cron"
+}
