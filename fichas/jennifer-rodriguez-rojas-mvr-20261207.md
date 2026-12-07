@@ -1,0 +1,18 @@
+# Jennifer Eleonora Rodríguez Rojas y MVR: descarte
+
+**Pregunta decisiva:** ¿hay una compra relacionada con la función en el Ministerio Público o una actuación de la funcionaria que haga material la contratación de MVR por organismos públicos?
+
+## Hechos y verificaciones
+
+- El oro, corte 2026-12-07T17:41:42+00:00, atribuye a Jennifer Eleonora Rodríguez Rojas el cargo de abogado asistente de fiscal en Ministerio Público, asunción 16-08-2013, cese 06-04-2026 y 50 acciones no controladoras de Importadora y Comercializadora MVR SpA, RUT 77.214.593-4. La cifra es cantidad, no porcentaje. **No se logró confirmar en primaria**: InfoProbidad respondió «Declaración no disponible» para las DIP [2025](https://www.infoprobidad.cl/Declaracion/BuscarDeclaracion?declaracion=0e12528f2b4ac4cae582ef36932b8106), [2024](https://www.infoprobidad.cl/Declaracion/BuscarDeclaracion?declaracion=b1733b435aa84fa576c4696275a600f2) y [cese 2026](https://www.infoprobidad.cl/Declaracion/BuscarDeclaracion?declaracion=4f3f9726da28f2f04de0fc5f0553a960); también se probó la ficha ID 1442447 y búsqueda web nominal. El vínculo se mantiene como pista del oro, no hecho primario establecido.
+- Con fecha hasta el cese indicado por el oro, ocho códigos únicos del cruce durante ventana declarada suman preliminarmente $26.088.793 (681,94 UF) a siete compradores. Consulta reproducible: `consultas/jennifer-rodriguez-rojas-mvr-20261207-1.sql`. No se deduce pago ni que todos sean contratación definitiva; no se cotejaron en primaria los ocho. `same_institution` nulo no significa falso.
+- Mercado Público confirma que la [OC 2454-118-TD25](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2454-118-TD25), enviada el 25-08-2025 por Quinta Normal a MVR, RUT 77.214.593-4, está en recepción conforme por $8.727.431 (221,99 UF según oro); son talleres científicos para escolares. La causal indicada es proveedor único. La [OC 2454-186-SE24](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2454-186-SE24), enviada el 23-09-2024, también en recepción conforme, es por talleres y $6.996.902 (184,69 UF según oro), causal contratación con titular de propiedad intelectual o industrial. El oro informa $6.996.903: diferencia de $1, se prefiere la ficha primaria para esa orden.
+- No se obtuvo el expediente de justificación del trato directo 2454-14-FTD25: la URL de búsqueda probada redirigió a portada. No se ha acreditado intervención de Rodríguez, relación de estas compras educacionales con una causa bajo su responsabilidad ni competencia de selección sobre el municipio. No afirmar que esos vínculos no existen fuera de lo revisado.
+
+## Explicación legítima y límites
+
+Las fichas describen servicios educativos concretos, y registran causales de selección; ello es compatible con una contratación legítima, sin demostrar por sí solo la procedencia legal de cada causal. Las compras son municipales y no del Ministerio Público. La mera coincidencia con una sociedad atribuida por el oro no prueba conflicto ni intervención. La indisponibilidad de las declaraciones impide verificar primariamente la titularidad y su fecha.
+
+## Decisión
+
+**Descartada:** falta primaria accesible del vínculo societario y no se acreditó nexo funcional o intervención; aun con dos órdenes corroboradas, no pasa las preguntas editoriales 1 y 2. Reabrir con DIP o escritura oficial accesible que confirme identidad, acciones y fecha, más expediente oficial de intervención, causa concreta relacionada o contratación material del Ministerio Público. No se propone PR editorial.

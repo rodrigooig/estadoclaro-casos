@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261207T185802Z",
+  "lead_id": "jennifer-rodriguez-rojas-mvr-20261207",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jennifer-rodriguez-rojas-mvr-20261207-1.sql",
+    "fichas/jennifer-rodriguez-rojas-mvr-20261207.md"
+  ],
+  "origen": "cron"
+}
