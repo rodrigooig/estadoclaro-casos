@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261207T220248Z",
+  "lead_id": "jacques-roux-rupitet-magallanes-20261207",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jacques-roux-rupitet-magallanes-20261207-1.sql",
+    "fichas/jacques-roux-rupitet-magallanes-20261207.md"
+  ],
+  "origen": "cron"
+}
