@@ -1,0 +1,27 @@
+# Arnaldo Recabarren Pau: antecedentes de resoluciones DOH y ESSBIO en 2021
+
+**Estado: descartada.** Investigación 07-12-2026. La pista es nueva respecto del descarte `arnaldo-recabarren-essbio-trato-directo-2026`: un reportaje vincula a Recabarren con dos actos de 2021 relativos a ESSBIO y enlaza copias; no se reabre por la mera aparición de más órdenes municipales.
+
+## Pregunta decisiva
+
+¿Está acreditado con fuente primaria que Recabarren Pau intervino en la adopción de los dos actos DOH de 2021, mientras tenía acciones de la misma ESSBIO, y que las medidas le otorgaron un beneficio? ¿Se justificaron las excepciones y qué debía contratar la empresa?
+
+## Hechos y fuentes
+
+- [InfoProbidad, declaración 1837859 de 20-09-2026](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1837859): Recabarren declara asumir como director nacional de Obras Hidráulicas el 26-08-2026 y una participación no controladora de 6.625 acciones en ESSBIO S.A., RUT 76.833.300-9, adquiridas el 12-05-2000, con valor declarado $7.119 (0,1737 UF al 20-09-2026; valor UF $40.975,41, consulta adjunta). Es una foto de 2026 y una fecha de adquisición declarada: no prueba por sí sola tenencia ininterrumpida en diciembre de 2021. Una segunda entrada con la misma razón social consigna otro RUT, 96.579.330-5: no se suman ni se presume que sea el mismo emisor.
+- [DOH/MOP, noticia de febrero de 2022](https://aysen.mop.gob.cl/subdirector-de-servicios-sanitarios-rurales-de-la-doh-mop-arnaldo-recabarren-pau-afirmohemos-doblado-la-inversion-regional-en-servicios-sanitarios-rurales-para-abastecer-a-mas-de-24-mil-pe/): identifica a Recabarren Pau como subdirector de Servicios Sanitarios Rurales en febrero de 2022; no prueba por sí sola su cargo en las fechas de los actos de diciembre de 2021.
+- [Reportaje EstaPasando](https://estapasando.cl/reportajes-entrevistas-academia/doh-puerta-giratoria-y-conflicto-de-interes/) atribuye a resoluciones DOH 4811 del 01-12-2021 y 4831 del 02-12-2021 una intervención de Recabarren en el circuito de visación y un registro accionarial coetáneo; no afirma que haya firmado como director nacional. Refiere que pidió su versión y no obtuvo respuesta al cierre. Estas son afirmaciones periodísticas, no hechos personales comprobados en esta investigación.
+- Las copias enlazadas por el medio como [4811](https://estapasando.cl/wp-content/uploads/2026/09/Res.-Exta.-4811.pdf) y [4831](https://estapasando.cl/wp-content/uploads/2026/09/Res.-Exta.-4831.pdf) contienen la sigla ARP, pero no desarrollan en el texto extraído el nombre de Recabarren; dejan en blanco el número y fecha en el cuerpo. No se obtuvo copia oficial independiente ni registro verificable que identifique la sigla o acredite qué acción realizó en el circuito. No se atribuye la inicial a una persona sin verificación.
+- El texto de ambas copias describe un convenio DOH–ESSBIO y excepciones para que ESSBIO contratara **a terceros**, no órdenes que paguen a ESSBIO. La copia 4831 enumera dos licitaciones fallidas y exige al menos dos cotizaciones si se opta por trato directo. La copia 4811 relata término anticipado de un contrato de estudios y necesidad de concluirlos para abastecimiento rural. No se acreditó un pago o ganancia personal de Recabarren, ni una adjudicación final mediante estos documentos.
+- [CMF, lista accionarial de ESSBIO](https://www.cmfchile.cl/institucional/mercados/entidad.php?control=svs&grupo=&mercado=V&pestania=21&row=&rut=76833300&tipoentidad=RVEMI&vig=VI): el índice de búsqueda muestra el nombre completo en el listado de junio 2026 con menos del 1%; CMF advierte que el listado no certifica la propiedad. La página histórica de 2021 no quedó disponible en navegador por bloqueo; el extracto alternativo no devolvió el listado completo. Por tanto no se acredita participación al momento de los actos.
+- [Consulta reproducible](../consultas/arnaldo-recabarren-essbio-resoluciones-2021-1.sql): oro de corte 2026-12-04T19:31:03+00:00 devuelve únicamente las dos declaraciones de agosto y septiembre de 2026 para el nombre exacto; una ausencia en el oro no prueba ausencia de declaración en otras fuentes. Se calculó la equivalencia UF en el mismo oro.
+
+## Explicación legítima más fuerte
+
+Los textos consultados expresan razones operacionales específicas: dos concursos sin adjudicación, uno desierto y otro con una oferta inadmisible; y en el otro expediente un contrato anterior liquidado anticipadamente y urgencia de completar estudios hídricos. El convenio prevé calificar condiciones especiales para contratar terceros; la excepción no demuestra por sí sola adjudicación discrecional, provecho a ESSBIO o infracción. No se conoce eventual abstención ni la función concreta de ARP en la tramitación.
+
+## Decisión y reapertura
+
+**Descartada.** El indicio es de interés público y las copias son más concretas que la pista anterior, pero el núcleo —identidad y función de quien figura como ARP, y tenencia de la misma sociedad en las fechas de las resoluciones— no se verificó en primarias accesibles. Sus fechas y numeración se conocen por el reportaje, no por el texto extraído de las copias. No se concluye que la actuación no haya existido ni que el reportaje sea incorrecto.
+
+Reabrir con expedientes oficiales verificables de los dos actos que identifiquen inequívocamente a Recabarren y su actuación, más declaración o registro accionarial oficial correspondiente a 2021, y en su caso actos de abstención o adjudicación final. No repetir consultas de órdenes municipales como sustituto.
