@@ -1,0 +1,19 @@
+# Marta Bravo y Play School: órdenes de sala cuna de San Carlos
+
+**Estado: descartada.** Fecha: 2026-12-07.
+
+## Pregunta decisiva
+¿La entonces seremi de Salud de Ñuble intervino en la contratación municipal de Play School o en alguna decisión sanitaria concreta relativa al establecimiento que explique un interés público distinto del mero cruce patrimonial?
+
+## Hechos y fuentes
+- La [DIP 296396 del 6 de marzo de 2019](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=296396) identifica a Marta Pilar Bravo Salinas como secretaria regional ministerial de Salud, con asunción declarada el 14-09-2018. Declara un **derecho**, cantidad/porcentaje «10», en Sociedad Educacional Play School Ltda., RUT 76.536.837-5, adquirida el 06-01-2016, sin calidad de controladora. No permite separar cantidad de porcentaje. También declara una actividad económica no remunerada en la sociedad.
+- [OC 2727-701-SE19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2727-701-SE19), de la unidad municipal de salud de San Carlos, al mismo RUT, enviada el 03-06-2019: $540.000 (19,45 UF), recepción conforme, servicio de sala cuna de mayo; su nota registra contratación con titulares de derecho de propiedad intelectual o industrial. No se examinó la resolución que funda esa nota.
+- [OC 2726-1392-SE19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2726-1392-SE19), unidad municipal de educación, mismo RUT, enviada el 29-07-2019: $760.000 (27,19 UF), recepción conforme, cuatro mensualidades de sala cuna para hijos de funcionarias. Su nota indica emergencia, urgencia o imprevisto; no se obtuvo resolución que explique la causal.
+- Oro corte 2026-12-04T19:31:03+00:00, [consulta reproducible](../consultas/marta-bravo-play-school-san-carlos-2019-1.sql): 27 códigos únicos por $15.129.000 (542,44 UF sumadas por fecha), 27-12-2018 a 05-03-2020, atribuidos a San Carlos durante ventanas declaradas; ninguno identificado con la institución declarada. Son montos nominales agregados de fechas distintas, no pago ni utilidad probada; solo dos órdenes se cotejaron en detalle con la fuente primaria. Las notas de origen agrupadas en el oro son diez proveedor único, diez propiedad intelectual, seis licitación previa sin ofertas o inadmisible y una emergencia; esto no verifica la motivación de cada acto.
+- El [Ministerio de Salud](https://www.minsal.cl/seremi-de-salud-nuble-buscara-que-municipios-declaren-plazas-libres-de-tabaco/) la identificó como seremi en junio 2019 y describió coordinación general con municipios en prevención del tabaquismo; no acredita intervención en estas compras.
+
+## Explicación legítima más fuerte y límites
+Las fichas detalladas muestran servicios mensuales de sala cuna para funcionarias municipales, compatibles con un servicio habitual de una sociedad educacional. Una contratación por unidad municipal distinta del organismo de la seremi no acredita intervención de ella ni ventaja indebida. Las etiquetas de trato directo no sustituyen la resolución ni prueban la justificación o injustificación de las causales. La potestad sanitaria genérica tampoco prueba que Bravo decidiera un trámite del establecimiento. Se buscó por nombre y RUT un acto sanitario específico y no se identificó uno; no es prueba de inexistencia.
+
+## Decisión y reapertura
+Descartada: identidad y dos órdenes comprobadas, pero falta un nexo funcional concreto o actuación individual y la cifra conjunta no está cotejada íntegramente en las primarias. Reabrir con resolución o expediente público que identifique intervención en la contratación, permiso o fiscalización específica del establecimiento, o evidencia primaria que conecte el cargo con una decisión o beneficio no ordinario. Búsqueda de nombre y sociedad en main no arrojó coincidencias.
