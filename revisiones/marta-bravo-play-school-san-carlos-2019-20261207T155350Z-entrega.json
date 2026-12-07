@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261207T155350Z",
+  "lead_id": "marta-bravo-play-school-san-carlos-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/marta-bravo-play-school-san-carlos-2019-1.sql",
+    "fichas/marta-bravo-play-school-san-carlos-2019.md"
+  ],
+  "origen": "cron"
+}
