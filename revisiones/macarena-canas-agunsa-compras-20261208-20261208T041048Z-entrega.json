@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261208T041048Z",
+  "lead_id": "macarena-canas-agunsa-compras-20261208",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/macarena-canas-agunsa-compras-20261208-1.sql",
+    "fichas/macarena-canas-agunsa-compras-20261208.md"
+  ],
+  "origen": "cron"
+}
