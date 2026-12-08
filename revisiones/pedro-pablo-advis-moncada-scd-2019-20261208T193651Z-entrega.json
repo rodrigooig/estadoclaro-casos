@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261208T193651Z",
+  "lead_id": "pedro-pablo-advis-moncada-scd-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pedro-pablo-advis-moncada-scd-2019-1.sql",
+    "fichas/pedro-pablo-advis-moncada-scd-2019.md"
+  ],
+  "origen": "cron"
+}
