@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261208T163152Z",
+  "lead_id": "patricia-rojas-morales-olmue-serena-20261208",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/patricia-rojas-morales-olmue-serena-20261208-1.sql",
+    "fichas/patricia-rojas-morales-olmue-serena-20261208.md"
+  ],
+  "origen": "cron"
+}
