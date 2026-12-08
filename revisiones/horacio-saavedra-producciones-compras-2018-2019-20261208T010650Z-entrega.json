@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261208T010650Z",
+  "lead_id": "horacio-saavedra-producciones-compras-2018-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/horacio-saavedra-producciones-compras-2018-2019-1.sql",
+    "fichas/horacio-saavedra-producciones-compras-2018-2019.md"
+  ],
+  "origen": "cron"
+}

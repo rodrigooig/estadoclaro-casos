@@ -1,0 +1,15 @@
+# Horacio Saavedra Núñez y Producciones Horacio Saavedra: compras 2018–2019
+
+**Estado: descartada.** ¿Sus funciones como concejal de Maipú tuvieron relación con tres compras de otras municipalidades a una empresa que declaró, o son contrataciones ordinarias de servicios musicales?
+
+## Hechos y fuentes
+
+- [InfoProbidad, declaración del 3 de abril de 2018](https://www.infoprobidad.cl/Declaracion/BuscarDeclaracion?declaracion=1957709f0d96e9cdedbebcea130de43c): Horacio Saavedra Núñez declara el cargo de concejal de Maipú con asunción 06-12-2016; declara derecho en PRODUCCIONES HORACIO SAAVEDRA, RUT 76.405.683-3, campo «Cantidad / Porcentaje» 100, «Tiene Calidad de Controlador: NO». No debe interpretarse el campo como porcentaje ni trasladar el indicador de otras declaraciones a 2018.
+- [Providencia, OC 2462-363-SE18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2462-363-SE18), 26-11-2018, recepción conforme: al mismo RUT, CLP $1.904.000 (69,19 UF a la fecha), por músico orquestador; servicios especializados inferiores a 1.000 UTM, generada por invitación 3454-8-IN18.
+- [Concón, OC 2594-2094-SE18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2594-2094-SE18), 26-12-2018, aceptada: mismo RUT, CLP $5.950.000 (215,85 UF), director y arreglador para festival, causal indicada «Si solo existe un proveedor del bien o servicio». La ficha no demuestra por sí sola que la causal fuera procedente.
+- [Las Condes, OC 2345-2017-SE19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2345-2017-SE19), 13-09-2019, aceptada: mismo RUT, CLP $2.500.000 (89,23 UF), concierto, causal costo de evaluación desproporcionado y monto inferior a 100 UTM.
+- El oro registra esas tres órdenes únicas durante ventanas de declaración: CLP $10.354.000 nominales (374,27 UF sumadas a fechas de envío); ningún comprador es Maipú. Consulta reproducible: `consultas/horacio-saavedra-producciones-compras-2018-2019-1.sql`; corte `meta.build_date` 2026-12-07T17:41:42+00:00. Una orden no prueba pago ni participación individual en adjudicación. La ventana de declaración no prueba por sí sola permanencia de la participación hasta cada fecha.
+
+## Explicación legítima y decisión
+
+Las fichas describen servicios musicales coherentes con el giro artístico declarado y decisiones de tres municipios distintos del propio. El encargo de una presentación específica puede explicar la elección de un proveedor; no se revisaron los anexos que justificarían la exclusividad de Concón y no se presume que esté acreditada. No se encontró evidencia de que Saavedra interviniera en la contratación, tuviera competencia funcional sobre esos municipios o usara su cargo en beneficio de la empresa. La materialidad agregada, el patrón y el nexo funcional no alcanzan para un caso editorial. Descartada; reabrir con expediente que documente intervención o nexo de función, compra material de Maipú, o contradicción primaria concreta de la causal de selección. La ausencia se refiere a las fuentes y consulta revisadas, no a todos los registros públicos.
