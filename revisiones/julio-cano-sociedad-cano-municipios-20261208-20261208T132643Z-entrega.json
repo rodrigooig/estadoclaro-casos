@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261208T132643Z",
+  "lead_id": "julio-cano-sociedad-cano-municipios-20261208",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/julio-cano-sociedad-cano-municipios-20261208-1.sql",
+    "fichas/julio-cano-sociedad-cano-municipios-20261208.md"
+  ],
+  "origen": "cron"
+}
