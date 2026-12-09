@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261209T232644Z",
+  "lead_id": "jorge-yanez-torres-asesorias-palena-20261209",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jorge-yanez-torres-asesorias-palena-20261209-1.sql",
+    "fichas/jorge-yanez-torres-asesorias-palena-20261209.md"
+  ],
+  "origen": "cron"
+}

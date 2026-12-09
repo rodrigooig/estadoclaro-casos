@@ -1,0 +1,20 @@
+# Jorge Martín Alejandro Yáñez Torres — actividad en Palena y compras a sociedad declarada
+
+**Pregunta decisiva.** ¿Intervino Yáñez en la selección, contratación o recepción de servicios prestados por su sociedad al municipio donde declaró realizar actividad profesional remunerada? ¿Sus funciones concretas allí abarcaban esas compras?
+
+## Hechos y fuentes
+
+- [InfoProbidad, declaración 03-04-2025, ID 1474337](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1474337): Yáñez se declara concejal de Hualaihué y controlador de SERVICIOS ASESORÍAS L&M LIMITADA, RUT 77.560.166-3, con «ACCION» y «Cantidad / Porcentaje: 90», que no se interpreta como porcentaje. Declara actividad profesional remunerada desde 2019 para RUT 69.231.300-3, que la ficha de compra identifica como Municipalidad de Palena. La declaración no define funciones de compra ni vínculo laboral concreto.
+- [OC 2930-40-AG25](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2930-40-AG25): aceptada, enviada 21-04-2025 por el departamento de educación de Palena a esa sociedad, capacitación de finanzas por $2.020.000 (51,77 UF al envío, oro). Registra «Adquisición igual o inferior a 30 UTM (Debe presentar 3 cotizaciones)»; pedir cotizaciones no prueba cuántas se recibieron.
+- [DIP 09-12-2025, ID 1586264](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1586264): rectificación declara actividad profesional remunerada en Municipalidad Palena desde 01-01-2025 y el control de la misma sociedad. Es una foto de ese día, no una prueba de facultades decisorias.
+- [OC 2930-218-AG25](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2930-218-AG25): aceptada el 10-12-2025 a la misma sociedad, departamento de educación de Palena, capacitación en sistema de personal por $2.000.000 (50,44 UF al envío, oro), invitación a compra ágil. Ambas suman $4.020.000 (102,21 UF sumadas a la fecha de cada orden); son montos nominales, no pagos acreditados.
+- [OC 2929-11-SE19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2929-11-SE19): en 2019 Palena compró directamente a Jorge Martín Alejandro Yáñez Torres, RUT 13.967.436-7, asesoría contable y en sistemas para finanzas municipal, educación y salud, por $3.209.000 (116,42 UF al 10-01-2019; UF diaria $27.564,90 según oro), proveniente de licitación pública. No acredita que desempeñara las mismas tareas en 2025 ni intervención en las compras societarias.
+- El SQL `consultas/jorge-yanez-torres-asesorias-palena-20261209-1.sql` consulta todas las órdenes sin limitar `timing`: la segunda orden aparece `after_1y` respecto a una ventana del oro, pero la DIP de 09-12-2025 verifica por separado la actividad y sociedad justo antes de esa orden. `same_institution` mide institución de la declaración de concejal, no otras actividades declaradas. Oro: corte 2026-12-08T21:18:57+00:00.
+
+## Explicación legítima y límites
+
+Una sociedad de asesoría puede ofrecer capacitación municipal independiente de la actividad personal de su socio; las dos fichas describen servicios y una invitación. La orden de 2019 deriva de licitación pública. No se revisaron ofertas ni contratos de 2025, no se determinó qué funciones ejercía personalmente en Palena a las fechas de las compras ni se obtuvo prueba de que participara en selección, contratación o recepción. No cabe inferir una infracción, pago efectivo o beneficio personal cuantificado de la sola orden.
+
+## Decisión
+
+**Descartada:** el vínculo con Palena es real y merece quedar documentado, pero las dos órdenes suman $4.020.000 y no se acreditó competencia concreta en los procesos ni intervención; el encargo personal de 2019 no basta para atribuir funciones seis años después. La recurrencia acotada no supera por sí sola la vara editorial. Reabrir con contrato personal vigente de 2025 que documente funciones pertinentes y expediente de cualquiera de las dos compras que acredite intervención, incompatibilidad concreta o anomalía verificable en la selección.
