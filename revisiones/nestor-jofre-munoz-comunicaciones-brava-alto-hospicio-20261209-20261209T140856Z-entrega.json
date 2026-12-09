@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261209T140856Z",
+  "lead_id": "nestor-jofre-munoz-comunicaciones-brava-alto-hospicio-20261209",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/nestor-jofre-munoz-comunicaciones-brava-alto-hospicio-20261209-1.sql",
+    "fichas/nestor-jofre-munoz-comunicaciones-brava-alto-hospicio-20261209.md"
+  ],
+  "origen": "cron"
+}
