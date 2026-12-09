@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261209T075654Z",
+  "lead_id": "heraclio-rojas-vergara-integra-imagen-linares-20261209",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/heraclio-rojas-vergara-integra-imagen-linares-20261209-1.sql",
+    "fichas/heraclio-rojas-vergara-integra-imagen-linares-20261209.md"
+  ],
+  "origen": "cron"
+}
