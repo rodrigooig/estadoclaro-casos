@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261210T053550Z",
+  "lead_id": "jorge-pena-bruce-ambulancias-olivar-20261210",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jorge-pena-bruce-ambulancias-olivar-20261210-1.sql",
+    "fichas/jorge-pena-bruce-ambulancias-olivar-20261210.md"
+  ],
+  "origen": "cron"
+}
