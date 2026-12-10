@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261210T023051Z",
+  "lead_id": "felipe-klein-express-ambulancias-aysen-2022",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/felipe-klein-express-ambulancias-aysen-2022-1.sql",
+    "fichas/felipe-klein-express-ambulancias-aysen-2022.md"
+  ],
+  "origen": "cron"
+}
