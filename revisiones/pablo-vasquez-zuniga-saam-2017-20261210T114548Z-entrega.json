@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261210T114548Z",
+  "lead_id": "pablo-vasquez-zuniga-saam-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pablo-vasquez-zuniga-saam-2017-1.sql",
+    "fichas/pablo-vasquez-zuniga-saam-2017.md"
+  ],
+  "origen": "cron"
+}
