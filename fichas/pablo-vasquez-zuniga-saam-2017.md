@@ -1,0 +1,17 @@
+# Pablo Andrés Vásquez Zúñiga / SAAM: descarte
+
+## Pregunta decisiva
+¿La participación societaria declarada por el jefe de división de Medio Ambiente y las órdenes del Hospital Puerto Aysén y la Armada tienen un nexo con su función o con una intervención suya que justifique llevar el caso al editor?
+
+## Fuentes y hechos
+- [InfoProbidad, declaración del 18-04-2017](https://www.infoprobidad.cl/Declaracion/BuscarDeclaracion?declaracion=74af29e4a58ef5b90a184d5264d47342): Pablo Andrés Vásquez Zúñiga declara cargo de jefe de división de la Subsecretaría del Medio Ambiente, asunción 27-03-2017, y acciones de «SMSSAM», RUT 92.048.000-4, 13.282 en el campo «Cantidad / Porcentaje», sin calidad de controlador; cifra no interpretable automáticamente como porcentaje. Una declaración es una foto de esa fecha, no prueba tenencia posterior.
+- [Ministerio del Medio Ambiente, nómina de planta 2017](https://mma.gob.cl/transparencia/mma/2017/per_planta.html): lo individualiza como jefe de División de Educación Ambiental desde 27-03-2017. [MMA, nota del 10-10-2017](https://educacion.mma.gob.cl/funcionarios-municipales-de-la-region-metropolitana-se-capacitan-en-ley-de-reciclaje/) lo identifica como jefe de Educación Ambiental y Participación Ciudadana. No acreditan competencia en esas compras.
+- [Mercado Público OC 3781-179-SE17](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3781-179-SE17): proveedor SAAM S.A., idéntico RUT 92.048.000-4; envío 26-07-2017, recepción conforme, licitación pública 3781-2-LQ17; remolcadores y lanchas para unidades navales, total $126.735.000 (4.761,87 UF en fecha de envío según oro). Comprador: Primera Zona Naval.
+- [Mercado Público OC 418-913-SE17](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=418-913-SE17): SAAM S.A. mismo RUT, Hospital Puerto Aysén, arriendo contenedor, envío 29-06-2017, aceptada; $297.500 (11,16 UF), causal confianza y seguridad por experiencia. Las fichas no nombran intervención del declarante.
+- Consulta reproducible `consultas/pablo-vasquez-zuniga-saam-2017-1.sql`, oro corte 2026-12-08T21:18:57+00:00: 23 códigos únicos, $278.025.219 nominales (10.409,24 UF sumadas al día de cada orden), 23 clasificados con institución distinta y cero indeterminados. El agregado es una semilla, no reemplaza verificación primaria individual ni demuestra pagos, continuidad de tenencia o ejercicio en cada fecha. Incluye órdenes solo enviadas y no acredita causal individual de todas.
+
+## Explicación legítima y límites
+Las dos compras revisadas encajan con servicios comerciales de la sociedad portuaria: un arriendo de contenedor a un hospital y un procedimiento licitado por servicios de remolcadores a la Armada. El servicio comprador no es el organismo declarado; ser accionista no acredita decisión ni contratación indebida. La cantidad declarada no permite estimar porcentaje ni beneficio personal. No se revisaron exhaustivamente todas las órdenes o expedientes de adjudicación; no se acreditó una facultad del jefe de Educación Ambiental sobre esas compras ni intervención suya. El oro no acredita cargo o tenencia continuos.
+
+## Decisión
+**Descartada.** No se acreditó nexo funcional concreto, intervención individual, ni otra circunstancia específica que convierta el monto agregado en una historia. Reabrir con compra material a su organismo o acto primario que establezca intervención en el proceso, competencia concreta o beneficio personal no ordinario, además de tenencia y cargo contemporáneos.
