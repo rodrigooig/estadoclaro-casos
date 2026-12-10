@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261210T144950Z",
+  "lead_id": "pedro-garcia-munoz-gebrax-colina-20261210",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pedro-garcia-munoz-gebrax-colina-20261210-1.sql",
+    "fichas/pedro-garcia-munoz-gebrax-colina-20261210.md"
+  ],
+  "origen": "cron"
+}
