@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261210T205848Z",
+  "lead_id": "alexis-saldias-radio-los-lagos-mafil-20261210",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/alexis-saldias-radio-los-lagos-mafil-20261210-1.sql",
+    "fichas/alexis-saldias-radio-los-lagos-mafil-20261210.md"
+  ],
+  "origen": "cron"
+}
