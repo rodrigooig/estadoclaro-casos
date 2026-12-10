@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261210T084046Z",
+  "lead_id": "sergio-santelices-torlaschi-laguna-blanca-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/sergio-santelices-torlaschi-laguna-blanca-2018-1.sql",
+    "fichas/sergio-santelices-torlaschi-laguna-blanca-2018.md"
+  ],
+  "origen": "cron"
+}
