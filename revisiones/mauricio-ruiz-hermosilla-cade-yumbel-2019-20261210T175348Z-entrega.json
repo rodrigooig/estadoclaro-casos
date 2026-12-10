@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261210T175348Z",
+  "lead_id": "mauricio-ruiz-hermosilla-cade-yumbel-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/mauricio-ruiz-hermosilla-cade-yumbel-2019-1.sql",
+    "fichas/mauricio-ruiz-hermosilla-cade-yumbel-2019.md"
+  ],
+  "origen": "cron"
+}
