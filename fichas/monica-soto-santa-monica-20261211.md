@@ -14,3 +14,12 @@ Las compras examinadas fueron adjudicadas por procedimientos públicos a una soc
 
 ## Decisión
 Borrador listo: patrón material anterior a las cesiones documentado con tres órdenes primarias y declaraciones. Afirmación más débil: titularidad entre fotos, que no se extrapola a las compras posteriores a 2021. El índice fue consultado por apellido y main por persona y RUT, sin coincidencias de esta pista. Oro de corte 2026-12-08T21:18:57+00:00.
+
+## Decisión editorial (2026-12-11): publicado
+
+Publicar. InfoProbidad identifica a Mónica Valeska Soto Silva como jueza en Temuco y registra su derecho no controlador en Constructora Santa Monica Ltda., RUT 76.007.279-6, en 2017 y 2019; el campo 15,38 no se interpreta como porcentaje.
+Mercado Público confirma tres órdenes aceptadas por licitación pública de Toltén, Renaico y Temuco por $57.950.000, $40.478.000 y $101.572.500; la suma nominal es $200.000.500, y las UF se cotejaron con los valores diarios del SII.
+Las compras provienen de municipios, no del Poder Judicial; el texto no acredita intervención de la jueza, pago ni infracción y reconoce el límite temporal de las declaraciones y las cesiones posteriores.
+La recurrencia y el monto justifican una pregunta pública; la búsqueda por nombre y RUT en los casos de main no halló un duplicado.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/544
