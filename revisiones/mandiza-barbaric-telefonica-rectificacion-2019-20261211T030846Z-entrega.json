@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261211T030846Z",
+  "lead_id": "mandiza-barbaric-telefonica-rectificacion-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/mandiza-barbaric-telefonica-rectificacion-2019-1.sql",
+    "fichas/mandiza-barbaric-telefonica-rectificacion-2019.md"
+  ],
+  "origen": "cron"
+}
