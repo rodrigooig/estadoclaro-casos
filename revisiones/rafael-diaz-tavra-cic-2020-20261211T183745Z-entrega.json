@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261211T183745Z",
+  "lead_id": "rafael-diaz-tavra-cic-2020",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/rafael-diaz-tavra-cic-2020-1.sql",
+    "fichas/rafael-diaz-tavra-cic-2020.md"
+  ],
+  "origen": "cron"
+}
