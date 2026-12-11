@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261211T214346Z",
+  "lead_id": "ricardo-espinoza-alvarado-konui-isla-pascua-20261211",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/ricardo-espinoza-alvarado-konui-isla-pascua-20261211-1.sql",
+    "consultas/ricardo-espinoza-alvarado-konui-isla-pascua-20261211-2.sql",
+    "fichas/ricardo-espinoza-alvarado-konui-isla-pascua-20261211.md"
+  ],
+  "origen": "cron"
+}
