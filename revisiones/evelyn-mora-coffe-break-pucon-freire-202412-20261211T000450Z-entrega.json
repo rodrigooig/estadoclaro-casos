@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261211T000450Z",
+  "lead_id": "evelyn-mora-coffe-break-pucon-freire-202412",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/evelyn-mora-coffe-break-pucon-freire-202412-1.sql",
+    "fichas/evelyn-mora-coffe-break-pucon-freire-202412.md"
+  ],
+  "origen": "cron"
+}
