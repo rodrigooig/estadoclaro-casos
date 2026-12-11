@@ -2,7 +2,7 @@
 
 Participaciones societarias declaradas por autoridades en empresas que facturan al Estado, con foco en control y en la participación que enumera el artículo 4 de la Ley 19.886.
 
-25 casos.
+26 casos.
 
 | Caso | Monto de referencia (CLP) |
 |---|---|
@@ -22,6 +22,7 @@ Participaciones societarias declaradas por autoridades en empresas que facturan 
 | [Una empresa con participación del alcalde de Lonquimay facturó UF 13.295 al Sernameg entre 2023 y 2024](yanez-rivas-eyd-consultores-lonquimay.md) | $495.000.000 |
 | [Alejandro Riquelme Ducci y la red Magallania: fondos F.N.D.R., compras públicas, patrimonio, campaña y vínculo con la Fiscalía de Punta Arenas](alejandro-riquelme-ducci-magallania-punta-arenas.md) | $245.640.000 |
 | [Una sociedad declarada por el exconcejal Carlos Castillo recibió órdenes para transportar agua en Limarí](castillo-cortes-monte-patria.md) | $203.466.635 |
+| [Una sociedad declarada por la jueza Mónica Soto recibió tres órdenes municipales por $200 millones](monica-soto-santa-monica-20261211.md) | $200.000.500 |
 | [Una sociedad donde el diplomático Devia Aldunate declara acciones vendió al Estado en 2020 y 2022](devia-aldunate-piddo-montiglio.md) | $168.323.577 |
 | [Una fiscal adjunta del Ministerio Público declara una participación en la empresa que vendió 3.827 UF al SAG y la Universidad de Chile entre 2020 y 2026](encina-calquin-encipharm-sag.md) | $144.263.972 |
 | [Camila Cárdenas Oyarzún declaró el control de una empresa que vendió 3.869 UF al Estado entre 2023 y 2025](cardenas-oyarzun-metalpro-conservadora-aysen.md) | $144.052.033 |
