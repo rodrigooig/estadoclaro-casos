@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "run_id": "20261211T091947Z",
+  "lead_id": "monica-soto-santa-monica-20261211",
+  "state": "borrador listo",
+  "product": "caso",
+  "destination": "casos/negocios_estado/monica-soto-santa-monica-20261211.md",
+  "draft_sha256": "189632940bd046fd5cdf02fac8cbc503c31e48820197b8fa76f69f3c2209a51a",
+  "files": [
+    "INDICE.md",
+    "borradores/monica-soto-santa-monica-20261211.md",
+    "consultas/monica-soto-santa-monica-20261211-1.sql",
+    "consultas/monica-soto-santa-monica-20261211-2.sql",
+    "fichas/monica-soto-santa-monica-20261211.md"
+  ],
+  "origen": "cron"
+}
