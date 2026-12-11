@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261211T153248Z",
+  "lead_id": "marco-mosso-asociacion-udec-santa-juana-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/marco-mosso-asociacion-udec-santa-juana-2017-1.sql",
+    "fichas/marco-mosso-asociacion-udec-santa-juana-2017.md"
+  ],
+  "origen": "cron"
+}
