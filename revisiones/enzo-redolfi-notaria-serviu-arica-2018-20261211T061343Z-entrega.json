@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261211T061343Z",
+  "lead_id": "enzo-redolfi-notaria-serviu-arica-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/enzo-redolfi-notaria-serviu-arica-2018-1.sql",
+    "fichas/enzo-redolfi-notaria-serviu-arica-2018.md"
+  ],
+  "origen": "cron"
+}
