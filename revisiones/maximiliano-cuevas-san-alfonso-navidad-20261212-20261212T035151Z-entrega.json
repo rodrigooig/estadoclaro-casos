@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261212T035151Z",
+  "lead_id": "maximiliano-cuevas-san-alfonso-navidad-20261212",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/maximiliano-cuevas-san-alfonso-navidad-20261212-1.sql",
+    "fichas/maximiliano-cuevas-san-alfonso-navidad-20261212.md"
+  ],
+  "origen": "cron"
+}
