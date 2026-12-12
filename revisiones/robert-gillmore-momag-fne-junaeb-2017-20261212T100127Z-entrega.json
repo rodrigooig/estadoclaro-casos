@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261212T100127Z",
+  "lead_id": "robert-gillmore-momag-fne-junaeb-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/robert-gillmore-momag-fne-junaeb-2017-1.sql",
+    "consultas/robert-gillmore-momag-fne-junaeb-2017-2.sql",
+    "fichas/robert-gillmore-momag-fne-junaeb-2017.md"
+  ],
+  "origen": "cron"
+}
