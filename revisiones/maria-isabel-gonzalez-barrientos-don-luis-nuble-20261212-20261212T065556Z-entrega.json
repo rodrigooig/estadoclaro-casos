@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261212T065556Z",
+  "lead_id": "maria-isabel-gonzalez-barrientos-don-luis-nuble-20261212",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/maria-isabel-gonzalez-barrientos-don-luis-nuble-20261212-1.sql",
+    "fichas/maria-isabel-gonzalez-barrientos-don-luis-nuble-20261212.md"
+  ],
+  "origen": "cron"
+}

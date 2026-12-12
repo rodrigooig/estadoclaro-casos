@@ -1,0 +1,19 @@
+# María Isabel González Barrientos — Inmobiliaria Don Luis y Salud Ñuble
+
+**Estado: descartada. Fecha: 2026-12-12.**
+
+## Pregunta decisiva
+¿Existe un vínculo funcional concreto entre la función notarial de María Isabel González Barrientos y la contratación de habilitación de oficinas de Salud Ñuble con la sociedad que declaró, o evidencia de su intervención en la selección?
+
+## Hechos y fuentes
+- [InfoProbidad, declaración de 28-03-2021](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5054631): González Barrientos declaró cargo de notario en Santa Juana, Poder Judicial, y derecho en Inmobiliaria Don Luis Limitada, RUT 78.869.030-4, con «Cantidad / Porcentaje» 33,33, sin calidad de controlador. Es una foto declarada, no prueba independiente de propiedad efectiva. La [declaración de 20-06-2018](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5017827) contiene el mismo nombre y RUT.
+- [OC 1040758-299-SE21](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1040758-299-SE21): el 09-06-2021, recepción conforme, Subsecretaría de Salud Pública emitió a la sociedad del mismo RUT una orden por $24.026.183 (810,39 UF en oro), emergencia/urgencia/imprevisto, para habilitar infraestructura de oficinas en edificio Don Luis.
+- [OC 1040758-683-SE21](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1040758-683-SE21): el 20-09-2021, recepción conforme, Subsecretaría de Salud Pública emitió a la misma sociedad $22.040.530 (733,50 UF en oro), misma causal, para oficinas quinto piso en el edificio. El oro registra el comprador como Subsecretaría de Redes Asistenciales; se usa la ficha primaria como fuente actual del nombre. Suman $46.066.713 (1.543,89 UF), montos de las fechas, sin inferir pagos.
+- [OC 1040758-45-SE18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1040758-45-SE18): para habilitar infraestructura arrendada en edificio Don Luis, $46.231.500 (1.677,80 UF en oro), enviada el 06-12-2018. **La ficha actual dice cancelada**, no aceptada en su período; el oro al corte la muestra enviada. No sumarla como contratación vigente ni como pago. Consigna causal de reposición/complementación de accesorios, sin resolución examinada que la explique.
+- Oro con corte `2026-12-12T02:23:16+00:00`: `consultas/maria-isabel-gonzalez-barrientos-don-luis-nuble-20261212-1.sql`. El cruce da tres órdenes, pero prevalece el estado vivo de cada ficha. La suma de las dos órdenes con recepción conforme no prueba desembolso ni beneficio personal.
+
+## Explicación legítima y límites
+Las fichas de 2018 y 2021 describen oficinas de Salud en el mismo edificio y la segunda de junio menciona un addendum: ello es compatible con continuidad de una relación de arrendamiento y habilitación, no evidencia por sí sola selección irregular. Las dos fichas de 2021 invocan emergencia, pero no se examinaron las resoluciones que justifican la causal ni los contratos; no se afirma que aquella estuviera o no justificada. La función notarial declarada pertenece a otro ámbito y no se encontró evidencia primaria de competencia en Salud Ñuble, intervención de la declarante o condiciones anómalas en las órdenes. Búsqueda web por nombre y sociedad no produjo nexo verificable. No se atribuyen compras al padre o a homónimos.
+
+## Decisión
+Descartada: la participación declarada y dos órdenes de otra institución están verificadas, pero no se documentó nexo funcional ni intervención y la explicación comercial resulta compatible con las fichas. Reabrir con expediente que documente intervención individual, función pertinente, o anomalía concreta verificable en la causal o condiciones del contrato. La diferencia de estado de la orden 2018 puede requerir una revisión de frescura del oro; no demuestra un error de procesamiento.
