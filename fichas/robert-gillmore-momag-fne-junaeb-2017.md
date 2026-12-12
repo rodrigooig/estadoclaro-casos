@@ -1,0 +1,19 @@
+# Robert James Gillmore Landon — MOMAG y compras públicas
+
+**Pregunta decisiva.** ¿Existe una actuación judicial concreta de Gillmore relacionada con las asesorías que contrató FNE o Junaeb al estudio en que declaró derechos, o intervención suya en la selección? ¿Se acredita un nexo funcional concreto, además de la contratación?
+
+## Hechos y fuentes
+
+- [InfoProbidad, declaración 5009369, 20-12-2017](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5009369): Robert James Gillmore Landon (el campo de apellido materno contiene un carácter `|` en la fuente) declara cargo de abogado integrante en el Poder Judicial, asunción 01-03-2016, y derecho en Mendoza, Oddo, Mori, Aguerrea & Gillmore Abogados Limitada, RUT **76.772.268-0**, adquirido el 05-06-2017; campo «Cantidad / Porcentaje»: 20, sin calidad de controlador. No se presume que 20 signifique porcentaje. Es una foto, no prueba ininterrumpida de vigencia del cargo o la participación.
+- [Mercado Público, OC 835-333-SE17](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=835-333-SE17): la FNE envió el 26-12-2017 una orden aceptada para un «Informe de Derecho» a MOMAG Abogados Ltda., el mismo RUT 76.772.268-0, por **500 UF**; indica contratación de consultorías por especiales facultades del proveedor. El oro registra $13.396.480 y 499,98 UF estimadas, pero la moneda y el monto originales son 500 UF. La orden remite a términos de referencia adjuntos que no se han cotejado; no sabemos qué informe preciso encargó.
+- [Mercado Público, OC 85-135-SE18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=85-135-SE18): el 27-02-2018 Junaeb envió una orden aceptada al mismo RUT por **1.000 UF**, para asesoría jurídica y representación en juicio, proveniente de licitación privada. Oro: $26.880.570 y 998,58 UF estimadas. La ficha no identifica la causa ni al abogado ejecutor.
+- [FNE, 23-02-2018](https://www.fne.gob.cl/fne-pone-en-consulta-publica-guia-de-querellas-en-casos-de-colusion/): identifica un informe de diciembre de 2017 sobre querellas por colusión redactado por Ramiro Mendoza Zúñiga y Pedro Aguerrea Mella. **No está acreditado que sea el informe de la OC FNE**; tampoco se atribuye a Gillmore. Es un contexto, no prueba de vínculo con alguna causa suya.
+- El oro (corte **2026-12-12T02:23:16+00:00**) enlaza dos órdenes bajo ventana declarada, y tres adicionales después de la ventana; `same_institution` de Junaeb es NULL: no se pudo determinar, no significa falso. `amount_uf` no coincide exactamente con las UF originales; preferir la moneda primaria. Consultas reproducibles: `consultas/robert-gillmore-momag-fne-junaeb-2017-1.sql` y `-2.sql`.
+
+## Explicación legítima y límites
+
+Un estudio jurídico con varios socios puede prestar asesorías externas a organismos distintos del Poder Judicial; la selección por licitación privada y por especialidad no demuestra por sí misma un trato irregular. La declaración no acredita intervención del titular en las compras ni en su ejecución, y las fichas no identifican un asunto judicial concreto en el cual él haya actuado. Que FNE litigue ante tribunales no demuestra que Gillmore integrara un tribunal en un caso FNE ni en la causa referida por Junaeb. No se acredita recepción de pago personal ni incompatibilidad. Se revisaron InfoProbidad, ambas fichas de órdenes, la nota primaria de FNE y búsquedas web por nombre, sociedad y órdenes; la búsqueda no prueba inexistencia de una causa.
+
+## Decisión
+
+**Descartada.** Las compras son identificables, pero no se acreditó nexo funcional específico, intervención personal o causa concreta conectada con la función; no supera interés editorial. Reabrir con expediente público que identifique causa y actuación judicial de Gillmore vinculada a la asesoría o a los compradores, o acto que demuestre intervención suya en la selección, junto con participación y cargo contemporáneos.
