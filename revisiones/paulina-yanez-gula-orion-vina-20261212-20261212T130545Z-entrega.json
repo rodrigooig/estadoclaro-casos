@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261212T130545Z",
+  "lead_id": "paulina-yanez-gula-orion-vina-20261212",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/paulina-yanez-gula-orion-vina-20261212-1.sql",
+    "fichas/paulina-yanez-gula-orion-vina-20261212.md"
+  ],
+  "origen": "cron"
+}
