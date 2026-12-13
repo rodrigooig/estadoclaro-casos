@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261213T135044Z",
+  "lead_id": "rodrigo-araya-morales-araya-gajardo-hospital-2020",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/rodrigo-araya-morales-araya-gajardo-hospital-2020-1.sql",
+    "fichas/rodrigo-araya-morales-araya-gajardo-hospital-2020.md"
+  ],
+  "origen": "cron"
+}
