@@ -15,3 +15,12 @@ Comprador distinto al Poder Judicial, servicios de defensa pública y licitació
 
 ## Decisión
 **correccion lista**: corregir la afirmación contraria a la DIP y la afirmación sobre última orden, conservando contexto de compras y explicitando que el mismo RUT no acredita titularidad contemporánea. La versión publicada confunde además el campo combinado cantidad/porcentaje con un porcentaje. La afirmación más débil del texto anterior es la continuidad de la titularidad; la corrección no depende de ella. Destino `casos/negocios_estado/winter-perez-defensoria-penal-publica.md`.
+
+## Decisión editorial (2026-12-13): publicado
+
+Se publica la corrección: la DIP 5114105 registra la actividad profesional de Roberto Maximiliano Winter Pérez como remunerada, no como no remunerada.
+La DIP 5005336 registra en 2017 el RUT 76.256.614-1 y la calidad de controlador, sin acreditar continuidad de titularidad.
+Mercado Público registra las órdenes 1882-41-SE21 y 1882-48-SE24 por $405.000.000 y $587.520.000, y la 1882-12-TD26 posterior por $26.400.000, con otra razón social para el mismo RUT.
+El texto corrige las afirmaciones previas y no atribuye la orden de 2026 ni la titularidad contemporánea a Winter.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/563
