@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261213T073749Z",
+  "lead_id": "aida-osses-ossher-compras-2017-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/aida-osses-ossher-compras-2017-2019-1.sql",
+    "fichas/aida-osses-ossher-compras-2017-2019.md"
+  ],
+  "origen": "cron"
+}
