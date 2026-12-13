@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261213T104349Z",
+  "lead_id": "roberto-winter-declaracion-actividad-correccion-20261213",
+  "state": "correccion lista",
+  "product": "correccion",
+  "destination": "casos/negocios_estado/winter-perez-defensoria-penal-publica.md",
+  "draft_sha256": "9d243b9103159f40719efd8be053cd585a9c35a78fe250a25b6985649e194b3f",
+  "files": [
+    "INDICE.md",
+    "borradores/roberto-winter-declaracion-actividad-correccion-20261213.md",
+    "consultas/roberto-winter-declaracion-actividad-correccion-20261213-1.sql",
+    "fichas/roberto-winter-declaracion-actividad-correccion-20261213.md"
+  ],
+  "origen": "cron"
+}
