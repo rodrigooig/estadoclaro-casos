@@ -17,7 +17,7 @@ La recurrencia y el monto de compras municipales a una sociedad declarada por un
 
 ## Límite temporal y preguntas
 
-Un extracto publicado en 2021 registra una escritura de cesión de la totalidad de los derechos de Soto a Rocío Valeska Barra Silva; en 2022 otro extracto dijo que la escritura y su extracto no habían sido inscritos dentro del plazo y consignó su saneamiento.[6][7] Una reproducción de un extracto publicado en 2023 refiere otra cesión total a Iván Ángel Leonardo Fuentealba Cerón.[9] No se reconstruyó la situación registral y jurídica entre esos actos; por prudencia no se atribuyen a Soto compras posteriores a la escritura de julio de 2021.[6][7][9]
+Un extracto publicado en 2021 registra una escritura de cesión de la totalidad de los derechos de Soto a Rocío Valeska Barra Silva; en 2022 otro extracto dijo que la escritura y su extracto no habían sido inscritos dentro del plazo y consignó su saneamiento.[6][7] Un extracto oficial publicado en 2023 registra otra escritura, del 6 de septiembre de ese año, en que Soto cede la totalidad de sus derechos a Iván Ángel Leonardo Fuentealba Cerón.[8] No se reconstruyó la situación registral y jurídica entre esos actos; por prudencia no se atribuyen a Soto compras posteriores a la escritura de julio de 2021.[6][7][8]
 
 ¿Existen causas conocidas por la jueza que involucren a la sociedad o a los proyectos concretos? ¿Qué muestran las actas de adjudicación y la ejecución de estas tres órdenes? ¿Cuál fue la situación registral exacta de las cesiones posteriores?
 
@@ -30,4 +30,4 @@ Un extracto publicado en 2021 registra una escritura de cesión de la totalidad 
 [5] https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1658-3620-SE19
 [6] https://www.diariooficial.interior.gob.cl/publicaciones/2021/09/06/43047/05/2005979.pdf
 [7] https://www.diariooficial.interior.gob.cl/publicaciones/2022/02/14/43178/05/2086978.pdf
-[9] https://www.portalchile.org/diario-oficial/2023/09/14/constructora-santa-monica-limitada-76-007-279-6-2377230
+[8] https://www.diariooficial.interior.gob.cl/publicaciones/2023/09/14/43653/05/2377230.pdf
