@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261213T012548Z",
+  "lead_id": "monica-soto-santa-monica-fuente-do-20261213",
+  "state": "correccion lista",
+  "product": "correccion",
+  "destination": "casos/negocios_estado/monica-soto-santa-monica-20261211.md",
+  "draft_sha256": "125ff88c4b3da75b9d4b2655f28d4cd28f69a60fdae46a9c7317d915b19593dc",
+  "files": [
+    "INDICE.md",
+    "borradores/monica-soto-santa-monica-fuente-do-20261213.md",
+    "consultas/monica-soto-santa-monica-fuente-do-20261213-1.sql",
+    "fichas/monica-soto-santa-monica-fuente-do-20261213.md"
+  ],
+  "origen": "cron"
+}
