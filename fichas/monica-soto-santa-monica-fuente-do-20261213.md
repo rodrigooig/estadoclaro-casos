@@ -14,3 +14,12 @@ La cesión descrita es compatible con una transferencia patrimonial lícita; las
 
 ## Decisión
 Corrección lista: reemplazar reproducción de [9] por el documento primario y precisar fecha de la escritura. La afirmación más débil sigue siendo la titularidad entre fotos; el texto conserva límites. Corte del oro 2026-12-12T02:23:16+00:00. La pista nace del SQL exploratorio del run y una búsqueda por apellido que identificó el caso publicado; la novedad editorial es la sustitución de una fuente secundaria en el artículo, no el descubrimiento del PDF, ya enlazado en la ficha anterior.
+
+## Decisión editorial (2026-12-13): publicado
+
+Se publica la corrección: el Diario Oficial CVE 2377230 registra la escritura del 6 de septiembre de 2023 y la cesión de Mónica Valeska Soto Silva a Iván Ángel Leonardo Fuentealba Cerón.
+Los CVE 2005979 y 2086978 documentan la cesión de 2021 y el saneamiento de 2022; no resuelven por sí solos la secuencia registral posterior.
+La DIP 5077544 identifica a la declarante y la sociedad, y la OC 1658-3620-SE19 registra el mismo RUT y $101.572.500.
+El cambio sustituye una reproducción por la fuente oficial y conserva el límite temporal y la cautela del caso.
+
+PR: https://github.com/rodrigooig/estadoclaro-casos/pull/559
