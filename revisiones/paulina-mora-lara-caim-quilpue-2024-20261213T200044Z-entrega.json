@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261213T200044Z",
+  "lead_id": "paulina-mora-lara-caim-quilpue-2024",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/paulina-mora-lara-caim-quilpue-2024-1.sql",
+    "fichas/paulina-mora-lara-caim-quilpue-2024.md"
+  ],
+  "origen": "cron"
+}
