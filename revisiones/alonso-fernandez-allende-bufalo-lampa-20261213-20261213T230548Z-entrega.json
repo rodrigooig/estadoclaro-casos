@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261213T230548Z",
+  "lead_id": "alonso-fernandez-allende-bufalo-lampa-20261213",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/alonso-fernandez-allende-bufalo-lampa-20261213-1.sql",
+    "fichas/alonso-fernandez-allende-bufalo-lampa-20261213.md"
+  ],
+  "origen": "cron"
+}
