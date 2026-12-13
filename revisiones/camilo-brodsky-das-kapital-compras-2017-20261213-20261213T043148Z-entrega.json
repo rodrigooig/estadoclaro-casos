@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261213T043148Z",
+  "lead_id": "camilo-brodsky-das-kapital-compras-2017-20261213",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/camilo-brodsky-das-kapital-compras-2017-20261213-1.sql",
+    "fichas/camilo-brodsky-das-kapital-compras-2017-20261213.md"
+  ],
+  "origen": "cron"
+}
