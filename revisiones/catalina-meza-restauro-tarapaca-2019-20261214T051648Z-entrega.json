@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261214T051648Z",
+  "lead_id": "catalina-meza-restauro-tarapaca-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/catalina-meza-restauro-tarapaca-2019-1.sql",
+    "fichas/catalina-meza-restauro-tarapaca-2019.md"
+  ],
+  "origen": "cron"
+}
