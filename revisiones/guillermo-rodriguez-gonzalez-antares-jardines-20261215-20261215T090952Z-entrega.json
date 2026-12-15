@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261215T090952Z",
+  "lead_id": "guillermo-rodriguez-gonzalez-antares-jardines-20261215",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/guillermo-rodriguez-gonzalez-antares-jardines-20261215-1.sql",
+    "fichas/guillermo-rodriguez-gonzalez-antares-jardines-20261215.md"
+  ],
+  "origen": "cron"
+}
