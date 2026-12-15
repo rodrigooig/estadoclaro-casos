@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261215T152248Z",
+  "lead_id": "pablo-garcia-egp-trefimet-c333-2018-20261215",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pablo-garcia-egp-trefimet-c333-2018-20261215-1.sql",
+    "fichas/pablo-garcia-egp-trefimet-c333-2018-20261215.md"
+  ],
+  "origen": "cron"
+}
