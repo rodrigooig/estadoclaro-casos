@@ -1,0 +1,15 @@
+# María Julia Villalobos Guzmán y Arteverde — descartada
+
+## Pregunta decisiva
+¿Las compras de Retiro a la sociedad declarada por la notaria o conservadora guardan una relación documentada con sus funciones o con su intervención individual?
+
+## Hechos y fuentes
+- La [DIP 5062447, 24-02-2022](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5062447) identifica a María Julia Villalobos Guzmán como notario en Parral y registra derecho en Sociedad Arteverde Paisajismo Ltda., RUT 76.730.107-3, «Cantidad / Porcentaje: 5» y calidad de controlador «SI»; no informa fecha de asunción. La [DIP 5093676, 11-02-2025](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5093676) declara la misma participación y función de conservador y archivero desde 06-02-2025. Son fotos, no prueba continua de ejercicio o propiedad.
+- Cuatro órdenes únicas del mismo RUT y comprador Municipalidad de Retiro, confirmadas en Mercado Público: [3013-496-SE22](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3013-496-SE22), 21-07-2022, recepción conforme, árboles e insumos, $647.360 (19,43 UF), causal costo de evaluación desproporcionado e inferior a 100 UTM; [3013-821-SE22](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3013-821-SE22), 02-12-2022, recepción conforme, poda, $226.100 (6,49 UF), misma causal; [3013-539-AG23](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3013-539-AG23), 09-06-2023, recepción conforme, $966.042 (26,79 UF), compra ágil con tres cotizantes identificados; [3030-214-AG25](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=3030-214-AG25), 17-03-2025, aceptada, mantención de áreas verdes de salud, $1.713.600 (44,14 UF), compra ágil. Total nominal $3.553.102 (96,85 UF sumadas por fecha), calculado en oro sobre órdenes primarias únicas.
+- El [extracto de constitución reproducido por DeQuienes](https://dequienes.cl/diario-oficial/2017/03/18/sociedad-arteverde-paisajismo-limitada-1195013) describe giro de viveros y jardines; se trata de reproducción secundaria, no se obtuvo el Diario Oficial original. No se necesita para atribuir la coincidencia del RUT.
+
+## Explicación legítima y límites
+Comprador municipal distinto de CAPJ/Poder Judicial y prestaciones compatibles con el giro de jardinería; una compra ágil muestra tres ofertas. Ni la proximidad geográfica ni la coincidencia temporal prueban intervención ni incompatibilidad. No se localizó expediente de intervención en las fuentes revisadas; tampoco se cotejó un acto de nombramiento sobre cada fecha. Una orden aceptada no prueba pago.
+
+## Decisión
+Descartada: cuantía institucional acotada y sin actuación o nexo funcional concreto; no pasa el umbral editorial. Reabrir si aparece expediente oficial que acredite intervención en compra o actuación registral/notarial concreta conectada, o un patrón material nuevo. SQL reproducible: `consultas/maria-julia-villalobos-arteverde-retiro-20261215-1.sql`. Oro corte 2026-12-12T02:23:16+00:00.
