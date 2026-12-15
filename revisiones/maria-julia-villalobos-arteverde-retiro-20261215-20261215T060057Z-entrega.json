@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261215T060057Z",
+  "lead_id": "maria-julia-villalobos-arteverde-retiro-20261215",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/maria-julia-villalobos-arteverde-retiro-20261215-1.sql",
+    "fichas/maria-julia-villalobos-arteverde-retiro-20261215.md"
+  ],
+  "origen": "cron"
+}
