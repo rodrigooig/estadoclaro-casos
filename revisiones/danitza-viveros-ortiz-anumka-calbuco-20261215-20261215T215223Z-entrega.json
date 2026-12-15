@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261215T215223Z",
+  "lead_id": "danitza-viveros-ortiz-anumka-calbuco-20261215",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/danitza-viveros-ortiz-anumka-calbuco-20261215-1.sql",
+    "fichas/danitza-viveros-ortiz-anumka-calbuco-20261215.md"
+  ],
+  "origen": "cron"
+}
