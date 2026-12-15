@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261215T025456Z",
+  "lead_id": "nicole-ledoux-ailinko-universidad-chile-20261215",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/nicole-ledoux-ailinko-universidad-chile-20261215-1.sql",
+    "fichas/nicole-ledoux-ailinko-universidad-chile-20261215.md"
+  ],
+  "origen": "cron"
+}
