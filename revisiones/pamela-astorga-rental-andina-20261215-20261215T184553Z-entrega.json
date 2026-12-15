@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261215T184553Z",
+  "lead_id": "pamela-astorga-rental-andina-20261215",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pamela-astorga-rental-andina-20261215-1.sql",
+    "fichas/pamela-astorga-rental-andina-20261215.md"
+  ],
+  "origen": "cron"
+}
