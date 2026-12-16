@@ -1,0 +1,20 @@
+# Pablo García González / EGP Consultores / SENDA
+
+Estado: descartada · 2026-12-16
+
+## Pregunta decisiva
+¿Existe un nexo documentado entre las decisiones de Pablo Enrique García González como ministro suplente del TDLC y las compras que SENDA hizo a EGP Consultores, o evidencia de intervención suya en la contratación que dé al patrón material una pregunta concreta de control?
+
+## Hechos y fuentes
+- La [DIP de asunción del 22-08-2020](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5046322) identifica al declarante completo, cargo y fecha declarada de asunción 22-06-2020. Declara actividad remunerada de consultor en EGP Consultores Ltda. y derecho en la sociedad RUT 76.121.832-8; campo «Cantidad / Porcentaje» = 20, controlador sí. No se interpreta el 20 como porcentaje. La [DIP de 2025](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5094363) repite la participación y declara asunción el 18-06-2020; no resolver la diferencia de fechas sin nombramiento.
+- El [TDLC](https://www.tdlc.cl/miembros-tdlc/pablo-garcia-g-economista-periodo-2020-2026/) confirma designación como suplente 2020–2026 y nueva designación 2026–2032.
+- La [OC 662237-215-SE20](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=662237-215-SE20), de 08-10-2020, recepción conforme, identifica por RUT a Economía y Gestión Pública Consultores Ltda. como proveedor de SENDA, por $492.000.000 (17.133,60 UF según oro del día), para pilotaje de terapia familiar, proveniente de licitación pública 662237-21-LR20.
+- La [OC 662237-407-SE21](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=662237-407-SE21), 23-12-2021, recepción conforme, mismo RUT y comprador, $479.999.990 (15.507,94 UF según oro del día), para plataforma de prevención, proveniente de licitación pública 662237-38-LR21. Montos son órdenes, no pagos ni ingreso personal; no sumar como si probaran facturación o lucro.
+- Consulta reproducible `consultas/pablo-garcia-egp-senda-20261216-1.sql`, solo `ec-gold-sql`, corte 2026-12-12T02:23:16+00:00. La tabla enlaza ventanas declaradas, no prueba titularidad continua. La compra es de SENDA, no del TDLC; no se encontró intervención de García en los expedientes examinados. Las dos fichas de orden, no todos los anexos, fueron leídas.
+- El [currículum publicado por EGP](https://www.egp.cl/img/CV_Pablo_Garci%CC%81a.pdf), sin fecha explícita, describe dirección de la consultora, suplencia como trabajo parcial e informes de competencia para TDLC y FNE, sin fechar cada trabajo. No permite atribuirlos al período de suplencia. El [informe de Trefimet](https://centrocompetencia.com/wp-content/uploads/2023/07/Sobre-la-causa-contenciosa-C-333-2017.pdf) efectivamente firmado por García es de 2018, anterior a 2020: no prueba desempeño simultáneo. La investigación previa `pablo-garcia-egp-trefimet-c333-2018-20261215` trató esa causa, no las dos nuevas compras SENDA.
+
+## Explicación legítima más fuerte y límites
+La participación y actividad fueron declaradas; SENDA compró por licitaciones públicas servicios de prevención que no son, por su objeto descrito, decisiones de libre competencia. La suplencia es parcial según el propio currículum. No se sigue de ello que cualquier asesoría concurrente sea compatible: no se analizó una asesoría específica de competencia posterior al nombramiento ni eventual abstención. El oro no demuestra intervención en las compras o en una causa que involucre al cliente. No afirmar infracción ni ausencia total de nexos.
+
+## Decisión
+Descartada: aunque hay monto material y primarias, las órdenes examinadas no concretan un nexo funcional con el TDLC y no se acreditó intervención individual. Reabrir con expediente de TDLC posterior a la asunción que vincule de manera verificable una actuación de García y un cliente o informe contemporáneo de EGP, o con acto que acredite intervención específica en las compras o un vínculo funcional concreto. El antecedente del expediente de 2018 por sí solo no lo hace.
