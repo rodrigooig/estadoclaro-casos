@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261216T070302Z",
+  "lead_id": "anahi-cardenas-inversiones-anahi-vialidad-20261216",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/anahi-cardenas-inversiones-anahi-vialidad-20261216-1.sql",
+    "fichas/anahi-cardenas-inversiones-anahi-vialidad-20261216.md"
+  ],
+  "origen": "cron"
+}
