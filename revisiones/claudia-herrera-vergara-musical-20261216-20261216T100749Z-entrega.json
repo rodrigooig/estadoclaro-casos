@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261216T100749Z",
+  "lead_id": "claudia-herrera-vergara-musical-20261216",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/claudia-herrera-vergara-musical-20261216-1.sql",
+    "fichas/claudia-herrera-vergara-musical-20261216.md"
+  ],
+  "origen": "cron"
+}
