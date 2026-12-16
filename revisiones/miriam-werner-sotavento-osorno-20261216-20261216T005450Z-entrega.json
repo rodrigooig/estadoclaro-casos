@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261216T005450Z",
+  "lead_id": "miriam-werner-sotavento-osorno-20261216",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/miriam-werner-sotavento-osorno-20261216-1.sql",
+    "fichas/miriam-werner-sotavento-osorno-20261216.md"
+  ],
+  "origen": "cron"
+}
