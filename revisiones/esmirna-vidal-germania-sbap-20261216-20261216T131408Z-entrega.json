@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261216T131408Z",
+  "lead_id": "esmirna-vidal-germania-sbap-20261216",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/esmirna-vidal-germania-sbap-20261216-1.sql",
+    "fichas/esmirna-vidal-germania-sbap-20261216.md"
+  ],
+  "origen": "cron"
+}
