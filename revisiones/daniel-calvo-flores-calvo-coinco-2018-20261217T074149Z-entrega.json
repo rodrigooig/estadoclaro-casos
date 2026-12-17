@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261217T074149Z",
+  "lead_id": "daniel-calvo-flores-calvo-coinco-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/daniel-calvo-flores-calvo-coinco-2018-1.sql",
+    "fichas/daniel-calvo-flores-calvo-coinco-2018.md"
+  ],
+  "origen": "cron"
+}
