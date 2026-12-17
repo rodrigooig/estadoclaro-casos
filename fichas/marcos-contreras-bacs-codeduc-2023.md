@@ -1,0 +1,20 @@
+# Marcos Contreras Enos y BACS: contratación de CODEDUC
+
+**Estado: descartada · 2026-12-17.**
+
+## Pregunta decisiva
+¿La contratación de la sociedad declarada por un miembro del Comité Técnico de Admisibilidad guarda relación concreta con sus funciones públicas o su intervención en las decisiones de compra?
+
+## Hechos y fuentes
+- [InfoProbidad, declaración de 05-04-2023](https://www.infoprobidad.cl/Declaracion/BuscarDeclaracion?declaracion=4a57ac87edc544834312dcd0ea9b0309): Marcos Contreras Enos declaró cargo en el Comité, asunción el 06-03-2023, actividad profesional remunerada en Asesorías Bascuñán Barra Awad Contreras y Schürmann Ltda., RUT 76.155.653-3, y derecho societario con cantidad/porcentaje 20, sin calidad de controlador. El campo no distingue si es porcentaje; no se interpreta como tal. Es una fotografía fechada.
+- [Mercado Público, orden 515568-273-SE23](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=515568-273-SE23): CODEDUC envió el 10-04-2023 una orden aceptada a proveedor del mismo RUT, para asesoría penal de cargo mensual, por 60 UF; el oro convierte a $2.133.909 (59,98 UF según su serie). La fuente primaria expresa la obligación en UF.
+- [Orden 515568-284-SE23](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=515568-284-SE23): mismo comprador y RUT, enviada 12-04-2023, recepción conforme en consulta actual, asesoría penal para todo 2023, 12 meses a 60 UF, total 720 UF; el oro registra $25.625.593 (719,74 UF). La fuente primaria expresa el monto en UF. El oro registra estado aceptada, distinto del estado actual en la ficha.
+- La orden mensual podría estar incluida en el período de la anual; sin contrato y facturas no se suman como prestaciones o pagos independientes. Las fichas aluden a consultorías por facultades especiales del proveedor, no acreditan por sí solas el fundamento detallado ni pagos o intervención personal.
+- [Reglamento del proceso, artículo 96](https://www.bcn.cl/leychile/navegar?idNorma=1189814): la función del Comité era resolver requerimientos relativos a propuestas de normas. La [fuente oficial del proceso](https://www.procesoconstitucional.cl/solicitud-de-informacion-publica/) informa su disolución el 07-11-2023. Por ello la [orden 2580-666-SE23](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2580-666-SE23), de la Superintendencia de Pensiones por $60.000.000 (1.640,96 UF según oro), enviada el 30-11-2023, es posterior a la disolución, aunque el oro la clasifique dentro de la ventana acreditada por la declaración. La ventana no prueba continuidad del cargo ni participación hasta esa fecha.
+- Oro al corte 2026-12-16T04:17:27+00:00: consulta reproducible `consultas/marcos-contreras-bacs-codeduc-2023-1.sql`. Hay duplicados por declaraciones: se selecciona una fila primaria por orden. Para estas corporaciones `same_institution` es NULL: no se pudo determinar automáticamente, no es falso.
+
+## Explicación legítima y límites
+Una corporación municipal contrató asesoría penal especializada a un estudio jurídico; la DIP ya declaraba la actividad remunerada y la participación. Sus funciones en el Comité no consistían en contratar asesorías municipales. No se identificó documento de intervención en la compra ni un vínculo funcional concreto entre las decisiones del Comité y estas órdenes. Los datos tampoco establecen beneficio personal ni pagos efectivamente ejecutados. No se revisó Servel: no surge una cuestión de campaña. No se examinó el expediente contractual completo.
+
+## Decisión
+Descartada: la coincidencia temporal, el RUT y las órdenes son verificables, pero no se acreditan nexo funcional ni intervención y la contratación tiene explicación profesional plausible. Reabrir con expediente primario de intervención o beneficio ligado al cargo, resolución del Comité que involucre concretamente a la contratante o al estudio, o prueba material nueva. Aclarar mediante contrato y pagos si la orden mensual se solapa con la anual.
