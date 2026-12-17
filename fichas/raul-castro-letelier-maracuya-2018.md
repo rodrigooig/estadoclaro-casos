@@ -1,0 +1,15 @@
+# Raúl Ramón Castro Letelier y Maracuyá S.A. — descartada
+
+## Pregunta decisiva
+¿Existe una contratación material de Maracuyá S.A. vinculada funcionalmente a las decisiones de Castro como consejero regional de Arica y Parinacota, o intervención suya acreditada en una compra?
+
+## Hechos y fuentes
+- La [declaración de 29-03-2018](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=204894) identifica a Castro como consejero regional, y declara una acción en MARACUYA S.A., RUT 96.606.180-4, con «30» en el campo combinado cantidad/porcentaje y sin calidad de controlador. No se interpreta 30 como porcentaje. La [declaración del 14-08-2017](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=124486) consigna esos mismos campos; ambas son fotos, no prueban tenencia continua.
+- La [OC 835727-376-CM18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=835727-376-CM18) registra al mismo proveedor por RUT: General Lagos, cena del Día del Profesor, aceptada, convenio marco, 12-10-2018, CLP $1.324.708 (48,38 UF según oro). La [OC 556346-4-CM18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=556346-4-CM18) corresponde a Universidad de Tarapacá, arriendo y atención para jornada, recepción conforme, convenio marco, 17-01-2018, CLP $1.025.423 (38,24 UF según oro). Las fichas no acreditan intervención individual ni pago efectivo.
+- Consulta reproducible `consultas/raul-castro-letelier-maracuya-2018-1.sql`, vía `ec-gold-sql`, oro corte 2026-12-16T04:17:27+00:00: 40 códigos en ventanas de declaración por CLP $15.301.804 (566,11 UF sumadas a sus fechas), a 13 compradores; ninguna clasificada como misma institución. Son pesos nominales de fechas distintas, no gasto pagado; el indicador de institución no prueba por sí solo ausencia de relación funcional. El agregado no ha sido cotejado íntegramente con las primarias. El oro incluye dos órdenes de la Subsecretaría de Justicia con causal gastos de representación, no cabe presumir que todas fueran convenio marco.
+
+## Explicación legítima más fuerte y límites
+Las dos fichas consultadas describen alimentación y espacios para otros organismos, compatibles con el giro de restaurante declarado, mediante convenio marco. La tenencia societaria no prueba que Castro interviniera en la selección, ni que el gobierno regional financiara esas prestaciones; no se revisaron todos los anexos ni se afirma inexistencia universal de vínculos. Tampoco se documentó continuidad de cargo o participación para cada fecha ni cobro efectivo. El dato del oro 2018-03 de valor 80 frente a 80.000.000 en 2017 se deja fuera: posible diferencia de registro/unidad y no es la pregunta de compras.
+
+## Decisión
+**Descartada.** Compradores distintos y sin nexo funcional, intervención o financiación regional concretos verificados; no basta el agregado. Reabrir con expediente primario contemporáneo de intervención, financiamiento regional o compra material del propio gobierno regional, junto con prueba de participación y cargo en la fecha.

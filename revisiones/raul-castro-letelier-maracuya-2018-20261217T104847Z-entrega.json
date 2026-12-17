@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261217T104847Z",
+  "lead_id": "raul-castro-letelier-maracuya-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/raul-castro-letelier-maracuya-2018-1.sql",
+    "fichas/raul-castro-letelier-maracuya-2018.md"
+  ],
+  "origen": "cron"
+}
