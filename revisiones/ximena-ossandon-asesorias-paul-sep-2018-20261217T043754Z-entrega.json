@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261217T043754Z",
+  "lead_id": "ximena-ossandon-asesorias-paul-sep-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/ximena-ossandon-asesorias-paul-sep-2018-1.sql",
+    "fichas/ximena-ossandon-asesorias-paul-sep-2018.md"
+  ],
+  "origen": "cron"
+}
