@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261217T230748Z",
+  "lead_id": "francisco-balbontin-expediciones-cchen-20261217",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/francisco-balbontin-expediciones-cchen-20261217-1.sql",
+    "fichas/francisco-balbontin-expediciones-cchen-20261217.md"
+  ],
+  "origen": "cron"
+}
