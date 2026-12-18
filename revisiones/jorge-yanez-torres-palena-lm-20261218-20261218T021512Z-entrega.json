@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "run_id": "20261218T021512Z",
+  "lead_id": "jorge-yanez-torres-palena-lm-20261218",
+  "state": "borrador listo",
+  "product": "caso",
+  "destination": "casos/negocios_estado/jorge-yanez-torres-palena-lm-20261218.md",
+  "draft_sha256": "158171b2be8a3f09c67abc882e841867725722436d18c33a207f3e3d6de96004",
+  "files": [
+    "INDICE.md",
+    "borradores/jorge-yanez-torres-palena-lm-20261218.md",
+    "consultas/jorge-yanez-torres-palena-lm-20261218-1.sql",
+    "consultas/jorge-yanez-torres-palena-lm-20261218-2.sql",
+    "fichas/jorge-yanez-torres-palena-lm-20261218.md"
+  ],
+  "origen": "cron"
+}
