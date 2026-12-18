@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261218T205046Z",
+  "lead_id": "adriana-herrera-sabando-cementos-biobio-20261218",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/adriana-herrera-sabando-cementos-biobio-20261218-1.sql",
+    "fichas/adriana-herrera-sabando-cementos-biobio-20261218.md"
+  ],
+  "origen": "cron"
+}
