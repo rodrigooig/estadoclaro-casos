@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261218T051844Z",
+  "lead_id": "magaly-milla-montano-festiva-compras-radiales",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/magaly-milla-montano-festiva-compras-radiales-1.sql",
+    "fichas/magaly-milla-montano-festiva-compras-radiales.md"
+  ],
+  "origen": "cron"
+}
