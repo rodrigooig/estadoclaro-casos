@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261218T235544Z",
+  "lead_id": "santiago-rojas-alessandri-regenera-20261218",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/santiago-rojas-alessandri-regenera-20261218-1.sql",
+    "fichas/santiago-rojas-alessandri-regenera-20261218.md"
+  ],
+  "origen": "cron"
+}
