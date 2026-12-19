@@ -1,0 +1,20 @@
+# Scarlett Ana Muñoz Venegas y Servicios Jurídicos García Muñoz: Defensoría Regional de Tarapacá
+
+**Estado: descartada — 2026-12-19.**
+
+## Pregunta decisiva
+¿La contratación de la sociedad declarada por Muñoz por la Defensoría Penal Pública se vinculó a una función notarial efectiva o a una intervención suya en la contratación, más allá de la prestación profesional ordinaria?
+
+## Hechos y fuentes
+
+- La [DIP 5090218](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5090218), presentada el 26-09-2024, la identifica con nombre completo como notario en Iquique, con asunción declarada el 18-04-2024. Declara un derecho en Servicios Jurídicos García Muñoz Limitada, RUT 76.163.447-K, con «Cantidad / Porcentaje: 1» y sin calidad de controlador; además declara actividad remunerada como abogada en «Defensoría Penal Pública licitada». La DIP es una foto, no acredita permanencia continua en el cargo ni prestación personal en la orden.
+- La [OC 1877-59-SE24](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1877-59-SE24), enviada el 05-12-2024 y en recepción conforme, identifica a la misma razón social y RUT como proveedora de la Defensoría Penal Pública por CLP $7.000.000 (182,71 UF en el oro). Describe defensa penal para Alto Hospicio tras término anticipado de un contrato licitado, y consigna la causal «Confianza y seguridad de los proveedores, derivados de su experiencia».
+- Como contexto anterior a la DIP, las órdenes [1877-37-SE24](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1877-37-SE24) y [1877-40-SE24](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1877-40-SE24) registran cada una CLP $42.000.000: 1.117,75 UF (01-07-2024) y 1.111,70 UF (03-09-2024), respectivamente. Ambas muestran recepción conforme y servicios de defensa penal. No se ha probado que ejerciera la función notarial en esas fechas ni se atribuyen al período acreditado por la DIP posterior.
+- El [extracto societario de 2019 reproducido por Portal Chile](https://www.portalchile.org/diario-oficial/2019/02/06/importadora-y-exportadora-bavaro-limitada-76-163-447-k-1542135) identifica el mismo RUT y nombre completo y describe servicios de defensa penal en el objeto; es una copia secundaria, no se recuperó el PDF oficial del Diario Oficial. No sustituye la DIP para la fecha posterior.
+- El oro resume 25 órdenes históricas de la proveedora, pero no se suman ni se imputan a la función: varias son anteriores a la DIP y pueden describir compromisos contractuales, no pagos efectivos. Se cotejaron tres órdenes individuales, no el universo. Consulta reproducible: `consultas/scarlett-munoz-garcia-defensoria-iquique-20261219-1.sql`; corte 2026-12-18T15:44:50+00:00.
+
+## Explicación legítima más fuerte y límites
+La compra corresponde a defensa penal, precisamente la actividad profesional que la propia DIP declara; la OC de diciembre señala un contrato anterior terminado y necesidad de reemplazo. La Defensoría es distinta del Poder Judicial consignado en la DIP. No encontramos expediente que atribuya a Muñoz una decisión de compra o conecte una actuación notarial concreta con ésta; la causal se reproduce pero no se validó su procedencia jurídica. No consta pago personal ni que una orden equivalga a gasto ejecutado. La fecha de inicio declarada no prueba ejercicio continuo, sustitución o permanencia al 05-12-2024. No se revisaron expedientes administrativos completos, nominaciones temporales ni actas de evaluación.
+
+## Decisión
+**Descartada:** pese a la identidad societaria y la orden comprobadas, no hay nexo funcional o intervención individual documentada, ni patrón material acreditado durante el ejercicio notarial. La existencia histórica de otras órdenes no demuestra tal nexo ni convierte la suma en beneficio personal. Reabrir con designación y cese exactos y expediente primario que acredite intervención o función notarial conectada a la contratación, o patrón material adicional efectivamente contemporáneo y con nexo.
