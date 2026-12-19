@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261219T152709Z",
+  "lead_id": "scarlett-munoz-garcia-defensoria-iquique-20261219",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/scarlett-munoz-garcia-defensoria-iquique-20261219-1.sql",
+    "fichas/scarlett-munoz-garcia-defensoria-iquique-20261219.md"
+  ],
+  "origen": "cron"
+}
