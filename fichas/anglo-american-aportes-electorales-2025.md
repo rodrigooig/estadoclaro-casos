@@ -1,6 +1,6 @@
 # Anglo American: aportes electorales 2025
 
-- Estado: **abierta**. Investigación a demanda, 20-12-2026.
+- Estado: **descartada**. Investigación a demanda y cierre de cron, 20-12-2026.
 - Pregunta: ¿existen aportes de Anglo American o aportes personales identificables de personas vinculadas, en las últimas elecciones chilenas?
 
 ## Hallazgos y alcance
@@ -48,3 +48,13 @@ InfoLobby bloqueó descarga masiva de marzo–noviembre 2026 con HTTP 403, y el 
 ## Hipótesis y pendientes
 
 Hipótesis no acreditada: aportes indirectos mediante terceros u otras entidades. Falta identificar de forma completa representantes, directivos y accionistas durante 2025 y confirmar identidad plena de cualquier coincidencia; cotejar rendiciones finales y eventuales informes o resoluciones de fiscalización, así como fuentes de origen de fondos o intervención corporativa. En caso de investigar 2024, revisar libros originales y sus cortes. Nunca convertir un vínculo laboral en origen empresarial del dinero.
+
+## Cierre de cron — 20 de diciembre de 2026
+
+**Pregunta decisiva:** ¿existe evidencia verificable de que un aporte electoral o pago de Anglo influyera en la actuación de Toledo sobre Los Nogales? Con las fuentes examinadas, no se acreditó ese nexo. Los pagos reportados a LyD corresponden a 2019–2020 y la propia institución sitúa el ingreso de Toledo en abril de 2022: https://lyd.org/centro-de-prensa/noticias/2026/01/investigadoras-de-lyd-se-integraran-al-gabinete-del-proximo-gobierno/ . La tabla empresarial agrupa membresías y otros pagos y no los identifica como aportes electorales. No se verificaron fechas individuales que permitan convertirlos rigurosamente a pesos y UF.
+
+**Explicación legítima y fuente primaria reabierta:** la [resolución 6.789](https://www.bcn.cl/leychile/Navegar?idNorma=1231261&idVersion=2026-12-09) identifica a Toledo como firmante, señala la solicitud de Anglo y explica que la ley obliga a homologar los santuarios y exige consentimiento del dueño para reclasificar predios privados. El [expediente 84](https://expedientes.mma.gob.cl/ficha/expediente/84/homologacion-santuario-de-la-naturaleza-los-nogales) figura en elaboración y contiene la [solicitud y antecedentes de Anglo American Sur S.A., RUT 77.762.940-9](https://expedientes.mma.gob.cl/publico/documentos/2766/descargar). El inicio del trámite no aprobó la categoría solicitada ni autorizó minería. El [MMA informó del inicio simultáneo de otros tres procedimientos](https://mma.gob.cl/ministerio-del-medio-ambiente-inicia-proceso-de-homologacion-de-cuatro-areas-protegidas-y-abre-periodo-de-informacion-publica/). Esto no acredita que la categoría específica solicitada sea apropiada ni descarta eventuales influencias.
+
+**Decisión: descartada, sin borrador al editor.** Los pagos anteriores a la incorporación laboral y una actuación ministerial de inicio exigida en el marco del proceso legal no bastan para sostener que hubo beneficio determinado o influencia. La coincidencia de nombre en el aporte personal 2024 no contiene identificador independiente del aportante y no se atribuye a Somavía ni a la empresa. La ausencia de coincidencias 2025 solo cubre los libros y personas descritos arriba, no los aportes no públicos; tampoco se logró verificar el registro de audiencias por el bloqueo indicado.
+
+**Reabrir** con identificador independiente que acredite el aporte personal y un nexo concreto con la actuación pública, o con fuente primaria que muestre pagos contemporáneos y vínculo con la decisión, comunicaciones pertinentes o una resolución final e informe técnico que permitan formular una pregunta material verificable. El acto de cierre no concluye que no hayan existido otras relaciones o reuniones.
