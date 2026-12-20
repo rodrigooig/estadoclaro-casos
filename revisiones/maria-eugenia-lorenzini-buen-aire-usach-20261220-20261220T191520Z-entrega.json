@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261220T191520Z",
+  "lead_id": "maria-eugenia-lorenzini-buen-aire-usach-20261220",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/maria-eugenia-lorenzini-buen-aire-usach-20261220-1.sql",
+    "fichas/maria-eugenia-lorenzini-buen-aire-usach-20261220.md"
+  ],
+  "origen": "cron"
+}
