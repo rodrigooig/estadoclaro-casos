@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "run_id": "20261220T144424Z",
+  "lead_id": "anglo-american-aportes-electorales-2025",
+  "state": "abierta",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "fichas/anglo-american-aportes-electorales-2025.md"
+  ],
+  "origen": "a demanda"
+}
