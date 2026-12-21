@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261221T230545Z",
+  "lead_id": "cristian-rondanelli-arbi-salamanca-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/cristian-rondanelli-arbi-salamanca-2019-1.sql",
+    "fichas/cristian-rondanelli-arbi-salamanca-2019.md"
+  ],
+  "origen": "cron"
+}
