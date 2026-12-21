@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261221T012448Z",
+  "lead_id": "renato-bartet-envases-ulagos-20261221",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/renato-bartet-envases-ulagos-20261221-1.sql",
+    "fichas/renato-bartet-envases-ulagos-20261221.md"
+  ],
+  "origen": "cron"
+}
