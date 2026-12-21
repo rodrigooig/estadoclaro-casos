@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261221T043248Z",
+  "lead_id": "dora-cardenas-mitos-chiloe-residencia-20261221",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/dora-cardenas-mitos-chiloe-residencia-20261221-1.sql",
+    "fichas/dora-cardenas-mitos-chiloe-residencia-20261221.md"
+  ],
+  "origen": "cron"
+}
