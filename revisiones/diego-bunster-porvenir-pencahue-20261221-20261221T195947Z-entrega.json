@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261221T195947Z",
+  "lead_id": "diego-bunster-porvenir-pencahue-20261221",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/diego-bunster-porvenir-pencahue-20261221-1.sql",
+    "fichas/diego-bunster-porvenir-pencahue-20261221.md"
+  ],
+  "origen": "cron"
+}
