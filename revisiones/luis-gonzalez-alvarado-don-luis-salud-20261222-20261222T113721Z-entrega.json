@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261222T113721Z",
+  "lead_id": "luis-gonzalez-alvarado-don-luis-salud-20261222",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/luis-gonzalez-alvarado-don-luis-salud-20261222-1.sql",
+    "fichas/luis-gonzalez-alvarado-don-luis-salud-20261222.md"
+  ],
+  "origen": "cron"
+}

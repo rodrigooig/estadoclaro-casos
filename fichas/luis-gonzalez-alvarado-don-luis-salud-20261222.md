@@ -1,0 +1,19 @@
+# Luis Alberto González Alvarado — Inmobiliaria Don Luis y Salud Ñuble
+
+**Estado: descartada. Fecha: 2026-12-22.**
+
+## Pregunta decisiva
+¿Hay una intervención o competencia del conservador de Chillán Luis Alberto González Alvarado en la contratación por Salud Ñuble de oficinas de una sociedad que declaró controlar?
+
+## Hechos y fuentes
+- [InfoProbidad, declaración 5053330 de 21-03-2021](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=5053330): nombre completo, cargo conservador en Chillán, Poder Judicial; declara Inmobiliaria Don Luis, RUT 78.869.030-4, campo «Cantidad / Porcentaje» 90 y controlador «SI». El campo combinado no se interpreta como porcentaje. Se trata de una foto declarada, no de prueba independiente de propiedad continua. La misma declaración identifica como hija a María Isabel González Barrientos, investigada por separado en `maria-isabel-gonzalez-barrientos-don-luis-nuble-20261212`; esta pista añade la identidad y participación declarada del padre, no nuevas compras.
+- [Orden 1040758-299-SE21](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1040758-299-SE21), 09-06-2021: Salud Pública, recepción conforme, proveedor Inmobiliaria Don Luis Limitada, mismo RUT, $24.026.183 (810,39 UF, según oro); habilitación de infraestructura arrendada, addendum 3. Causal registrada: emergencia, urgencia o imprevisto.
+- [Orden 1040758-683-SE21](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1040758-683-SE21), 20-09-2021: Salud Pública, recepción conforme, mismo proveedor, $22.040.530 (733,50 UF, según oro), para oficinas de la Seremi de Salud en el edificio, con la misma causal. Las dos suman $46.066.713 (1.543,89 UF, suma de UF de sus fechas); las órdenes no prueban pago ni beneficio personal. El oro llama al comprador de la segunda Subsecretaría de Redes Asistenciales; la ficha primaria vigente dice Subsecretaría de Salud Pública.
+- [Orden 1040758-45-SE18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1040758-45-SE18): el 06-12-2018 se envió otra orden al mismo RUT por $46.231.500 (1.677,80 UF); la ficha actual dice **cancelada**, con nota de no aceptación en su período, aunque el oro la muestra enviada. No se suma a las anteriores. La ficha alude a gestión inmobiliaria para habilitar infraestructura arrendada de la Seremi en el edificio.
+- Consulta reproducible: `consultas/luis-gonzalez-alvarado-don-luis-salud-20261222-1.sql`. Oro: `meta.build_date` 2026-12-18T15:44:50+00:00. `during` no acredita participación continua; prevalece la ficha de la orden para estado y comprador.
+
+## Explicación legítima, refutación y límites
+Las fichas describen habilitación de dependencias de Salud en el inmueble y una menciona addendum; son compatibles con la continuidad de un arriendo y con necesidades de emergencia sanitaria. Son afirmaciones sobre el objeto, no acreditación de que la causal fuera procedente: no se revisaron resolución ni contrato completos. No apareció evidencia de competencia del conservador en la selección, compra o recepción de Salud, ni actuación registral concreta relacionada; dos organismos diferentes y la sola proximidad geográfica no demuestran intervención, irregularidad o pago. La ficha anterior examinó las mismas compras con relación a otra declarante: no es un caso nuevo sobre estas órdenes.
+
+## Decisión
+**Descartada:** pese a la participación autodeclarada y las dos órdenes verificadas, no hay nexo funcional concreto ni intervención personal acreditados y las mismas órdenes ya se investigaron. Reabrir con expediente primario que documente una actuación registral relevante, intervención en la contratación, condiciones anómalas verificadas o nuevas compras institucionales materiales, además de participación contemporánea demostrada.
