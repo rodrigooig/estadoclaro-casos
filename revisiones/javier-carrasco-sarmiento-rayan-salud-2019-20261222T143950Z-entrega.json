@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261222T143950Z",
+  "lead_id": "javier-carrasco-sarmiento-rayan-salud-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/javier-carrasco-sarmiento-rayan-salud-2019-1.sql",
+    "fichas/javier-carrasco-sarmiento-rayan-salud-2019.md"
+  ],
+  "origen": "cron"
+}
