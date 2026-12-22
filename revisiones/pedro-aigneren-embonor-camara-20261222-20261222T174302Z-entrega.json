@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261222T174302Z",
+  "lead_id": "pedro-aigneren-embonor-camara-20261222",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pedro-aigneren-embonor-camara-20261222-1.sql",
+    "consultas/pedro-aigneren-embonor-camara-20261222-2.sql",
+    "fichas/pedro-aigneren-embonor-camara-20261222.md"
+  ],
+  "origen": "cron"
+}
