@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261222T234928Z",
+  "lead_id": "jorge-hermann-anguita-siss-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jorge-hermann-anguita-siss-2018-1.sql",
+    "fichas/jorge-hermann-anguita-siss-2018.md"
+  ],
+  "origen": "cron"
+}
