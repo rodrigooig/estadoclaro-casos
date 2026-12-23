@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261223T121222Z",
+  "lead_id": "jaime-gonzalez-orrico-telefonica-20261223",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jaime-gonzalez-orrico-telefonica-20261223-1.sql",
+    "fichas/jaime-gonzalez-orrico-telefonica-20261223.md"
+  ],
+  "origen": "cron"
+}
