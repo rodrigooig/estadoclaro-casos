@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261223T090922Z",
+  "lead_id": "esteban-villegas-quillon-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/esteban-villegas-quillon-2019-1.sql",
+    "fichas/esteban-villegas-quillon-2019.md"
+  ],
+  "origen": "cron"
+}
