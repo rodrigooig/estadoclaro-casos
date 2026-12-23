@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261223T060439Z",
+  "lead_id": "jorge-vaccaro-zen-renca-interior-20261223",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jorge-vaccaro-zen-renca-interior-20261223-1.sql",
+    "fichas/jorge-vaccaro-zen-renca-interior-20261223.md"
+  ],
+  "origen": "cron"
+}
