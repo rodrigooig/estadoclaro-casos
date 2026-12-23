@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261223T025629Z",
+  "lead_id": "erick-castillo-asecap-gendarmeria-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/erick-castillo-asecap-gendarmeria-2017-1.sql",
+    "fichas/erick-castillo-asecap-gendarmeria-2017.md"
+  ],
+  "origen": "cron"
+}
