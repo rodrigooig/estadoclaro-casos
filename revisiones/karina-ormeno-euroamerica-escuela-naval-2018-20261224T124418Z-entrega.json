@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261224T124418Z",
+  "lead_id": "karina-ormeno-euroamerica-escuela-naval-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/karina-ormeno-euroamerica-escuela-naval-2018-1.sql",
+    "fichas/karina-ormeno-euroamerica-escuela-naval-2018.md"
+  ],
+  "origen": "cron"
+}
