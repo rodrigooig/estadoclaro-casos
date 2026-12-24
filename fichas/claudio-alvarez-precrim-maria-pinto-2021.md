@@ -1,0 +1,21 @@
+# Claudio Alejandro Álvarez Álvarez — PRECRIM y Municipalidad de María Pinto
+
+**Pregunta decisiva.** ¿Las compras de capacitaciones penales a la sociedad declarada por el fiscal se conectan con una decisión o intervención concreta de su función, o constituyen prestación comercial a otro organismo por montos acotados?
+
+## Hechos y fuentes
+
+- [InfoProbidad 673787, 29-03-2021](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=673787): Claudio Alejandro Álvarez Álvarez declara el cargo de fiscal adjunto del Ministerio Público, asumido el 01-01-2021, y acciones de PRECRIM SPA, RUT 77.195.434-0, con calidad de controlador «SI», adquiridas el 01-08-2020. El campo «Cantidad / Porcentaje» indica 4.500.000 sin especificar unidad: no se infiere porcentaje.
+- [Orden 4099-134-AG21](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4099-134-AG21): aceptada, enviada el 27-05-2021 por Municipalidad de María Pinto a PRECRIM SPA, mismo RUT, por capacitación a dos funcionarios en litigación penal y representación de audiencias. Total $584.000 (19,73 UF del oro). Causal mostrada: adquisición igual o inferior a 30 UTM, debe presentar tres cotizaciones.
+- [Orden 4099-339-AG21](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=4099-339-AG21): aceptada, enviada el 02-11-2021 por la misma municipalidad al mismo proveedor, por taller de litigación penal avanzado de 20 horas para dos alumnos; $584.000 (19,21 UF del oro). La ficha indica compra ágil 4099-6-COT21 y la misma causal de monto. Total ambas órdenes: $1.168.000, 38,94 UF calculadas por orden en el oro; aceptación no acredita pago.
+- [InfoProbidad 830073, 29-03-2022](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=830073): declara la misma sociedad, pero ahora responde «NO» a la calidad de controlador. Una foto posterior no acredita cuándo ni por qué cambió esa calidad. Declara actividad profesional académica en los últimos 12 meses, sin identificarla con estos cursos.
+- [Fiscalía, 22-08-2022](https://www.fiscaliadechile.cl/actualidad/noticias/regionales/fiscal-claudio-alvarez-obtiene-condena-de-8-anos-de-carcel-en): menciona al fiscal adjunto Claudio Álvarez Álvarez en Talagante en 2022; no confirma por sí misma su intervención en estas compras ni los cursos. La DIP de 2021 ubica su cargo declarado en Santiago, por lo que no se presume competencia territorial en María Pinto a la fecha de las órdenes.
+- El oro, corte `2026-12-22T16:39:21+00:00`, enlaza dos órdenes durante la ventana de la declaración del 29-03-2021 y un comprador. Consulta reproducible: `consultas/claudio-alvarez-precrim-maria-pinto-2021-1.sql`. La ventana es una regla de acreditación, no prueba de propiedad continua ni de intervención. El oro no es prueba primaria de la participación.
+- Búsqueda textual PRECRIM y nombre completo en CSV locales de libros definitivos Servel 2024 y 2025: sin coincidencias exactas; no descarta variantes ni campañas anteriores. Búsqueda de nombre y sociedad en casos de `origin/main`: sin coincidencias.
+
+## Explicación legítima y límites
+
+Una municipalidad puede necesitar capacitar a funcionarios en litigación penal y adquirir el servicio de una empresa del rubro; las fichas describen ese objeto y la segunda identifica una invitación de compra ágil. Las fichas no prueban que se hayan presentado tres cotizaciones ni que las prestaciones se hayan realizado, tampoco identifican al docente. La similitud temática entre fiscalía y el contenido del curso no demuestra participación en la decisión municipal, ni relación funcional específica, ni incompatibilidad. No se halló expediente que acredite intervención del fiscal o trato preferente. Las órdenes corresponden a otro organismo y el monto es acotado.
+
+## Decisión: descartada
+
+No pasa la pregunta editorial de relevancia: hay dos compras pequeñas con objeto comercial plausible, sin conexión funcional concreta con la decisión municipal ni intervención individual acreditada. No se afirma irregularidad. Reabrir con expediente primario que acredite intervención del fiscal en la contratación, vínculo funcional concreto con el comprador o patrón material adicional de contratación relevante.
