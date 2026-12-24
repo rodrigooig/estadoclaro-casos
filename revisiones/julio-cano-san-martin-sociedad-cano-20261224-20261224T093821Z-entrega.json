@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261224T093821Z",
+  "lead_id": "julio-cano-san-martin-sociedad-cano-20261224",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/julio-cano-san-martin-sociedad-cano-20261224-1.sql",
+    "consultas/julio-cano-san-martin-sociedad-cano-20261224-2.sql",
+    "fichas/julio-cano-san-martin-sociedad-cano-20261224.md"
+  ],
+  "origen": "cron"
+}
