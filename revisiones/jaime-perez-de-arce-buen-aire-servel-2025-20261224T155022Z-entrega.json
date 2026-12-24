@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261224T155022Z",
+  "lead_id": "jaime-perez-de-arce-buen-aire-servel-2025",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jaime-perez-de-arce-buen-aire-servel-2025-1.sql",
+    "fichas/jaime-perez-de-arce-buen-aire-servel-2025.md"
+  ],
+  "origen": "cron"
+}
