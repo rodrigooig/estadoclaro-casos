@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261224T033024Z",
+  "lead_id": "pedro-duran-ivanoff-agritectura-indap-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/pedro-duran-ivanoff-agritectura-indap-2019-1.sql",
+    "fichas/pedro-duran-ivanoff-agritectura-indap-2019.md"
+  ],
+  "origen": "cron"
+}
