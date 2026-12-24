@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261224T185620Z",
+  "lead_id": "nestor-cruces-griel-hospital-coyhaique-20261224",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/nestor-cruces-griel-hospital-coyhaique-20261224-1.sql",
+    "fichas/nestor-cruces-griel-hospital-coyhaique-20261224.md"
+  ],
+  "origen": "cron"
+}
