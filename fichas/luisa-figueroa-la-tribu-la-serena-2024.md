@@ -1,0 +1,20 @@
+# Luisa Lorena Figueroa Campusano — La Tribu Somos SpA y compras de La Serena
+
+## Pregunta decisiva
+¿Las compras municipales a la sociedad declarada por Figueroa tienen materialidad, nexo con su función o expediente concreto que justifique elevar un caso?
+
+## Hechos y límites
+- En su declaración de 3 de abril de 2024, [InfoProbidad](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=1218806) identifica a LUISA LORENA FIGUEROA CAMPUSANO como miembro del órgano ejecutivo de Patria Progresista, con asunción declarada el 28 de septiembre de 2023. Declara 50 en el campo cantidad/porcentaje y calidad de controladora de LA TRIBU SOMOS SPA, RUT 77.066.099-8. Una declaración es una foto y no acredita por sí sola la continuidad de la participación ni del cargo en fechas posteriores.
+- [OC 2450-806-AG24](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2450-806-AG24), enviada el 3 de diciembre de 2024 a esa SpA por la Municipalidad de La Serena: $752.080 (19,64 UF), recepción conforme, taller de pintura y causal de adquisición igual o inferior a 30 UTM. La ficha identifica una invitación a compra ágil y cinco cotizantes, incluido el proveedor; esto no prueba por sí mismo las condiciones ni la evaluación de las ofertas.
+- El oro identifica otras dos órdenes únicas, ambas posteriores al año de la foto declarada de abril de 2024: [2450-381-AG25](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2450-381-AG25), enviada el 18 de junio de 2025, por $480.046 (12,23 UF), y [2450-905-AG25](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2450-905-AG25), enviada el 7 de noviembre de 2025, por $649.997 (16,40 UF). Ambas muestran recepción conforme, el mismo RUT y comprador. No se asume participación vigente en 2025. Valores UF del oro, corte 22-12-2026.
+- No consta en esas fuentes una atribución de decisión municipal a Figueroa ni nexo entre su cargo partidario declarado y las compras de La Serena. El estado del oro es `presunto_cesado`, no fecha comprobada de cese. En los CSV locales de libros definitivos Servel 2024 y 2025 se buscó nombre, razón social y RUT, sin coincidencias en esas variantes; esto no prueba ausencia en otros registros.
+- Hay una fundación de nombre parecido pero RUT diferente: [Fundación La Tribu Somos, 65.194.988-2](https://donacionesley21440.gob.cl/registro-publico?archivo=31170&n=970&seccion=500), cuyo informe de 2024 identifica a Figueroa como presidenta. El [convenio municipal del 28-05-2024](https://transparencia.laserena.cl/documentos/doc_34_1626_04062024025527.pdf) identifica a la fundación y el objeto social financiado. No se deben atribuir sus fondos a la SpA ni sumar subvenciones a ventas; no se acreditó en lo revisado que financiasen las órdenes.
+
+## Explicación legítima más fuerte
+La compra de 2024 es de bajo monto, corresponde a un servicio identificado y a una invitación con cinco cotizantes; el comprador no es el partido en el cual declara su cargo. Las dos compras posteriores también son pequeñas y las fechas exceden un año desde la declaración. Una subvención para actividades sociales de una entidad jurídica distinta no prueba favoritismo en las órdenes.
+
+## Decisión
+**Descartada.** Se identificó una sola OC en la ventana de la declaración y dos posteriores, de monto acotado, sin nexo funcional o intervención acreditados. La recurrencia posterior no basta para suplir la falta de materialidad o relación decisoria. Reabrir con expediente que acredite intervención en la selección, relación funcional con la municipalidad en fecha relevante, o un patrón material verificado durante un cargo y una participación acreditados. Esto no es una conclusión de legalidad de los procesos ni una imputación.
+
+## Consulta reproducible
+`consultas/luisa-figueroa-la-tribu-la-serena-2024-1.sql` (órdenes) y `consultas/luisa-figueroa-la-tribu-la-serena-2024-2.sql` (declaraciones); oro `meta.build_date=2026-12-22T16:39:21+00:00`. El oro no es exhaustivo de otras fuentes o períodos.
