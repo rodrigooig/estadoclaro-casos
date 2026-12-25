@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261225T102017Z",
+  "lead_id": "ricardo-millan-windsor-defensoria-2018",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/ricardo-millan-windsor-defensoria-2018-1.sql",
+    "fichas/ricardo-millan-windsor-defensoria-2018.md"
+  ],
+  "origen": "cron"
+}
