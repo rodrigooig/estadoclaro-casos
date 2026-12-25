@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261225T041219Z",
+  "lead_id": "rodolfo-cardenas-cordon-baquedano-porvenir-2023",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/rodolfo-cardenas-cordon-baquedano-porvenir-2023-1.sql",
+    "fichas/rodolfo-cardenas-cordon-baquedano-porvenir-2023.md"
+  ],
+  "origen": "cron"
+}
