@@ -1,0 +1,21 @@
+# Ricardo Millán — cooperativa Windsor y Defensoría Regional
+
+**Estado: descartada.**
+
+## Pregunta decisiva
+¿Compró la propia institución de Ricardo Marcelo Millán Gutiérrez a una entidad en la que participaba mientras era intendente, o existe otra evidencia de intervención o patrón material que justifique la investigación?
+
+## Hechos y fuentes
+- En [InfoProbidad, declaración del 7 de marzo de 2018](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=146321), Millán declara como intendente del Servicio de Gobierno Interior, con asunción el 24 de marzo de 2017, un derecho en Cooperativa de Servicios Educacionales Windsor School, RUT 83.004.000-5; cantidad/porcentaje 1, sin calidad de controlador. El campo no permite afirmar que sea 1%.
+- La [OC 523524-13-SE18](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=523524-13-SE18) fue enviada el 20 de marzo de 2018, aceptada, por $550.000 de esa fecha (20,40 UF según oro). Comprador: Defensoría Regional XIV, Defensoría Penal Pública, RUT 61.941.900-6; proveedor: cooperativa RUT 83.004.000-5. Concepto: jardín infantil para hijo de funcionario. Causal: confianza y seguridad de los proveedores derivados de su experiencia. La OC no acredita pago ni intervención de Millán.
+- El [Ministerio del Interior](https://historico-2014.interior.gob.cl/intendencias/intendencia-region-de-los-rios/) identifica a Ricardo Millán Gutiérrez como intendente de Los Ríos. [Resolución 111 de 2018 del Gobierno Regional](https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=1126809.2022-11-24.0.0%23&nombrearchivo=Resolucion-111_18-DIC-2018&radioExportar=Normas) cita el decreto 421 de 11 de marzo de 2018 que nombra al intendente titular y está firmada por César Asenjo. [Prensa de 26 de febrero de 2018](https://www.elmostrador.cl/noticias/pais/2018/02/26/pinera-anuncia-nuevos-intendentes-y-completa-su-equipo-de-trabajo-de-cara-a-su-segundo-mandato) anunciaba a Asenjo como sucesor desde el 11 de marzo. No se localizó el decreto íntegro ni un acto de cese individual: la sucesión anterior a la OC está respaldada por estas fuentes, pero no se acredita aquí la hora o formalidad de cese.
+- La búsqueda en el oro para este declarante identificó también tres órdenes de 2019–2020, fuera de la ventana `during`; entre ellas [OC 523524-19-SE19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=523524-19-SE19), enviada, por $550.000 (19,95 UF) para jardín infantil por la misma Defensoría, y [OC 5625-113-SE19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=5625-113-SE19), aceptada, por $800.000 (28,62 UF) para jardín infantil por Sernapesca. Son posteriores a la última foto de participación y no prueban que aún la mantuviera; no se suman como beneficio personal.
+
+## Explicación legítima más fuerte y límites
+La compra corresponde a un servicio de jardín infantil para un funcionario de otro organismo y la causal invocada es confianza y experiencia; la ficha describe el objeto pero no permite validar por sí sola la justificación administrativa ni la ejecución. Millán declaró la participación y no era controlador. No se encontró evidencia de que decidiera o influyera en la compra. `during` significa que la declaración acreditaba el derecho, no que el cargo siguiera vigente el día de la OC.
+
+## Decisión y reapertura
+Descartada: compra de bajo monto a organismo distinto, sucesión previa documentada de manera convergente y sin nexo funcional o intervención individual acreditada. Reabrir ante resolución o expediente que pruebe intervención de Millán o una relación funcional concreta, o un patrón material debidamente vinculado a participación y cargo vigentes. Esto no determina regularidad ni irregularidad de la compra.
+
+## Reproducción
+[Consulta](../consultas/ricardo-millan-windsor-defensoria-2018-1.sql), ejecutada con `ec-gold-sql` en solo lectura; corte `meta.build_date` 2026-12-22T16:39:21+00:00. Pantalla inicial `trato_directo.sql`; `same_institution` NULL significa indeterminado, no falso.
