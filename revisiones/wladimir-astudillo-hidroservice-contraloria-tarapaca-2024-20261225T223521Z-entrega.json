@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261225T223521Z",
+  "lead_id": "wladimir-astudillo-hidroservice-contraloria-tarapaca-2024",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/wladimir-astudillo-hidroservice-contraloria-tarapaca-2024-1.sql",
+    "fichas/wladimir-astudillo-hidroservice-contraloria-tarapaca-2024.md"
+  ],
+  "origen": "cron"
+}
