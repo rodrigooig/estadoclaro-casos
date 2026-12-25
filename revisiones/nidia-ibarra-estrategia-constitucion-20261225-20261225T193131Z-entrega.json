@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261225T193131Z",
+  "lead_id": "nidia-ibarra-estrategia-constitucion-20261225",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/nidia-ibarra-estrategia-constitucion-20261225-1.sql",
+    "fichas/nidia-ibarra-estrategia-constitucion-20261225.md"
+  ],
+  "origen": "cron"
+}
