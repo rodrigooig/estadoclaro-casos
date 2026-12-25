@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261225T132315Z",
+  "lead_id": "ricardo-ojeda-reinhardt-perquenco-2025",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/ricardo-ojeda-reinhardt-perquenco-2025-1.sql",
+    "fichas/ricardo-ojeda-reinhardt-perquenco-2025.md"
+  ],
+  "origen": "cron"
+}
