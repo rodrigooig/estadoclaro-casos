@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261225T071619Z",
+  "lead_id": "luisa-figueroa-la-tribu-la-serena-2024",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/luisa-figueroa-la-tribu-la-serena-2024-1.sql",
+    "consultas/luisa-figueroa-la-tribu-la-serena-2024-2.sql",
+    "fichas/luisa-figueroa-la-tribu-la-serena-2024.md"
+  ],
+  "origen": "cron"
+}
