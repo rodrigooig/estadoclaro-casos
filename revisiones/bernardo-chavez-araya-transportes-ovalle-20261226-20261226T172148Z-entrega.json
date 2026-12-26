@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261226T172148Z",
+  "lead_id": "bernardo-chavez-araya-transportes-ovalle-20261226",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/bernardo-chavez-araya-transportes-ovalle-20261226-1.sql",
+    "fichas/bernardo-chavez-araya-transportes-ovalle-20261226.md"
+  ],
+  "origen": "cron"
+}
