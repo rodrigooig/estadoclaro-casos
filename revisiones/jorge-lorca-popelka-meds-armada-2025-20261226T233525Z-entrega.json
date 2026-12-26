@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261226T233525Z",
+  "lead_id": "jorge-lorca-popelka-meds-armada-2025",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jorge-lorca-popelka-meds-armada-2025-1.sql",
+    "fichas/jorge-lorca-popelka-meds-armada-2025.md"
+  ],
+  "origen": "cron"
+}
