@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261226T110628Z",
+  "lead_id": "raquel-torres-los-cuatreros-fach-20261226",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/raquel-torres-los-cuatreros-fach-20261226-1.sql",
+    "fichas/raquel-torres-los-cuatreros-fach-20261226.md"
+  ],
+  "origen": "cron"
+}
