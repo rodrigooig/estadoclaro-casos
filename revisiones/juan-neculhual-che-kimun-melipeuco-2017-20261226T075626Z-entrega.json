@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261226T075626Z",
+  "lead_id": "juan-neculhual-che-kimun-melipeuco-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/juan-neculhual-che-kimun-melipeuco-2017-1.sql",
+    "consultas/juan-neculhual-che-kimun-melipeuco-2017-2.sql",
+    "fichas/juan-neculhual-che-kimun-melipeuco-2017.md"
+  ],
+  "origen": "cron"
+}
