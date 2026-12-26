@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261226T044755Z",
+  "lead_id": "andreina-olmo-soluciones-globales-2017-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/andreina-olmo-soluciones-globales-2017-2019-1.sql",
+    "fichas/andreina-olmo-soluciones-globales-2017-2019.md"
+  ],
+  "origen": "cron"
+}
