@@ -1,0 +1,13 @@
+# Patricia Vásquez y Transportes Lautaro: descarte
+
+**Pregunta decisiva.** ¿Hay una conexión funcional documentada entre el cargo municipal de Patricia Gabriela del Carmen Vásquez Sánchez y las órdenes de otros órganos a una sociedad declarada por ella?
+
+**Hechos.** [InfoProbidad 411447](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=411447), declaración del 26-11-2019, identifica a la declarante, Municipalidad de Algarrobo, cargo «Otro» y asunción 06-12-2016; registra acciones de Transportes Lautaro S.A., RUT 96.826.050-2, valor 5,26 en «Cantidad / Porcentaje», sin calidad de controladora. No se interpreta 5,26 como porcentaje. Una declaración es una foto: no prueba permanencia posterior.
+
+La [OC 1778-616-CM19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1778-616-CM19) fue emitida el 09-12-2019 por el Instituto de Seguridad Laboral, por $2.599.960 (91,90 UF según oro), para servicios de taxi por convenio marco, al mismo RUT; estado recepción conforme. La [OC 1078171-148-CM19](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1078171-148-CM19) fue enviada el 17-12-2019 a ese RUT por $2.500.012 (88,35 UF), con recepción conforme; la ficha identifica como comprador Fondos extrapresupuestarios, no asignar sin matiz otro nombre. Son órdenes, no prueba de pago ni de intervención de la declarante.
+
+**Oro.** La consulta `consultas/patricia-vasquez-algarrobo-transportes-lautaro-2019-1.sql` devuelve 16 códigos en la ventana modelada por $11.134.242 nominales (393,07 UF sumadas a fecha de envío), cinco claves de comprador y ninguna con `same_institution=true`. No se cotejaron las 16 individualmente ni se verificó a fecha de cada orden el cargo ni tenencia. Corte 2026-12-25T16:26:28+00:00. La ventana de declaración del oro no demuestra ejercicio continuo.
+
+**Explicación legítima más fuerte.** Las dos órdenes primarias revisadas describen servicios ordinarios de taxi a compradores ajenos al municipio por convenio marco; son coherentes con el giro declarado. No se encontró en ellas intervención de la funcionaria. Esto no demuestra ausencia de vínculos fuera de las fuentes examinadas.
+
+**Decisión: descartada.** No se documenta nexo funcional, intervención ni anomalía concreta; la titularidad posterior y el cargo exacto permanecen sin acreditar. La proclamación de una Patricia Vásquez Sánchez en Algarrobo no contiene el nombre completo y no se atribuye sin verificación adicional. Reabrir con expediente primario que pruebe intervención o competencia vinculada, compra material del municipio o anomalía documentada, y con participación y función contemporáneas acreditadas.
