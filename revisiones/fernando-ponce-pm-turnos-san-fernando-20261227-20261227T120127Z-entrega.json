@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261227T120127Z",
+  "lead_id": "fernando-ponce-pm-turnos-san-fernando-20261227",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/fernando-ponce-pm-turnos-san-fernando-20261227-1.sql",
+    "fichas/fernando-ponce-pm-turnos-san-fernando-20261227.md"
+  ],
+  "origen": "cron"
+}
