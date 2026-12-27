@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261227T181132Z",
+  "lead_id": "catalina-meza-restauro-culturas-2019",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/catalina-meza-restauro-culturas-2019-1.sql",
+    "fichas/catalina-meza-restauro-culturas-2019.md"
+  ],
+  "origen": "cron"
+}
