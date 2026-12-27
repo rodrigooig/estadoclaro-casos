@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261227T085727Z",
+  "lead_id": "freddy-gutierrez-indap-cese-20261227",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/freddy-gutierrez-indap-cese-20261227-1.sql",
+    "fichas/freddy-gutierrez-indap-cese-20261227.md"
+  ],
+  "origen": "cron"
+}
