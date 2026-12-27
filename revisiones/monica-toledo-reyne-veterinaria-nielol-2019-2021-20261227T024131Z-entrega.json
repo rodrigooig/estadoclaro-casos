@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261227T024131Z",
+  "lead_id": "monica-toledo-reyne-veterinaria-nielol-2019-2021",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/monica-toledo-reyne-veterinaria-nielol-2019-2021-1.sql",
+    "fichas/monica-toledo-reyne-veterinaria-nielol-2019-2021.md"
+  ],
+  "origen": "cron"
+}
