@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261228T095044Z",
+  "lead_id": "jorge-pizarro-oxiquim-maipu-20261228",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jorge-pizarro-oxiquim-maipu-20261228-1.sql",
+    "fichas/jorge-pizarro-oxiquim-maipu-20261228.md"
+  ],
+  "origen": "cron"
+}
