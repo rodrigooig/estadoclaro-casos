@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261228T221721Z",
+  "lead_id": "nicolas-rojas-canales-tyr-transportes-20261228",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/nicolas-rojas-canales-tyr-transportes-20261228-1.sql",
+    "fichas/nicolas-rojas-canales-tyr-transportes-20261228.md"
+  ],
+  "origen": "cron"
+}
