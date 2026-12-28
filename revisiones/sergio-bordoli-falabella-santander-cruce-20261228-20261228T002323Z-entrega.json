@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261228T002323Z",
+  "lead_id": "sergio-bordoli-falabella-santander-cruce-20261228",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/sergio-bordoli-falabella-santander-cruce-20261228-1.sql",
+    "consultas/sergio-bordoli-falabella-santander-cruce-20261228-2.sql",
+    "fichas/sergio-bordoli-falabella-santander-cruce-20261228.md"
+  ],
+  "origen": "cron"
+}
