@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261228T063723Z",
+  "lead_id": "carlos-ramos-core-fondo-medios-20261228",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/carlos-ramos-core-fondo-medios-20261228-1.sql",
+    "fichas/carlos-ramos-core-fondo-medios-20261228.md"
+  ],
+  "origen": "cron"
+}
