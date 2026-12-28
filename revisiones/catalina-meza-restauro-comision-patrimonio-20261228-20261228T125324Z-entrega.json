@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261228T125324Z",
+  "lead_id": "catalina-meza-restauro-comision-patrimonio-20261228",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/catalina-meza-restauro-comision-patrimonio-20261228-1.sql",
+    "fichas/catalina-meza-restauro-comision-patrimonio-20261228.md"
+  ],
+  "origen": "cron"
+}
