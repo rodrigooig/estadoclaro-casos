@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261228T191445Z",
+  "lead_id": "luis-ramos-albamar-concejo-quisco-20261228",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/luis-ramos-albamar-concejo-quisco-20261228-1.sql",
+    "fichas/luis-ramos-albamar-concejo-quisco-20261228.md"
+  ],
+  "origen": "cron"
+}
