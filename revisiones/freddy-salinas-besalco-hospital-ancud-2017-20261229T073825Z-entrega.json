@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261229T073825Z",
+  "lead_id": "freddy-salinas-besalco-hospital-ancud-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/freddy-salinas-besalco-hospital-ancud-2017-1.sql",
+    "fichas/freddy-salinas-besalco-hospital-ancud-2017.md"
+  ],
+  "origen": "cron"
+}
