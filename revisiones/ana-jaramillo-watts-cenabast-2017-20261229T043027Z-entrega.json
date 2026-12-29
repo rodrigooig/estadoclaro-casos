@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "run_id": "20261229T043027Z",
+  "lead_id": "ana-jaramillo-watts-cenabast-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/ana-jaramillo-watts-cenabast-2017-1.sql",
+    "consultas/ana-jaramillo-watts-cenabast-2017-2.sql",
+    "consultas/ana-jaramillo-watts-cenabast-2017-3.sql",
+    "fichas/ana-jaramillo-watts-cenabast-2017.md"
+  ],
+  "origen": "cron"
+}
