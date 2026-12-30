@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261230T144623Z",
+  "lead_id": "sebastian-lopez-magnasco-khipu-nic-2020",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/sebastian-lopez-magnasco-khipu-nic-2020-1.sql",
+    "fichas/sebastian-lopez-magnasco-khipu-nic-2020.md"
+  ],
+  "origen": "cron"
+}
