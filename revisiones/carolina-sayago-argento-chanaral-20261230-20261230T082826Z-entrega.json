@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261230T082826Z",
+  "lead_id": "carolina-sayago-argento-chanaral-20261230",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/carolina-sayago-argento-chanaral-20261230-1.sql",
+    "consultas/carolina-sayago-argento-chanaral-20261230-2.sql",
+    "fichas/carolina-sayago-argento-chanaral-20261230.md"
+  ],
+  "origen": "cron"
+}
