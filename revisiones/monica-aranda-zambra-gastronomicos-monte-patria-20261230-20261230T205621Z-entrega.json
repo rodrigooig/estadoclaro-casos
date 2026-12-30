@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261230T205621Z",
+  "lead_id": "monica-aranda-zambra-gastronomicos-monte-patria-20261230",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/monica-aranda-zambra-gastronomicos-monte-patria-20261230-1.sql",
+    "consultas/monica-aranda-zambra-gastronomicos-monte-patria-20261230-2.sql",
+    "fichas/monica-aranda-zambra-gastronomicos-monte-patria-20261230.md"
+  ],
+  "origen": "cron"
+}
