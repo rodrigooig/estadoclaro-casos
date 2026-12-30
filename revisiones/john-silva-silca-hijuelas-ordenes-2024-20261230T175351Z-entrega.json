@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261230T175351Z",
+  "lead_id": "john-silva-silca-hijuelas-ordenes-2024",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/john-silva-silca-hijuelas-ordenes-2024-1.sql",
+    "fichas/john-silva-silca-hijuelas-ordenes-2024.md"
+  ],
+  "origen": "cron"
+}
