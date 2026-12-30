@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261230T021825Z",
+  "lead_id": "cecilia-santibanez-olam-sence-20261230",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/cecilia-santibanez-olam-sence-20261230-1.sql",
+    "fichas/cecilia-santibanez-olam-sence-20261230.md"
+  ],
+  "origen": "cron"
+}
