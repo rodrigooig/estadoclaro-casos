@@ -1,0 +1,16 @@
+# Claudio Gonzalo Arenas Flores — ONG Hola Chile, Petorca 2017
+
+## Pregunta decisiva
+¿La Gobernación de Petorca contrató a la ONG declarada por un concejal de la comuna y existe evidencia de intervención en esa compra o de beneficio no ordinario?
+
+## Hechos y fuentes
+- [InfoProbidad, DIP 56725 de 24-03-2017](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=56725): Claudio Gonzalo Arenas Flores declara cargo «Otro» en Municipalidad de Petorca, asunción 06-12-2016 y un interés «Otro» en ONG Hola Chile, RUT 65.097.738-6, giro educación y proyectos. Campo «Cantidad / Porcentaje» 10, sin unidad inequívoca; no controlador, fecha de adquisición declarada 26-09-2014. No convertir 10 a porcentaje; DIP es una foto, no demuestra permanencia continua.
+- [Mercado Público OC 2131-402-SE17](http://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2131-402-SE17): la Gobernación Provincial de Petorca, RUT 60.511.057-6, emitió el 24-08-2017 una orden aceptada a esa ONG por $410.000 (15,42 UF en el oro de la fecha), para 10 traducciones creole-español para Gobierno Presente en Petorca. La causal dice adquisición no superior a 10 UTM con tres cotizaciones. Orden aceptada no demuestra pago, ejecución o intervención de Arenas.
+- [Sentencia de proclamación del Tribunal Electoral Regional de Valparaíso, 01-12-2016](http://www.tervalparaiso.cl/wp-content/uploads/2020/05/2016_Sentencia_de_Proclamacion_de_Concejales_5_Region.pdf) proclama a «Gonzalo Arenas Flores» concejal de Petorca. La coincidencia del nombre abreviado y de la fecha de asunción declarada es consistente con la [nómina InfoLobby del municipio](https://www.infolobby.cl/Ficha/Institucion/mu215), cuyo índice identifica el nombre completo y período 06-12-2016 a 07-12-2020; esa página se presentó vacía al extraerla y la identificación procede del resultado indexado, por lo que es corroboración limitada, no prueba nominativa exhaustiva.
+- Oro, corte 2026-12-29T17:06:12+00:00, consulta `consultas/claudio-arenas-hola-chile-petorca-2017-1.sql`: una orden durante ventana declarada. `same_institution` es NULL: el puente no pudo determinarlo. La fuente primaria distingue Gobernación provincial de Municipalidad; compartir topónimo no las convierte en el mismo organismo.
+
+## Explicación legítima y límites
+Servicio de traducción destinado a una jornada pública para la Gobernación, entidad distinta del municipio, y participación no controladora declarada antes de la orden. La prestación puede ser legítima; la ficha cita causal de bajo monto, pero no examinamos cotizaciones ni expediente y no acredita intervención de la autoridad. El sitio, los vínculos personales o la cercanía geográfica no prueban intervención ni un beneficio particular. Se encontró indicio secundario de otras transferencias, sin comprobar expedientes primarios, por lo que no se contabilizan como compras ni atribuyen a esta persona.
+
+## Decisión: descartada
+Única orden observada, cuantía baja, comprador distinto y sin competencia, intervención personal ni beneficio no ordinario acreditados. Reabrir con expediente original que identifique intervención o financiamiento municipal, documento que contradiga materialmente la causal, o patrón material vinculado con participación y función contemporáneas.
