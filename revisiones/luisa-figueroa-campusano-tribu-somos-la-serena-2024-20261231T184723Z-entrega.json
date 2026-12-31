@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261231T184723Z",
+  "lead_id": "luisa-figueroa-campusano-tribu-somos-la-serena-2024",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/luisa-figueroa-campusano-tribu-somos-la-serena-2024-1.sql",
+    "fichas/luisa-figueroa-campusano-tribu-somos-la-serena-2024.md"
+  ],
+  "origen": "cron"
+}
