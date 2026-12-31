@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261231T000925Z",
+  "lead_id": "claudio-arenas-hola-chile-petorca-2017",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/claudio-arenas-hola-chile-petorca-2017-1.sql",
+    "fichas/claudio-arenas-hola-chile-petorca-2017.md"
+  ],
+  "origen": "cron"
+}
