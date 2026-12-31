@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "run_id": "20261231T031423Z",
+  "lead_id": "jaime-bernales-subterra-llanquihue-20261231",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/jaime-bernales-subterra-llanquihue-20261231-1.sql",
+    "fichas/jaime-bernales-subterra-llanquihue-20261231.md"
+  ],
+  "origen": "cron"
+}
