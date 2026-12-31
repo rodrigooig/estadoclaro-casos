@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "run_id": "20261231T062122Z",
+  "lead_id": "nestor-cruces-griel-oc-hernias-2026",
+  "state": "descartada",
+  "product": "ficha",
+  "destination": "",
+  "draft_sha256": "",
+  "files": [
+    "INDICE.md",
+    "consultas/nestor-cruces-griel-oc-hernias-2026-1.sql",
+    "consultas/nestor-cruces-griel-oc-hernias-2026-2.sql",
+    "fichas/nestor-cruces-griel-oc-hernias-2026.md"
+  ],
+  "origen": "cron"
+}

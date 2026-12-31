@@ -1,0 +1,22 @@
+# Néstor Cruces y orden de Griel por cirugías de hernias
+
+**Estado:** descartada · 2026-12-31.
+
+## Pista nueva y pregunta
+La consulta propia del oro permitió hallar, además de las cuatro órdenes de 2023–2024 tratadas en `nestor-cruces-griel-hospital-coyhaique-2023`, una orden distinta de 2026 que aquella ficha no examinó. ¿Acredita esa nueva orden una contratación material, contemporánea al cargo, con nexo funcional y explicación administrativa suficiente para remitir al editor?
+
+## Hechos, fuentes y temporalidad
+- La [DIP de 30-01-2023](https://www.infoprobidad.cl/Declaracion/Declaracion?ID=946300) identifica a Néstor Eduardo Cruces Burgos como consejero regional y registra Griel Ltda., RUT 76.031.052-2, con 40 en el campo «Cantidad / Porcentaje», sin calidad de controlador. No se asume que 40 sea porcentaje.
+- La [DIP de 01-04-2026](https://www.infoprobidad.cl/Declaracion/BuscarDeclaracion?declaracion=25edd4d61e7f227f25679a284ec37214) lo identifica como médico cirujano del Servicio de Salud Aysén, con el mismo RUT, valor 40 y sin calidad de controlador; dice asunción el 11-03-2022. Es rectificación y ese día también figura en la DIP 2023 del CORE: puede ser arrastre y no prueba por sí sola nombramiento médico ni continuidad desde 2022. Es un registro al día siguiente de la orden, no prueba autónoma de la tenencia en la fecha exacta de la orden o del servicio.
+- [Mercado Público, OC 1366597-747-TD26](https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=1366597-747-TD26): el Hospital Coyhaique emitió el 31-03-2026 una orden en recepción conforme por $2.520.000 (63,25 UF a la fecha, según oro) a Servicios Médicos Griel Ltda., RUT 76.031.052-2. La ficha registra «Naturaleza de la negociación - Proveedor con alto grado de especialización», identifica el trato directo 1366597-216-FTD26 y describe servicios de cirugías de hernias «GORE DICIEMBRE 2024, SEGUN RECEPCION CONFORME ADJUNTA». Una orden de 2026 no demuestra que la contratación o prestación se originara en 2026 ni que el pago se haya efectuado.
+- El [hospital](https://hospitalcoyhaique.cl/team/dr-eduardo-cruces/) presenta a un «Dr. Eduardo Cruces» en Cirugía Adulto, sin nombre completo ni fecha en la página; no basta para atribuirlo de forma inequívoca al declarante ni fechar su vínculo. Un [oficio de 2017 del Servicio de Salud a la Cámara](https://camara.cl/verDoc.aspx?prmID=101248&prmTipo=DOCUMENTO_COMISION) lo identifica por nombre completo como integrante de la sociedad Griel en su relación sobre prestadores de 2015–2016; no acredita continuidad de cargo o tenencia en 2024.
+- En las cuatro órdenes previas de 2023–2024 el oro registra $12.686.744 (346,38 UF sumadas a sus fechas); no se suma la nueva al mismo servicio ni se descarta solapamiento sin expedientes. Las fichas y límites constan en `nestor-cruces-griel-hospital-coyhaique-2023`.
+
+## Explicación legítima y límites
+La orden describe servicios asistenciales especializados ya recibidos y puede corresponder a una prestación adicional autorizada bajo un convenio o mecanismo válido; la especialización es la causal mostrada, no su justificación documental completa. El texto «GORE» no demuestra qué unidad financió o aprobó la prestación. No se encontró el acto que autoriza la contratación, el convenio, la recepción completa ni un documento con horarios, ejecutor personal o intervención de Cruces en selección, aprobación o pago. Tampoco está probada su tenencia exacta en diciembre de 2024 o la continuidad de su cargo clínico. No inferir irregularidad, doble pago, ejecución personal ni participación decisoria.
+
+## Decisión
+**Descartada.** La nueva orden es primaria y verificable, pero su monto es acotado, refiere a servicios de 2024, y los eslabones funcionales y la causal no están documentados para ese momento. El indicio de una posible actividad sanitaria adicional no basta para una conclusión sobre incompatibilidad. Reabrir con nombramiento y régimen médico contemporáneo, contrato y resolución del trato directo, recepción y antecedentes de identidad/tenencia durante la prestación o evidencia de intervención o financiamiento concreto.
+
+## Reproducibilidad
+`ec-gold-sql consultas/nestor-cruces-griel-oc-hernias-2026-1.sql` y `ec-gold-sql consultas/nestor-cruces-griel-oc-hernias-2026-2.sql`; `purchase_order` está al grano de orden; `same_institution` nulo significa indeterminado, no coincidencia. Corte oro: 2026-12-29T17:06:12+00:00.
